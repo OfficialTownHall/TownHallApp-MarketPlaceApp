@@ -1,8 +1,10 @@
 // Page body converted verbatim from the static marketplace (shop.html);
 // interactive behavior lives in components/marketplace-client.tsx.
+import Breadcrumbs from "@/components/breadcrumbs";
 export default function ShopMain() {
   return (
 <main><section className="subhero"><div className="wrap"><p className="eyebrow" id="shop-eyebrow">Marketplace</p><h1 id="shop-title" className="text-4xl font-extrabold md:text-5xl">Shop templates &amp; plugins</h1><p className="mt-3 max-w-2xl text-blue-100">Filter by business vertical, product type, price and rating. Every product installs from your TownHall admin panel.</p></div></section>
+<Breadcrumbs items={[{label:"Marketplace",href:"/"},{label:"Shop"}]} />
 <section className="bg-[#f4f8fc] py-10"><div className="wrap">
 <div className="mb-8 grid gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:grid-cols-5">
 <label className="text-sm font-semibold text-slate-700 md:col-span-2">Search<input id="f-q" type="search" placeholder="Search products…" className="filter-input" /></label>

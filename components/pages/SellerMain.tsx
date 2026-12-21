@@ -1,5 +1,6 @@
 // Page body converted verbatim from the static marketplace (seller.html);
 // interactive behavior lives in components/marketplace-client.tsx.
+import Breadcrumbs from "@/components/breadcrumbs";
 export default function SellerMain() {
   return (
 <main>
@@ -12,7 +13,7 @@ export default function SellerMain() {
 <img className="seller-collage-small" src="/assets/hero-bg-2.jpg" alt="Members using TownHall" />
 <span className="seller-badge">💰 Keep 70% of every sale</span></div>
 </div></section>
-
+<Breadcrumbs items={[{label:"Marketplace",href:"/"},{label:"Become a Seller"}]} />
 <section className="py-14"><div className="wrap">
 <div className="seller-boxes">
 <article className="seller-box"><img loading="lazy" src="/assets/hero-bg-3.jpg" alt="TownHall meeting in progress" /><div><p className="seller-box-icon">💰</p><h2>Keep 70% of every sale</h2><p>You set the price. TownHall handles the storefront, checkout, licensing and delivery, and pays out monthly.</p></div></article>

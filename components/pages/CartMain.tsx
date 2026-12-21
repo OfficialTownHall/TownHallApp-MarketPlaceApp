@@ -1,8 +1,10 @@
 // Page body converted verbatim from the static marketplace (cart.html);
 // interactive behavior lives in components/marketplace-client.tsx.
+import Breadcrumbs from "@/components/breadcrumbs";
 export default function CartMain() {
   return (
 <main><section className="subhero"><div className="wrap"><p className="eyebrow">Marketplace</p><h1 className="text-4xl font-extrabold md:text-5xl">Shopping Cart</h1></div></section>
+<Breadcrumbs items={[{label:"Marketplace",href:"/"},{label:"Shopping Cart"}]} />
 <section className="bg-[#f4f8fc] py-12"><div className="wrap grid gap-10 lg:grid-cols-[1.6fr_1fr]">
 <div id="cart-items" className="space-y-4"></div>
 <aside><div className="sticky top-32 rounded-3xl border border-slate-200 bg-white p-7 shadow-lg"><h2 className="text-2xl font-extrabold text-slate-900">Order Summary</h2>

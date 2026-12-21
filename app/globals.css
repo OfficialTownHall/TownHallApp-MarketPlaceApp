@@ -457,3 +457,15 @@ body:has(.auth-shell) .topbar,body:has(.auth-shell)>header,body:has(.auth-shell)
 /* Primary nav cart: bigger outline icon, count badge rides its corner. */
 .menu .cart-link svg{display:block}
 .menu .cart-count{top:-7px;right:-11px}
+
+/* Breadcrumb bar below the subheader on every subpage (Shop, Cart,
+   Checkout, Seller, product pages). Light strip with a bottom border;
+   links non-bold, current page in navy. */
+.breadcrumb-bar{background:#fff;border-bottom:1px solid #dbe7f3}
+.breadcrumb-list{display:flex;flex-wrap:wrap;align-items:center;gap:8px;list-style:none;margin:0;padding:12px 0;font-size:14px;line-height:1.4}
+.breadcrumb-item{display:inline-flex;align-items:center;gap:8px;min-width:0}
+.breadcrumb-item a{color:var(--deep);font-weight:400}
+.breadcrumb-item a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:3px;background:transparent}
+.breadcrumb-item>span[aria-current="page"]{color:var(--navy);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:min(52vw,520px)}
+.breadcrumb-sep{color:#94a3b8;font-weight:400}
+@media(max-width:560px){.breadcrumb-list{font-size:13px;padding:10px 0;gap:6px}.breadcrumb-item{gap:6px}}

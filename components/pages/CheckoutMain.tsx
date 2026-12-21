@@ -1,8 +1,10 @@
 // Page body converted verbatim from the static marketplace (checkout.html);
 // interactive behavior lives in components/marketplace-client.tsx.
+import Breadcrumbs from "@/components/breadcrumbs";
 export default function CheckoutMain() {
   return (
 <main><section className="subhero"><div className="wrap"><p className="eyebrow">Marketplace</p><h1 className="text-4xl font-extrabold md:text-5xl">Checkout</h1><p className="mt-3 text-blue-100">Demo checkout — no real payment is processed and no card details are stored or sent anywhere.</p></div></section>
+<Breadcrumbs items={[{label:"Marketplace",href:"/"},{label:"Shopping Cart",href:"/cart"},{label:"Checkout"}]} />
 <section className="bg-[#f4f8fc] py-12"><div className="wrap">
 <p id="checkout-error" role="alert" className="mb-6 hidden rounded-xl border border-red-200 bg-red-50 p-4 font-semibold text-red-700"></p>
 <div id="checkout-wrap" className="grid gap-10 lg:grid-cols-[1.6fr_1fr]">

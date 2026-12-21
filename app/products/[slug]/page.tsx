@@ -4,6 +4,7 @@ import ProductCard from "@/components/product-card";
 import { getProduct, productDetails, products } from "@/lib/products";
 import { featuredOgImage } from "@/lib/og";
 import ProductGallery from "@/components/product-gallery";
+import Breadcrumbs from "@/components/breadcrumbs";
 import { galleryFor, faqsFor, installFor, docsFor, relatedFor } from "@/lib/product-extras";
 
 export const dynamicParams = false;
@@ -52,20 +53,12 @@ const related = relatedFor(p);
     <main>
       <section className="subhero">
         <div className="wrap">
-          <nav className="breadcrumbs text-sm" aria-label="Breadcrumb">
-            <a className="hover:text-white" href="/">
-              Marketplace
-            </a>{" "}
-            /{" "}
-            <a className="hover:text-white" href={`/shop?vertical=${p.vertical}`}>
-              {p.vertical_name}
-            </a>{" "}
-            / <span className="text-white">{p.name}</span>
-          </nav>
+          <p className="eyebrow">{p.type} · {p.vertical_name}</p>
           <h1 className="mt-3 text-4xl font-extrabold md:text-5xl">{p.name}</h1>
           <p className="mt-3 max-w-3xl text-lg text-blue-100">{p.tagline}</p>
         </div>
       </section>
+      <Breadcrumbs items={[{label:"Marketplace",href:"/"},{label:"Shop",href:"/shop"},{label:p.vertical_name,href:`/shop?vertical=${p.vertical}`},{label:p.name}]} />
       <section className="bg-[#f4f8fc] py-12">
         <div className="wrap grid gap-10 lg:grid-cols-[1.6fr_1fr]">
           <div>
