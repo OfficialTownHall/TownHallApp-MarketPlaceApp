@@ -474,3 +474,8 @@ body:has(.auth-shell) .topbar,body:has(.auth-shell)>header,body:has(.auth-shell)
 .breadcrumb-item>span[aria-current="page"]{color:var(--navy);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:min(52vw,520px)}
 .breadcrumb-sep{color:#94a3b8;font-weight:400}
 @media(max-width:560px){.breadcrumb-list{font-size:13px;padding:10px 0;gap:6px}.breadcrumb-item{gap:6px}}
+
+/* Product listing View Details: transparent with blue border/text;
+   on hover it fills blue and the text turns white. */
+.btn.view-details{background:transparent;color:var(--blue)!important;border:2px solid var(--blue);box-shadow:none}
+.btn.view-details:hover,.btn.view-details:focus-visible{background:var(--blue);color:#fff!important}
