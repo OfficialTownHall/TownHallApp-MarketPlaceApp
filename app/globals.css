@@ -443,8 +443,8 @@ body:has(.auth-shell) .topbar,body:has(.auth-shell)>header,body:has(.auth-shell)
    any link. Text/icon links stay transparent (color/underline feedback
    only); the Download button keeps its resting blue fill instead of
    darkening, and the top-bar search button no longer fills either. */
-.topbar a:hover{background:transparent}
-.topbar-search button:hover{background:transparent}
+.topbar a:hover,.topbar a:focus-visible,.topbar a:active{background:transparent!important;box-shadow:none}
+.topbar-search button:hover,.topbar-search button:focus-visible,.topbar-search button:active{background:transparent!important;box-shadow:none}
 .menu a:not(.btn):hover{background:transparent}
 .menu a.btn:hover{background:var(--blue)}
 

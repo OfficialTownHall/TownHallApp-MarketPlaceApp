@@ -427,7 +427,11 @@ export default function AuthPage({ mode }: { mode: Mode }) {
 
           <div className="auth-hero-side">
             <div className="auth-hero">
-              <img src="/assets/login-hero.jpg" alt="Server racks behind a globe balanced on scales with a ballot box" />
+              {mode === "register" ? (
+                <img src="/assets/marketplace-explainer-poster.jpg" alt="Council meeting in a town hall council chamber" />
+              ) : (
+                <img src="/assets/login-hero.jpg" alt="Server racks behind a globe balanced on scales with a ballot box" />
+              )}
               {mode === "login" && (
                 <button type="button" className="auth-play" onClick={() => setVideoOpen(true)} aria-label="Play Buy and Sell on the Marketplace video">
                   <span className="auth-play-circle">
