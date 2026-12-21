@@ -59,23 +59,39 @@ function renderCheckout(){var box=document.getElementById("checkout-items");if(!
 var applyBtn=document.getElementById("apply-discount");
 if(applyBtn)applyBtn.addEventListener("click",function(){var v=document.getElementById("discount").value.trim().toUpperCase();
  if(v==="TOWNHALL10"){localStorage.setItem("th-market-discount",v);toast("10% discount applied")}else{localStorage.removeItem("th-market-discount");toast("That code is not valid")}renderCart()});
+var savedNote=document.getElementById("saved-card-note");
+function showSavedCard(){if(!savedNote)return;try{var sc=JSON.parse(localStorage.getItem("th-market-saved-card")||"null");if(sc&&sc.last4){savedNote.innerHTML="Saved card on file: "+String(sc.brand||"Card").replace(/</g,"&lt;")+" •••• "+String(sc.last4).replace(/</g,"&lt;")+' <button type="button" id="remove-saved-card" class="ml-2 font-bold underline">Remove</button>';savedNote.classList.remove("hidden");var rb=document.getElementById("remove-saved-card");if(rb)rb.addEventListener("click",function(){localStorage.removeItem("th-market-saved-card");savedNote.classList.add("hidden");toast("Saved card removed")});}else savedNote.classList.add("hidden")}catch(_){savedNote.classList.add("hidden")}}
+showSavedCard();
 var form=document.getElementById("checkout-form");
 if(form)form.addEventListener("submit",function(e){e.preventDefault();var t=totals(),err=document.getElementById("checkout-error");
- function fail(m){err.textContent=m;err.classList.remove("hidden");err.scrollIntoView({behavior:"smooth",block:"center"})}
+ function fail(m){err.textContent=m;err.classList.remove("hidden");err.scrollIntoView({behavior:"smooth",block:"start"})}
  if(!t.items.length)return fail("Your cart is empty — add a template or plugin first.");
  var fd=new FormData(form);
- if(!String(fd.get("name")||"").trim())return fail("Please enter your full name.");
- if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(fd.get("email")||"")))return fail("Please enter a valid email address.");
- if(!String(fd.get("org")||"").trim())return fail("Please enter your organization.");
- if(!String(fd.get("address1")||"").trim())return fail("Please enter your street address.");
- if(!String(fd.get("city")||"").trim())return fail("Please enter your city.");
- if(!String(fd.get("state")||"").trim())return fail("Please enter your state or province.");
- if(!String(fd.get("zip")||"").trim())return fail("Please enter your ZIP or postal code.");
- if(!String(fd.get("country")||"").trim())return fail("Please select your country.");
- if(String(fd.get("card")||"").replace(/\D/g,"").length<12)return fail("Please enter a valid card number (demo: 4242 4242 4242 4242).");
- if(!/^\d{2}\/\d{2}$/.test(String(fd.get("expiry")||"")))return fail("Please enter the card expiry as MM/YY.");
- if(String(fd.get("cvc")||"").replace(/\D/g,"").length<3)return fail("Please enter the 3-digit CVC.");
+ function val(k){return String(fd.get(k)||"").trim()}
+ function bad(k,m){var el=form.querySelector('[name="'+k+'"]');if(el){el.setAttribute("aria-invalid","true");el.style.borderColor="#dc2626";el.focus()}return fail(m)}
+ ["name","email","org","site","address1","city","state","zip","country","phone","card","expiry","cvc","cardname"].forEach(function(k){var el=form.querySelector('[name="'+k+'"]');if(el){el.removeAttribute("aria-invalid");el.style.borderColor=""}});
+ if(val("name").length<2)return bad("name","Please enter your full name.");
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(val("email")))return bad("email","Please enter a valid email address.");
+ if(!val("org"))return bad("org","Please enter your organization.");
+ if(val("site")&&!/^(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/\S*)?$/.test(val("site")))return bad("site","Please enter a valid TownHall site URL, or leave it blank.");
+ if(val("address1").length<4)return bad("address1","Please enter your street address.");
+ if(!val("city"))return bad("city","Please enter your city.");
+ if(!val("state"))return bad("state","Please enter your state or province.");
+ if(!/^[A-Za-z0-9][A-Za-z0-9 -]{2,9}$/.test(val("zip")))return bad("zip","Please enter a valid ZIP or postal code.");
+ if(!val("country"))return bad("country","Please select your country.");
+ if(val("phone")&&val("phone").replace(/\D/g,"").length<7)return bad("phone","Please enter a valid phone number, or leave it blank.");
+ var digits=val("card").replace(/[\s-]/g,"");
+ if(!/^\d{13,19}$/.test(digits))return bad("card","Please enter a valid card number (demo: 4242 4242 4242 4242).");
+ var sum=0,alt=false;for(var i=digits.length-1;i>=0;i--){var d=+digits[i];if(alt){d*=2;if(d>9)d-=9}sum+=d;alt=!alt}
+ if(sum%10!==0)return bad("card","That card number does not look valid — please check it and try again (demo: 4242 4242 4242 4242).");
+ var exp=val("expiry").match(/^(0[1-9]|1[0-2])\/(\d{2})$/);
+ if(!exp)return bad("expiry","Please enter the card expiry as MM/YY.");
+ var now=new Date(),expEnd=new Date(2000+ +exp[2],+exp[1],0,23,59,59);
+ if(expEnd<now)return bad("expiry","That card has expired — please use a card with a future expiry date.");
+ if(!/^\d{3,4}$/.test(val("cvc")))return bad("cvc","Please enter the 3 or 4-digit CVC from the back of your card.");
+ if(val("cardname").length<2)return bad("cardname","Please enter the name on the card.");
  err.classList.add("hidden");
+ if(fd.get("savecard")){var digits=String(fd.get("card")||"").replace(/\D/g,"");var brand=/^4/.test(digits)?"Visa":/^(5[1-5]|2[2-7])/.test(digits)?"Mastercard":/^3[47]/.test(digits)?"American Express":/^6/.test(digits)?"Discover":"Card";try{localStorage.setItem("th-market-saved-card",JSON.stringify({brand:brand,last4:digits.slice(-4),savedAt:new Date().toISOString()}))}catch(_){}}
  var num="TH-MKT-"+Math.random().toString(36).slice(2,8).toUpperCase();
  document.getElementById("order-number").textContent=num;
  document.getElementById("order-email").textContent=String(fd.get("email"));
@@ -189,7 +205,7 @@ var sf=document.getElementById("seller-form");
 if(sf)sf.addEventListener("submit",function(e){
  e.preventDefault();
  var err=document.getElementById("seller-error"),fd=new FormData(sf);
- function fail(m){err.textContent=m;err.classList.remove("hidden");err.scrollIntoView({behavior:"smooth",block:"center"})}
+ function fail(m){err.textContent=m;err.classList.remove("hidden");err.scrollIntoView({behavior:"smooth",block:"start"})}
  if(!String(fd.get("name")||"").trim())return fail("Please enter your full name.");
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(fd.get("email")||"")))return fail("Please enter a valid email address.");
  if(!String(fd.get("store")||"").trim())return fail("Please enter your seller / store name.");
