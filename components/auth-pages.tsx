@@ -345,7 +345,11 @@ export default function AuthPage({ mode }: { mode: Mode }) {
       </header>
 
       <div className="auth-wrap auth-title">
-        <h1>Empowering Cooperative Democracy Through<br /> Shared Ideas, Decisions, and Innovation</h1>
+        {mode === "register" ? (
+          <h1>Build and Sell TownHall Templates and<br /> Plugins for Growing Communities Everywhere</h1>
+        ) : (
+          <h1>Empowering Cooperative Democracy Through<br /> Shared Ideas, Decisions, and Innovation</h1>
+        )}
       </div>
 
       <main className="auth-wrap auth-main">
