@@ -60,12 +60,6 @@ export default function ProductCard({
           <span className="text-xs text-slate-400">{p.sales} sales</span>
         </div>
         <div className="mt-3 flex gap-2">
-          <button
-            className="btn flex-1 justify-center !px-4 !py-2.5 text-sm"
-            data-add-to-cart={p.slug}
-          >
-            Add to Cart
-          </button>
           <a
             className="btn view-details justify-center !px-4 !py-2.5 text-sm"
             href={`/products/${p.slug}`}
@@ -73,6 +67,12 @@ export default function ProductCard({
           >
             {detailsLabel}
           </a>
+          <button
+            className="btn flex-1 justify-center !px-4 !py-2.5 text-sm"
+            data-add-to-cart={p.slug}
+          >
+            Add to Cart
+          </button>
         </div>
       </div>
     </article>
