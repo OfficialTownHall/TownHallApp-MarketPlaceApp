@@ -330,14 +330,14 @@ export default function AuthPage({ mode }: { mode: Mode }) {
             </svg>
           </button>
           <nav className="auth-nav" aria-label={c.heading}>
-            <a className="auth-dashed-link" href="https://townhall.software/how-it-works">How TownHall Works</a>
+            <a className="auth-dashed-link" href="/how-it-works.html">How TownHall Works</a>
             {mode !== "login" && <span aria-hidden="true">|</span>}
             <a className="auth-nav-btn" href={c.navHref}>{c.navLabel}</a>
           </nav>
         </div>
         {menuOpen && (
           <nav className="auth-mobile-nav" aria-label="Mobile">
-            <a href="https://townhall.software/how-it-works">How TownHall Works</a>
+            <a href="/how-it-works.html">How TownHall Works</a>
             <a href={c.navHref}>{c.navLabel}</a>
             <a href="/">Marketplace</a>
           </nav>
