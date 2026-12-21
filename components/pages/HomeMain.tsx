@@ -594,15 +594,21 @@ export default function HomeMain() {
 <div className="mt-4 flex items-center justify-between gap-3"><span className="text-2xl font-extrabold text-slate-900">$119</span><span className="text-xs text-slate-400">197 sales</span></div>
 <div className="mt-3 flex gap-2"><a className="btn view-details justify-center !px-4 !py-2.5 text-sm" href="/products/expo-booth-manager">View Details</a><button className="btn flex-1 justify-center !px-4 !py-2.5 text-sm" data-add-to-cart="expo-booth-manager">Add to Cart</button></div>
 </div></article></div></div></section></div>
-<section className="border-t border-[#d5e3f0] bg-gradient-to-b from-[#eef6fd] to-white py-16"><div className="wrap">
-<div className="mx-auto max-w-2xl text-center"><p className="eyebrow-dark">How It Works</p><h2 className="mt-2 text-3xl font-extrabold text-slate-900 md:text-4xl">Buy it. Install it. Make it yours.</h2></div>
-<ol className="mt-10 grid gap-5 text-left sm:grid-cols-2 lg:grid-cols-4">
-<li className="rounded-2xl border border-[#d5e3f0] bg-white p-6 shadow-sm"><span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#155282] text-lg font-extrabold text-white" aria-hidden="true">1</span><h3 className="mt-4 text-lg font-bold text-slate-900">Choose</h3><p className="mt-2 text-sm leading-relaxed text-slate-600">Pick a template or plugin for your vertical.</p></li>
-<li className="rounded-2xl border border-[#d5e3f0] bg-white p-6 shadow-sm"><span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#2e7cc0] text-lg font-extrabold text-white" aria-hidden="true">2</span><h3 className="mt-4 text-lg font-bold text-slate-900">Check out</h3><p className="mt-2 text-sm leading-relaxed text-slate-600">Check out securely and download instantly.</p></li>
-<li className="rounded-2xl border border-[#d5e3f0] bg-white p-6 shadow-sm"><span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#2e7cc0] text-lg font-extrabold text-white" aria-hidden="true">3</span><h3 className="mt-4 text-lg font-bold text-slate-900">Install</h3><p className="mt-2 text-sm leading-relaxed text-slate-600">Install from your TownHall admin panel — no code required.</p></li>
-<li className="rounded-2xl border border-[#d5e3f0] bg-white p-6 shadow-sm"><span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#155282] text-lg font-extrabold text-white" aria-hidden="true">4</span><h3 className="mt-4 text-lg font-bold text-slate-900">Customize</h3><p className="mt-2 text-sm leading-relaxed text-slate-600">Customize colors, logo and content to match your organization.</p></li>
-</ol>
-<div className="mt-8 flex flex-wrap items-center justify-between gap-6 rounded-3xl border border-amber-200 bg-amber-50 p-8"><div className="max-w-2xl"><h3 className="text-2xl font-bold text-slate-900">Sell on the Marketplace</h3><p className="mt-2 leading-relaxed text-slate-600">Designers and developers: reach every TownHall community with your templates and plugins. Keep 70% of every sale, with payouts monthly.</p></div><a className="btn amber" href="/seller">Become a Seller</a></div>
+<section className="border-t border-[#d5e3f0] bg-[#eef6fd] py-16"><div className="wrap">
+<div className="mx-auto max-w-3xl rounded-3xl border border-[#d5e3f0] border-t-4 border-t-amber-500 bg-white px-6 py-12 text-center shadow-sm md:px-12">
+<p className="eyebrow-dark">For Designers &amp; Developers</p>
+<h2 className="mt-2 text-3xl font-extrabold text-slate-900 md:text-4xl">Buy it. Install it. Make it yours.</h2>
+<p className="mx-auto mt-4 max-w-2xl leading-relaxed text-slate-600">Designers and developers: reach every TownHall community with your templates and plugins. Keep 70% of every sale, with payouts monthly.</p>
+<ul className="mt-8 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm font-bold text-slate-800">
+<li>70% revenue share</li><li aria-hidden="true" className="text-amber-500">·</li>
+<li>1-site license</li><li aria-hidden="true" className="text-amber-500">·</li>
+<li>1 year of updates</li>
+</ul>
+<div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+<a className="btn amber" href="/seller">Become a Seller</a>
+<a className="btn ghost" href="/shop">Browse Products</a>
+</div>
+</div>
 </div></section></main>
   );
 }
