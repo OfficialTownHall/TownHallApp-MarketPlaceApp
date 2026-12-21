@@ -257,6 +257,17 @@ img.lazy-fade.loaded{opacity:1}
 .demo-option .btn{width:100%;justify-content:center;box-sizing:border-box}
 @media(max-width:640px){.demo-body{padding:22px}.demo-options{grid-template-columns:1fr}#demoModal .dl-head h2{font-size:26px}}
 
+/* demo + download modals: fullscreen button left of close (same as video modal) */
+#demoModal .dl-head .modal-actions,#downloadModal .dl-head .modal-actions{position:absolute;top:18px;right:18px;display:flex;gap:10px;align-items:center}
+#demoModal .dl-head .modal-btn,#downloadModal .dl-head .modal-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;color:#fff;font:inherit;font-weight:700;font-size:14px;cursor:pointer;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px)}
+#demoModal .dl-head .modal-btn:hover,#downloadModal .dl-head .modal-btn:hover{background:rgba(255,255,255,.28)}
+#demoModal .dl-head .modal-btn svg,#downloadModal .dl-head .modal-btn svg{width:16px;height:16px;flex:none}
+#demoModal .dl-head .modal-actions .x,#downloadModal .dl-head .modal-actions .x{position:static}
+#demoModal .dl-head h2,#downloadModal .dl-head h2{margin-right:196px}
+#demoModal .modal-box:fullscreen,#downloadModal .modal-box:fullscreen{width:100%;height:100%;max-width:none;max-height:none;border-radius:0;overflow-y:auto}
+#demoModal .modal-box.modal-fullscreen,#downloadModal .modal-box.modal-fullscreen{position:fixed;inset:0;z-index:101;width:100vw;height:100dvh;max-width:none;max-height:none;border-radius:0;overflow-y:auto}
+@media(max-width:640px){#demoModal .dl-head h2,#downloadModal .dl-head h2{margin-right:104px}#demoModal .dl-head .modal-actions,#downloadModal .dl-head .modal-actions{top:14px;right:14px}#demoModal .dl-head .modal-btn,#downloadModal .dl-head .modal-btn{padding:10px}#demoModal .dl-head .modal-btn span,#downloadModal .dl-head .modal-btn span{display:none}}
+
 /* Marketplace Admin — TownHall admin blue */
 body:has(.admin-shell) .topbar,body:has(.admin-shell)>header,body:has(.admin-shell)>footer{display:none}
 .admin-shell{display:grid;grid-template-columns:270px 1fr;min-height:100vh;background:#eef4fa;color:#172b3a;font-family:Poppins,system-ui,sans-serif}

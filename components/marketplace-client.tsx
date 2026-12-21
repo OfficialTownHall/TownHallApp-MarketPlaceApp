@@ -318,6 +318,8 @@ function open(modal,trigger){
 }
 function close(){
  if(!activeModal)return;
+ if(document.fullscreenElement)document.exitFullscreen();
+ var box=activeModal.querySelector(".modal-box"); if(box)box.classList.remove("modal-fullscreen");
  activeModal.classList.remove("open"); activeModal.hidden=true; activeModal=null;
  document.body.style.overflow="";
  if(lastFocus&&lastFocus.focus)lastFocus.focus();
@@ -333,9 +335,23 @@ document.querySelectorAll("#downloadModal,#demoModal").forEach(function(modal){
  var closeBtn=modal.querySelector(".x");
  if(closeBtn)closeBtn.addEventListener("click",close);
  modal.addEventListener("click",function(e){if(e.target===modal)close()});
+ var fsBtn=modal.querySelector(".fullscreen-toggle"),box=modal.querySelector(".modal-box");
+ if(fsBtn&&box){
+  function syncFs(){var on=document.fullscreenElement===box||box.classList.contains("modal-fullscreen");
+   fsBtn.setAttribute("aria-pressed",String(on));
+   fsBtn.setAttribute("aria-label",on?"Exit full screen":"Make modal full screen");
+   fsBtn.title=on?"Exit full screen":"Full screen"}
+  fsBtn.addEventListener("click",function(){
+   if(document.fullscreenElement){document.exitFullscreen();return}
+   if(box.classList.contains("modal-fullscreen")){box.classList.remove("modal-fullscreen");syncFs();return}
+   if(box.requestFullscreen){var pr=box.requestFullscreen();if(pr&&pr.catch)pr.catch(function(){box.classList.add("modal-fullscreen");syncFs()})}
+   else{box.classList.add("modal-fullscreen");syncFs()}
+  });
+  document.addEventListener("fullscreenchange",syncFs);
+ }
 });
 document.addEventListener("keydown",function(e){
- if(e.key==="Escape"&&activeModal)close();
+ if(e.key==="Escape"&&activeModal&&!document.fullscreenElement)close();
 });
 })();
 
