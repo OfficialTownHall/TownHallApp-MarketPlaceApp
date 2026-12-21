@@ -457,6 +457,11 @@ body:has(.auth-shell) .topbar,body:has(.auth-shell)>header,body:has(.auth-shell)
 /* Primary nav cart: bigger outline icon, count badge rides its corner. */
 .menu .cart-link svg{display:block}
 .menu .cart-count{top:-7px;right:-11px}
+/* Cart icon hover: no background color at all — and no blue underline bar
+   (::after) under the icon either, which read as a background block.
+   Only the icon stroke color changes on hover/focus. */
+.menu .cart-link:hover,.menu .cart-link:focus-visible,.menu .cart-link:active{background:transparent!important;box-shadow:none}
+.menu .cart-link::after{display:none!important}
 
 /* Breadcrumb bar below the subheader on every subpage (Shop, Cart,
    Checkout, Seller, product pages). Light strip with a bottom border;
