@@ -1,0 +1,14 @@
+import type { Metadata } from "next";
+import AuthPage from "@/components/auth-pages";
+import { featuredOgImage } from "@/lib/og";
+
+export const metadata: Metadata = {
+  title: "Forgot Password | TownHall Marketplace",
+  description: "Reset your TownHall Marketplace password. We will e-mail you a link to choose a new password; the link expires after 1 hour.",
+  openGraph: { title: "Forgot Password | TownHall Marketplace", description: "Reset your TownHall Marketplace password. We will e-mail you a link to choose a new password; the link expires after 1 hour.", images: [featuredOgImage] },
+  twitter: { card: "summary_large_image", title: "Forgot Password | TownHall Marketplace", description: "Reset your TownHall Marketplace password. We will e-mail you a link to choose a new password; the link expires after 1 hour.", images: [featuredOgImage.url] },
+};
+
+export default function Page() {
+  return <AuthPage mode="forgot" />;
+}

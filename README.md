@@ -88,6 +88,14 @@ npm run db:seed
 npm run build && npm start
 ```
 
-Admin panel: `/admin` (TownHall-blue sidebar; Overview/Reports with charts, print + XLS, Templates, Plugins, Vertical Categories, Licenses, Orders, Cart Settings, Stripe, Tax, Users/Designers/Developers/Sellers, Listing/General settings). Product editor covers title/description/about, featured image upload/URL, vertical, author, price/discount, version/upgrade/last-updated, 30-day guarantee, staff pick, what's-included checkboxes, requirements, gallery, FAQ, installation and documentation. Reviews support approval/rejection.
+Admin panel: `/admin` (TownHall-blue sidebar; Overview/Reports with Total Money graph (Statistic/Timeframe/Graph dropdowns), print + XLS, Templates, Plugins, Vertical Categories, Licenses, Orders, Cart Settings, Stripe, Tax, Users/Designers/Developers/Sellers, Listing/General settings). Product editor covers title/description/about, featured image upload/URL, vertical, author, price/discount, version/upgrade/last-updated, 30-day guarantee, staff pick, what's-included checkboxes, requirements, gallery, FAQ, installation and documentation, plus a Download Template/Plugin button in each individual editor (downloads the optional Package Download URL file, or a generated ZIP package with manifest/README/installation/documentation/FAQ/license when no package URL is set; `downloadUrl` is stored in MySQL via migration `0003_product_download_url`). Reviews support approval/rejection.
 
 Without `DATABASE_URL`/`ADMIN_PASSWORD`, `/admin` runs in clearly-labelled browser demo mode with the same seeded demo data (changes saved in localStorage). With MySQL configured, admin changes persist via Prisma. Stripe secrets stay in server env vars; checkout sessions are created at `/api/checkout/stripe` when `STRIPE_SECRET_KEY` is set, otherwise demo checkout remains.
+
+## Customer login, register & forgot password
+
+`/login`, `/register`, `/forgot-password` and `/reset-password` copy the TownHall app auth pages (standalone dashed-rule header/footer, form left, login hero right; the login hero play button opens the Marketplace explainer). Log In is in the primary nav and footer.
+
+With MySQL configured (`npm run db:migrate` applies `0004_marketplace_auth`): registration creates a CUSTOMER account with an auto-generated username and signs the customer in; login accepts e-mail or username with remember-me (30 days, otherwise 1 day); passwords are scrypt-hashed; sessions and password-reset tokens are stored hashed, reset links are single-use and expire after 1 hour, and resetting revokes all sessions. Forgot-password always returns the same generic message. Reset e-mail is sent through the host `sendmail` binary from `MAIL_FROM` (default `support@townhall.software`); set `MARKETPLACE_URL` to the public origin used in reset links. The `/admin` panel keeps its separate `ADMIN_PASSWORD` sign-in.
+
+Without `DATABASE_URL`, the auth pages run in clearly labelled browser demo mode: demo accounts are saved only in localStorage (PBKDF2-hashed passwords) and the forgot-password demo shows its reset link on screen because no e-mail can be sent from the browser.

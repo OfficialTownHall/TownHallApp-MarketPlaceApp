@@ -44,6 +44,7 @@ model User {
   id           Int       @id @default(autoincrement())
   name         String
   email        String    @unique
+  username     String?   @unique
   passwordHash String?   @db.Text
   role         UserRole  @default(CUSTOMER)
   storeName    String?
@@ -53,10 +54,40 @@ model User {
   products     Product[] @relation("ProductAuthor")
   reviews      Review[]
   orders       Order[]
+  sessions     LoginSession[]
+  resetTokens  PasswordResetToken[]
   createdAt    DateTime  @default(now())
   updatedAt    DateTime  @updatedAt
 
   @@map("users")
+}
+
+model LoginSession {
+  id        Int       @id @default(autoincrement())
+  userId    Int
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique
+  userAgent String?   @db.Text
+  ipAddress String?
+  expiresAt DateTime
+  revokedAt DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId])
+  @@map("login_sessions")
+}
+
+model PasswordResetToken {
+  id        Int       @id @default(autoincrement())
+  userId    Int
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId])
+  @@map("password_reset_tokens")
 }
 
 model Category {
@@ -100,6 +131,7 @@ model Product {
   requirements       String?        @db.Text
   installation       String?        @db.LongText
   documentation      String?        @db.LongText
+  downloadUrl        String?        @db.Text
   primaryColor       String         @default("#2e7cc0")
   accentColor        String         @default("#f59e0b")
   categoryId         Int

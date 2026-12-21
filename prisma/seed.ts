@@ -14,7 +14,7 @@ async function main(){
   if(!cats.has(p.vertical)) cats.set(p.vertical,await db.category.upsert({where:{slug:p.vertical},update:{name:p.vertical_name,primaryColor:p.primary,accentColor:p.accent},create:{slug:p.vertical,name:p.vertical_name,description:`Premium templates and plugins for ${p.vertical_name.toLowerCase()}.`,primaryColor:p.primary,accentColor:p.accent,sortOrder:cats.size}}));
   if(!authors.has(p.author)){const email=p.author.toLowerCase().replace(/[^a-z0-9]+/g,".")+"@example.com";authors.set(p.author,await db.user.upsert({where:{email},update:{name:p.author},create:{name:p.author,email,role:p.type==="Template"?UserRole.DESIGNER:UserRole.DEVELOPER,storeName:p.author}}));}
  }
- await db.user.upsert({where:{email:"admin@townhall.software"},update:{},create:{name:"Marketplace Admin",email:"admin@townhall.software",role:UserRole.ADMIN}});
+ await db.user.upsert({where:{email:"admin@townhall.software"},update:{},create:{name:"Marketplace Admin",email:"admin@townhall.software",username:"admin",role:UserRole.ADMIN} as any});
  for(const p of products as any[]){
   const d=(details as any)[p.slug];
   const product=await db.product.upsert({where:{slug:p.slug},update:{},create:{

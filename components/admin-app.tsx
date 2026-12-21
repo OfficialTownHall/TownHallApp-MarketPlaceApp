@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
+import { downloadProductPackage } from "@/lib/product-download";
 type Any=any;
 const money=(n:number)=>"$"+Number(n||0).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
 const nav:[string,[string,string][]][]=[
@@ -46,10 +47,10 @@ export default function AdminApp(){
  const templates=data.products.filter((p:Any)=>p.type==="Template"),plugins=data.products.filter((p:Any)=>p.type==="Plugin");
  const revenue=data.orders.reduce((a:number,o:Any)=>a+o.total,0),pending=data.reviews.filter((r:Any)=>r.status==="PENDING").length;
  const title=nav.flatMap(x=>x[1]).find(x=>x[0]===view)?.[1]||"Overview";
- const blank=(type:string)=>({slug:"",title:"",description:"",about:"",type,status:"DRAFT",featuredImage:"assets/marketplace-hero.jpg",price:49,listPrice:79,discountPercent:0,category:data.categories[0].slug,categoryName:data.categories[0].name,author:"TownHall Studio",version:"1.0.0",upgradeVersion:"1.0.0",lastUpdated:new Date().toISOString().slice(0,10),sales:0,rating:5,reviewCount:0,moneyBackGuarantee:true,guaranteeDays:30,staffPick:false,badge:"",license:"Single site",included:[""],requirements:"TownHall app (current release).",installation:"",documentation:"",gallery:["assets/marketplace-hero.jpg"],faqs:[{q:"",a:""}]});
+ const blank=(type:string)=>({slug:"",title:"",description:"",about:"",type,status:"DRAFT",featuredImage:"assets/marketplace-hero.jpg",price:49,listPrice:79,discountPercent:0,category:data.categories[0].slug,categoryName:data.categories[0].name,author:"TownHall Studio",version:"1.0.0",upgradeVersion:"1.0.0",lastUpdated:new Date().toISOString().slice(0,10),sales:0,rating:5,reviewCount:0,moneyBackGuarantee:true,guaranteeDays:30,staffPick:false,badge:"",license:"Single site",included:[""],requirements:"TownHall app (current release).",installation:"",documentation:"",gallery:["assets/marketplace-hero.jpg"],faqs:[{q:"",a:""}],downloadUrl:""});
  function openView(v:string){setView(v);setEditing(v==="add-template"?blank("Template"):v==="add-plugin"?blank("Plugin"):null);}
  function saveProduct(p:Any){const slug=p.slug||p.title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");const prod={...p,slug,included:p.included.filter(Boolean),gallery:p.gallery.filter(Boolean),faqs:p.faqs.filter((f:Any)=>f.q)};const exists=data.products.some((x:Any)=>x.slug===slug);const next={...data,products:exists?data.products.map((x:Any)=>x.slug===slug?prod:x):[prod,...data.products]};persist(next,{action:"saveProduct",product:prod});setEditing(null);setView(prod.type==="Template"?"templates":"plugins");}
- function xls(){const rows=[["Metric","Value"],["Revenue",revenue],["Orders",data.orders.length],["Templates",templates.length],["Plugins",plugins.length],["Pending reviews",pending],[],["Order","Customer","Product","Total","Status"],...data.orders.map((o:Any)=>[o.id,o.customer,o.product,o.total,o.status])];const html=`<table>${rows.map(r=>`<tr>${r.map((c:Any)=>`<td>${c??""}</td>`).join("")}</tr>`).join("")}</table>`;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([html],{type:"application/vnd.ms-excel"}));a.download="marketplace-report.xls";a.click();}
+ function xls(){const rows=[["Metric","Value"],["Total Money",revenue],["Orders",data.orders.length],["Templates",templates.length],["Plugins",plugins.length],["Pending reviews",pending],[],["Order","Customer","Product","Total","Status"],...data.orders.map((o:Any)=>[o.id,o.customer,o.product,o.total,o.status])];const html=`<table>${rows.map(r=>`<tr>${r.map((c:Any)=>`<td>${c??""}</td>`).join("")}</tr>`).join("")}</table>`;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([html],{type:"application/vnd.ms-excel"}));a.download="marketplace-report.xls";a.click();}
  const productList=(list:Any[])=>{const shown=list.filter(p=>(p.title+p.author+p.categoryName).toLowerCase().includes(query.toLowerCase()));return <><div className="admin-toolbar"><input placeholder="Search products…" value={query} onChange={e=>setQuery(e.target.value)}/><button className="admin-btn" onClick={()=>openView(list[0]?.type==="Plugin"?"add-plugin":"add-template")}>+ Add {list[0]?.type||"Product"}</button></div><div className="admin-tablewrap"><table><thead><tr><th>Product</th><th>Vertical</th><th>Author</th><th>Price</th><th>Developer Earns (70%)</th><th>Version</th><th>Sales</th><th>Status</th><th></th></tr></thead><tbody>{shown.map(p=><tr key={p.slug}><td><img src={"/"+p.featuredImage.replace(/^\//,"")} alt=""/><strong>{p.title}</strong>{p.staffPick&&<span className="pill">Staff Pick</span>}</td><td>{p.categoryName}</td><td>{p.author}</td><td>{money(p.price)}{p.discountPercent?` (−${p.discountPercent}%)`:""}</td><td>{money(p.price*0.7)}</td><td>{p.version}</td><td>{p.sales}</td><td>{p.status}</td><td><button onClick={()=>setEditing(structuredClone(p))}>Edit</button> <button className="danger" onClick={()=>{if(confirm("Remove "+p.title+"?"))persist({...data,products:data.products.filter((x:Any)=>x.slug!==p.slug)},{action:"deleteProduct",slug:p.slug});}}>Remove</button></td></tr>)}</tbody></table></div></>;};
  const reviewList=(type:string)=>{const list=data.reviews.filter((r:Any)=>r.type===type);return <div className="admin-cards">{list.map((r:Any)=><article key={r.id} className="admin-card"><strong>{r.productTitle}</strong><span className="pill">{r.status}</span><p>★ {r.rating} — {r.text}</p><small>{r.name} · {r.role}</small><div className="row"><button onClick={()=>persist({...data,reviews:data.reviews.map((x:Any)=>x.id===r.id?{...x,status:"APPROVED"}:x)},{action:"reviewStatus",id:r.id,status:"APPROVED"})}>Approve</button><button onClick={()=>persist({...data,reviews:data.reviews.map((x:Any)=>x.id===r.id?{...x,status:"REJECTED"}:x)},{action:"reviewStatus",id:r.id,status:"REJECTED"})}>Reject</button><button className="danger" onClick={()=>persist({...data,reviews:data.reviews.filter((x:Any)=>x.id!==r.id)},{action:"deleteReview",id:r.id})}>Delete</button></div></article>)}</div>;};
  return <main className={"admin-shell"+(collapsed?" collapsed":"")}>
@@ -87,9 +88,9 @@ export default function AdminApp(){
   </section></main>;
 }
 function Overview({data,templates,plugins,revenue,pending,xls}:Any){
- const [stat,setStat]=useState("revenue"),[timeframe,setTimeframe]=useState("month"),[graph,setGraph]=useState("line");
+ const [stat,setStat]=useState("total-money"),[timeframe,setTimeframe]=useState("month"),[graph,setGraph]=useState("line");
  const total=data.products.length||1;
- const statOptions:[string,string][]=[["revenue","Revenue"],["orders","Orders"],["developer","Developer Earnings (70%)"],["marketplace","Marketplace Share (30%)"],["average","Average Order Value"]];
+ const statOptions:[string,string][]=[["total-money","Total Money"],["gross-sales","Gross Sales (per period)"],["revenue","Revenue"],["orders","Orders"],["developer","Developer Earnings (70%)"],["marketplace","Marketplace Share (30%)"],["average","Average Order Value"]];
  const statLabel=statOptions.find(x=>x[0]===stat)?.[1]||"Revenue";
  const fmt=(v:number)=>stat==="orders"?String(Math.round(v)):money(v);
  const series=useMemo(()=>{
@@ -99,9 +100,10 @@ function Overview({data,templates,plugins,revenue,pending,xls}:Any){
   else if(timeframe==="day"){const end=new Date(now);end.setHours(0,0,0,0);for(let i=29;i>=0;i--){const s=end.getTime()-i*day;buckets.push({label:new Date(s).toLocaleDateString([],{month:"short",day:"numeric"}),start:s,end:s+day,orders:[]});}}
   else if(timeframe==="week"){const end=new Date(now);end.setHours(0,0,0,0);for(let i=11;i>=0;i--){const s=end.getTime()-(i*7+6)*day;buckets.push({label:new Date(s).toLocaleDateString([],{month:"short",day:"numeric"}),start:s,end:s+7*day,orders:[]});}}
   else if(timeframe==="month"){const first=new Date(now.getFullYear(),now.getMonth(),1);const days=new Date(now.getFullYear(),now.getMonth()+1,0).getDate();for(let i=0;i<days;i++){const s=first.getTime()+i*day;buckets.push({label:String(i+1),start:s,end:s+day,orders:[]});}}
+  else if(timeframe==="year"){for(let m=0;m<12;m++){const s=new Date(now.getFullYear(),m,1);const e=new Date(now.getFullYear(),m+1,1);buckets.push({label:s.toLocaleDateString([],{month:"short"}),start:s.getTime(),end:e.getTime(),orders:[]});}}
   else{const count=timeframe==="6months"?6:12;for(let i=count-1;i>=0;i--){const s=new Date(now.getFullYear(),now.getMonth()-i,1);const e=new Date(now.getFullYear(),now.getMonth()-i+1,1);buckets.push({label:s.toLocaleDateString([],{month:"short",year:"2-digit"}),start:s.getTime(),end:e.getTime(),orders:[]});}}
   data.orders.forEach((o:Any)=>{const t=new Date(o.date).getTime();const b=buckets.find(x=>t>=x.start&&t<x.end);if(b)b.orders.push(o);});
-  return buckets.map(b=>{const rev=b.orders.reduce((a:number,o:Any)=>a+o.total,0);const value=stat==="orders"?b.orders.length:stat==="developer"?rev*0.7:stat==="marketplace"?rev*0.3:stat==="average"?(b.orders.length?rev/b.orders.length:0):rev;return{label:b.label,value};});
+  return buckets.map(b=>{const rev=b.orders.reduce((a:number,o:Any)=>a+o.total,0);const value=stat==="orders"?b.orders.length:stat==="total-money"||stat==="gross-sales"?rev:stat==="developer"?rev*0.7:stat==="marketplace"?rev*0.3:stat==="average"?(b.orders.length?rev/b.orders.length:0):rev;return{label:b.label,value};});
  },[data,stat,timeframe]);
  const max=Math.max(...series.map(x=>x.value),1);
  const W=640,H=230,P=34;
@@ -111,10 +113,10 @@ function Overview({data,templates,plugins,revenue,pending,xls}:Any){
  const pieColors=["#2e7cc0","#f59e0b","#155282","#80b0dc","#b57e10","#0f7a94","#665c99","#5c7a3f","#c96f3b","#8a3b2e","#22b8cf","#e4572e"];
  let acc=0;const pieStops=series.filter(x=>x.value>0).map((x,i)=>{const from=pieTotal?acc/pieTotal*100:0;acc+=x.value;const to=pieTotal?acc/pieTotal*100:0;return`${pieColors[i%pieColors.length]} ${from}% ${to}%`;}).join(",");
  return <><div className="admin-toolbar"><button className="admin-btn" onClick={()=>window.print()}>Print Report</button><button className="admin-btn secondary" onClick={xls}>Download XLS</button></div>
- <div className="stat-grid">{[["Revenue",money(revenue)],["Orders",data.orders.length],["Templates",templates.length],["Plugins",plugins.length],["Products",data.products.length],["Pending Reviews",pending],["Designers / Developers",data.users.length],["Sales (catalog)",data.products.reduce((a:number,p:Any)=>a+p.sales,0)],["Developer Earnings (70%)",money(revenue*0.7)],["Marketplace Share (30%)",money(revenue*0.3)]].map(([k,v])=><article className="stat" key={k}><span>{k}</span><strong>{v}</strong></article>)}</div>
+ <div className="stat-grid">{[["Total Money",money(revenue)],["Orders",data.orders.length],["Templates",templates.length],["Plugins",plugins.length],["Products",data.products.length],["Pending Reviews",pending],["Designers / Developers",data.users.length],["Sales (catalog)",data.products.reduce((a:number,p:Any)=>a+p.sales,0)],["Developer Earnings (70%)",money(revenue*0.7)],["Marketplace Share (30%)",money(revenue*0.3)]].map(([k,v])=><article className="stat" key={k}><span>{k}</span><strong>{v}</strong></article>)}</div>
  <div className="admin-grid2"><article className="admin-card"><div className="graph-head"><h2>{statLabel}</h2><div className="graph-controls">
   <label>Statistic<select aria-label="Statistic" value={stat} onChange={e=>setStat(e.target.value)}>{statOptions.map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>
-  <label>Timeframe<select aria-label="Timeframe" value={timeframe} onChange={e=>setTimeframe(e.target.value)}><option value="hour">Hour</option><option value="day">Day</option><option value="week">Week</option><option value="month">Month</option><option value="6months">Last 6 Months</option><option value="year">Past Year</option></select></label>
+  <label>Timeframe<select aria-label="Timeframe" value={timeframe} onChange={e=>setTimeframe(e.target.value)}><option value="hour">Hour</option><option value="day">Day</option><option value="week">Week</option><option value="month">Month</option><option value="6months">Last 6 Months</option><option value="past-year">Past Year</option><option value="year">Year</option></select></label>
   <label>Graph<select aria-label="Graph type" value={graph} onChange={e=>setGraph(e.target.value)}><option value="line">Line</option><option value="bar">Bar</option><option value="area">Area</option><option value="pie">Pie</option><option value="doughnut">Doughnut</option></select></label>
  </div></div>
  {graph==="pie"||graph==="doughnut"?<><div className={"doughnut"+(graph==="pie"?" pie":"")} style={{background:pieTotal?`conic-gradient(${pieStops})`:"#e2e8f0"}}><span>{fmt(pieTotal)}</span></div><div className="graph-legend">{series.filter(x=>x.value>0).map((x,i)=><span key={x.label+i}><i style={{background:pieColors[i%pieColors.length]}}/>{x.label}: {fmt(x.value)}</span>)}{!pieTotal&&<span>No {statLabel.toLowerCase()} in this timeframe.</span>}</div></>
@@ -135,6 +137,17 @@ function ProductEditor({p:initial,categories,onSave,onCancel}:Any){
  const field=(label:string,k:string,type="text")=><label>{label}<input type={type} value={p[k]??""} onChange={e=>set(k,type==="number"?Number(e.target.value):e.target.value)}/></label>;
  const area=(label:string,k:string)=><label className="wide">{label}<textarea rows={4} value={p[k]||""} onChange={e=>set(k,e.target.value)}/></label>;
  return <form className="admin-form" onSubmit={e=>{e.preventDefault();onSave(p);}}>
+  <div className="wide admin-download-panel">
+   <div>
+    <strong>Download this {p.type.toLowerCase()}</strong>
+    <p>{p.title||"Untitled "+p.type} · Version {p.version||"1.0.0"}{p.lastUpdated?` · Last updated ${p.lastUpdated}`:""}</p>
+    <small>{p.downloadUrl?"Downloads the package file from the Package Download URL below.":"No package URL is set, so this downloads a ZIP package generated from this editor (product manifest, README, installation, documentation, FAQ and license details)."}</small>
+   </div>
+   <button type="button" className="admin-btn admin-download-btn" onClick={()=>downloadProductPackage(p)} aria-label={`Download ${p.title||p.type}`}>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
+    Download {p.type}
+   </button>
+  </div>
   {field("Product Title","title")}{field("Slug","slug")}
   <label>Type<select value={p.type} onChange={e=>set("type",e.target.value)}><option>Template</option><option>Plugin</option></select></label>
   <label>Vertical Category<select value={p.category} onChange={e=>{const c=categories.find((x:Any)=>x.slug===e.target.value);setP({...p,category:c.slug,categoryName:c.name});}}>{categories.map((c:Any)=><option key={c.slug} value={c.slug}>{c.name}</option>)}</select></label>
@@ -144,6 +157,7 @@ function ProductEditor({p:initial,categories,onSave,onCancel}:Any){
   {p.featuredImage&&<img className="editor-preview" src={p.featuredImage.startsWith("data:")||p.featuredImage.startsWith("http")?p.featuredImage:"/"+p.featuredImage.replace(/^\//,"")} alt="Featured preview"/>}
   {field("Author","author")}{field("Price ($)","price","number")}{field("List Price ($)","listPrice","number")}{field("Discount %","discountPercent","number")}<label>Developer Earnings (70%)<input readOnly value={money(p.price*0.7)}/></label><label>Marketplace Share (30%)<input readOnly value={money(p.price*0.3)}/></label>
   {field("Version","version")}{field("Upgrade Version","upgradeVersion")}{field("Date Last Updated","lastUpdated","date")}
+  <label className="wide">Package Download URL<input type="url" placeholder="https://example.com/packages/product.zip" value={p.downloadUrl||""} onChange={e=>set("downloadUrl",e.target.value)}/><small className="field-note">Optional. Link to the actual {p.type.toLowerCase()} ZIP/package file. When set, the Download {p.type} button above downloads this file; leave blank to download the generated package from this editor.</small></label>
   <label>Status<select value={p.status} onChange={e=>set("status",e.target.value)}><option>DRAFT</option><option>PUBLISHED</option><option>ARCHIVED</option></select></label>
   {field("License","license")}{field("Badge","badge")}
   <label className="check"><input type="checkbox" checked={p.staffPick} onChange={e=>set("staffPick",e.target.checked)}/> Staff Pick</label>
