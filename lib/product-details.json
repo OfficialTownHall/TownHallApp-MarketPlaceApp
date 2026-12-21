@@ -1,0 +1,4592 @@
+{
+ "member-owned-cooperative-pro": {
+  "listPrice": 208,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Cooperatives",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Member-Owned Cooperative Pro on our TownHall in an afternoon. The cooperative home, petitions and voting layouts is exactly what our member-owned cooperative needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Cooperatives",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Board & committee pages with meeting archives saved our team hours of setup, and support from TownHall Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Cooperatives",
+    "initials": "ER",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $149 for a template built specifically for cooperatives. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Cooperatives",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Member-Owned Cooperative Pro. Cooperative home, petitions and voting layouts was the deciding factor, and it has worked reliably for our cooperatives community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Cooperatives",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Board & committee pages with meeting archives is the feature our staff reach for most, and TownHall Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Cooperatives",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "A complete cooperative home page, member portal and board area in TownHall blue and amber. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Cooperatives",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $149. Member directory and profile styling integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Cooperatives",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Member-Owned Cooperative Pro out to a small group first, then everyone. Annual meeting landing page included earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "patronage-dividend-calculator",
+   "harvest-commons-cooperative",
+   "rural-electric-coop",
+   "member-equity-tracker",
+   "annual-meeting-ballot-box"
+  ]
+ },
+ "rural-electric-coop": {
+  "listPrice": 180,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Cooperatives",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Rural Electric Co-op on our TownHall in an afternoon. The outage & service alert banners is exactly what our member-owned cooperative needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.1.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Cooperatives",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. District map and director pages saved our team hours of setup, and support from CoopWorks Design was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.1.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Cooperatives",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $129 for a template built specifically for cooperatives. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.1.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Cooperatives",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Rural Electric Co-op. Outage & service alert banners was the deciding factor, and it has worked reliably for our cooperatives community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.1.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Cooperatives",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. District map and director pages is the feature our staff reach for most, and CoopWorks Design answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.1.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Cooperatives",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Outage notices, service territory pages and member voting for electric cooperatives. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.1.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Cooperatives",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $129. Annual meeting registration layout integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.1.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Cooperatives",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Rural Electric Co-op out to a small group first, then everyone. Energy-saving tips blog styling earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 2.1.0"
+   }
+  ],
+  "related": [
+   "patronage-dividend-calculator",
+   "member-owned-cooperative-pro",
+   "harvest-commons-cooperative",
+   "member-equity-tracker",
+   "annual-meeting-ballot-box"
+  ]
+ },
+ "patronage-dividend-calculator": {
+  "listPrice": 110,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Cooperatives",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Patronage Dividend Calculator on our TownHall in an afternoon. The cSV import of member purchases is exactly what our member-owned cooperative needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.2.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Cooperatives",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Allocation rules by department saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.2.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Cooperatives",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $79 for a plugin built specifically for cooperatives. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.2.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Cooperatives",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Patronage Dividend Calculator. CSV import of member purchases was the deciding factor, and it has worked reliably for our cooperatives community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.2.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Cooperatives",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Allocation rules by department is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.2.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Cooperatives",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Calculate, allocate and announce patronage dividends from member purchase data. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.2.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Cooperatives",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $79. Member statements (PDF export) integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.2.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Cooperatives",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Patronage Dividend Calculator out to a small group first, then everyone. Board approval workflow earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 3.2.0"
+   }
+  ],
+  "related": [
+   "member-owned-cooperative-pro",
+   "harvest-commons-cooperative",
+   "rural-electric-coop",
+   "member-equity-tracker",
+   "annual-meeting-ballot-box"
+  ]
+ },
+ "member-equity-tracker": {
+  "listPrice": 96,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Cooperatives",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Member Equity Tracker on our TownHall in an afternoon. The capital credit ledger per member is exactly what our member-owned cooperative needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.3.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Cooperatives",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Retirement schedule planner saved our team hours of setup, and support from MemberFirst Labs was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.3.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Cooperatives",
+    "initials": "ER",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $69 for a plugin built specifically for cooperatives. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.3.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Cooperatives",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Member Equity Tracker. Capital credit ledger per member was the deciding factor, and it has worked reliably for our cooperatives community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.3.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Cooperatives",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Retirement schedule planner is the feature our staff reach for most, and MemberFirst Labs answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.3.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Cooperatives",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Track member equity, capital credits and retirement schedules in the admin panel. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.3.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Cooperatives",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $69. Member-facing balance widget integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.3.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Cooperatives",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Member Equity Tracker out to a small group first, then everyone. Audit-ready export reports earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.3.0"
+   }
+  ],
+  "related": [
+   "patronage-dividend-calculator",
+   "member-owned-cooperative-pro",
+   "harvest-commons-cooperative",
+   "rural-electric-coop",
+   "annual-meeting-ballot-box"
+  ]
+ },
+ "mission-impact": {
+  "listPrice": 166,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Non-Profits",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Mission Impact on our TownHall in an afternoon. The impact statistics hero section is exactly what our nonprofit organization needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Non-Profits",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Program & campaign pages saved our team hours of setup, and support from CoopWorks Design was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Non-Profits",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $119 for a template built specifically for non-profits. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Non-Profits",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Mission Impact. Impact statistics hero section was the deciding factor, and it has worked reliably for our non-profits community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Non-Profits",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Program & campaign pages is the feature our staff reach for most, and CoopWorks Design answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Non-Profits",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Story-first pages for causes: impact stats, programs and volunteer calls to action. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Non-Profits",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $119. Volunteer signup layouts integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Non-Profits",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Mission Impact out to a small group first, then everyone. Donor recognition wall earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.1.0"
+   }
+  ],
+  "related": [
+   "donor-giving-suite",
+   "community-action-network",
+   "charity-gala-fundraising",
+   "grant-deadline-tracker",
+   "volunteer-hours"
+  ]
+ },
+ "charity-gala-fundraising": {
+  "listPrice": 138,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Non-Profits",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Charity Gala & Fundraising on our TownHall in an afternoon. The gala event landing page is exactly what our nonprofit organization needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.2.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Non-Profits",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Silent auction item grids saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.2.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Non-Profits",
+    "initials": "JL",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $99 for a template built specifically for non-profits. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.2.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Non-Profits",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Charity Gala & Fundraising. Gala event landing page was the deciding factor, and it has worked reliably for our non-profits community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.2.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Non-Profits",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Silent auction item grids is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.2.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Non-Profits",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Event, auction and fundraising campaign pages with sponsor recognition built in. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.2.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Non-Profits",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $99. Sponsor logo tiers integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.2.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Non-Profits",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Charity Gala & Fundraising out to a small group first, then everyone. Ticket & table layouts earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 2.2.0"
+   }
+  ],
+  "related": [
+   "donor-giving-suite",
+   "mission-impact",
+   "community-action-network",
+   "grant-deadline-tracker",
+   "volunteer-hours"
+  ]
+ },
+ "donor-giving-suite": {
+  "listPrice": 124,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Non-Profits",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Donor Giving Suite on our TownHall in an afternoon. The one-time & monthly giving forms is exactly what our nonprofit organization needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.3.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Non-Profits",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Donor tier badges on profiles saved our team hours of setup, and support from MemberFirst Labs was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.3.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Non-Profits",
+    "initials": "ER",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $89 for a plugin built specifically for non-profits. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.3.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Non-Profits",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Donor Giving Suite. One-time & monthly giving forms was the deciding factor, and it has worked reliably for our non-profits community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.3.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Non-Profits",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Donor tier badges on profiles is the feature our staff reach for most, and MemberFirst Labs answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.3.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Non-Profits",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Recurring giving, donor tiers and thank-you automation for TownHall sites. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.3.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Non-Profits",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $89. Automatic thank-you emails integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.3.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Non-Profits",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Donor Giving Suite out to a small group first, then everyone. Giving reports by campaign earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 3.3.0"
+   }
+  ],
+  "related": [
+   "mission-impact",
+   "community-action-network",
+   "charity-gala-fundraising",
+   "grant-deadline-tracker",
+   "volunteer-hours"
+  ]
+ },
+ "volunteer-hours": {
+  "listPrice": 68,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Non-Profits",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Volunteer Hours Manager on our TownHall in an afternoon. The shift calendar & signups is exactly what our nonprofit organization needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Non-Profits",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Hour logging with approvals saved our team hours of setup, and support from Northstar Themes was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Non-Profits",
+    "initials": "MB",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $49 for a plugin built specifically for non-profits. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Non-Profits",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Volunteer Hours Manager. Shift calendar & signups was the deciding factor, and it has worked reliably for our non-profits community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Non-Profits",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Hour logging with approvals is the feature our staff reach for most, and Northstar Themes answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Non-Profits",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Shifts, signups and hour tracking for volunteer-powered organizations. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Non-Profits",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $49. Volunteer leaderboard integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Non-Profits",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Volunteer Hours Manager out to a small group first, then everyone. Export for grant reporting earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.4.0"
+   }
+  ],
+  "related": [
+   "donor-giving-suite",
+   "mission-impact",
+   "community-action-network",
+   "charity-gala-fundraising",
+   "grant-deadline-tracker"
+  ]
+ },
+ "harbor-federal-member-portal": {
+  "listPrice": 250,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Credit Unions",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Harbor Federal Member Portal on our TownHall in an afternoon. The rates & product showcase pages is exactly what our credit union needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Credit Unions",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Board election voting layouts saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Credit Unions",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $179 for a template built specifically for credit unions. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Credit Unions",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Harbor Federal Member Portal. Rates & product showcase pages was the deciding factor, and it has worked reliably for our credit unions community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Credit Unions",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Board election voting layouts is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Credit Unions",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "A trustworthy member portal with rates, board governance and member voting. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Credit Unions",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $179. Branch & ATM locator styling integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.2.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Credit Unions",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Harbor Federal Member Portal out to a small group first, then everyone. Member education blog earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.2.0"
+   }
+  ],
+  "related": [
+   "community-first-credit-union",
+   "loan-application-tracker",
+   "financial-literacy-academy",
+   "youth-savings-club",
+   "rate-alert-cd-maturity"
+  ]
+ },
+ "youth-savings-club": {
+  "listPrice": 124,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Credit Unions",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Youth Savings Club on our TownHall in an afternoon. The youth account landing pages is exactly what our credit union needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.3.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Credit Unions",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Savings challenge leaderboards saved our team hours of setup, and support from MemberFirst Labs was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.3.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Credit Unions",
+    "initials": "ER",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $89 for a template built specifically for credit unions. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.3.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Credit Unions",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Youth Savings Club. Youth account landing pages was the deciding factor, and it has worked reliably for our credit unions community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.3.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Credit Unions",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Savings challenge leaderboards is the feature our staff reach for most, and MemberFirst Labs answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.3.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Credit Unions",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Bright, friendly pages for youth accounts, school branches and savings challenges. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.3.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Credit Unions",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $89. Parent resource center integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.3.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Credit Unions",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Youth Savings Club out to a small group first, then everyone. School branch pages earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 2.3.0"
+   }
+  ],
+  "related": [
+   "community-first-credit-union",
+   "harbor-federal-member-portal",
+   "loan-application-tracker",
+   "financial-literacy-academy",
+   "rate-alert-cd-maturity"
+  ]
+ },
+ "loan-application-tracker": {
+  "listPrice": 166,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Credit Unions",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Loan Application Tracker on our TownHall in an afternoon. The application status timeline is exactly what our credit union needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.4.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Credit Unions",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Document upload checklist saved our team hours of setup, and support from Northstar Themes was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.4.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Credit Unions",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $119 for a plugin built specifically for credit unions. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.4.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Credit Unions",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Loan Application Tracker. Application status timeline was the deciding factor, and it has worked reliably for our credit unions community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.4.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Credit Unions",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Document upload checklist is the feature our staff reach for most, and Northstar Themes answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.4.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Credit Unions",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Let members follow loan applications from submission to decision inside TownHall. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.4.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Credit Unions",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $119. Staff assignment & notes integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.4.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Credit Unions",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Loan Application Tracker out to a small group first, then everyone. Member email notifications earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 3.4.0"
+   }
+  ],
+  "related": [
+   "community-first-credit-union",
+   "harbor-federal-member-portal",
+   "financial-literacy-academy",
+   "youth-savings-club",
+   "rate-alert-cd-maturity"
+  ]
+ },
+ "financial-literacy-academy": {
+  "listPrice": 110,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Credit Unions",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Financial Literacy Academy on our TownHall in an afternoon. The lesson & quiz builder is exactly what our credit union needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Credit Unions",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Completion certificates saved our team hours of setup, and support from OpenBoard Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Credit Unions",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $79 for a plugin built specifically for credit unions. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Credit Unions",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Financial Literacy Academy. Lesson & quiz builder was the deciding factor, and it has worked reliably for our credit unions community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Credit Unions",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Completion certificates is the feature our staff reach for most, and OpenBoard Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Credit Unions",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Courses, quizzes and certificates that teach members money skills. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Credit Unions",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $79. Member progress tracking integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.5.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Credit Unions",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Financial Literacy Academy out to a small group first, then everyone. Board-ready participation reports earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.5.0"
+   }
+  ],
+  "related": [
+   "community-first-credit-union",
+   "harbor-federal-member-portal",
+   "loan-application-tracker",
+   "youth-savings-club",
+   "rate-alert-cd-maturity"
+  ]
+ },
+ "maple-grove-community": {
+  "listPrice": 180,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Home Owner Associations",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Maple Grove Community on our TownHall in an afternoon. The community news & announcements is exactly what our homeowners association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.3.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Home Owner Associations",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Document library styling saved our team hours of setup, and support from MemberFirst Labs was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.3.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Home Owner Associations",
+    "initials": "ER",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $129 for a template built specifically for home owner associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.3.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Home Owner Associations",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Maple Grove Community. Community news & announcements was the deciding factor, and it has worked reliably for our home owner associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.3.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Home Owner Associations",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Document library styling is the feature our staff reach for most, and MemberFirst Labs answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.3.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Home Owner Associations",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Neighborhood news, documents, amenities and board voting for HOAs. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.3.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Home Owner Associations",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $129. Amenity showcase pages integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.3.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Home Owner Associations",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Maple Grove Community out to a small group first, then everyone. Board election layouts earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.3.0"
+   }
+  ],
+  "related": [
+   "architectural-request-manager",
+   "lakeside-estates-hoa",
+   "condo-townhome-living",
+   "amenity-reservation",
+   "parking-permit-manager"
+  ]
+ },
+ "condo-townhome-living": {
+  "listPrice": 152,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Home Owner Associations",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Condo & Townhome Living on our TownHall in an afternoon. The building notice board is exactly what our homeowners association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.4.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Home Owner Associations",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Resident resource center saved our team hours of setup, and support from Northstar Themes was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.4.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Home Owner Associations",
+    "initials": "MB",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $109 for a template built specifically for home owner associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.4.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Home Owner Associations",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Condo & Townhome Living. Building notice board was the deciding factor, and it has worked reliably for our home owner associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.4.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Home Owner Associations",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Resident resource center is the feature our staff reach for most, and Northstar Themes answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.4.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Home Owner Associations",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Building notices, resident resources and committee pages for condo associations. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.4.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Home Owner Associations",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $109. Committee pages integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.4.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Home Owner Associations",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Condo & Townhome Living out to a small group first, then everyone. Move-in / move-out guides earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 2.4.0"
+   }
+  ],
+  "related": [
+   "maple-grove-community",
+   "architectural-request-manager",
+   "lakeside-estates-hoa",
+   "amenity-reservation",
+   "parking-permit-manager"
+  ]
+ },
+ "architectural-request-manager": {
+  "listPrice": 96,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Home Owner Associations",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Architectural Request Manager on our TownHall in an afternoon. The request forms with photo uploads is exactly what our homeowners association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.5.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Home Owner Associations",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Committee review & voting saved our team hours of setup, and support from OpenBoard Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.5.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Home Owner Associations",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $69 for a plugin built specifically for home owner associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.5.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Home Owner Associations",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Architectural Request Manager. Request forms with photo uploads was the deciding factor, and it has worked reliably for our home owner associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.5.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Home Owner Associations",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Committee review & voting is the feature our staff reach for most, and OpenBoard Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.5.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Home Owner Associations",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Homeowners submit exterior-change requests; committees review and vote online. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.5.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Home Owner Associations",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $69. Approval letters generated integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.5.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Home Owner Associations",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Architectural Request Manager out to a small group first, then everyone. Deadline reminders earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 3.5.0"
+   }
+  ],
+  "related": [
+   "maple-grove-community",
+   "lakeside-estates-hoa",
+   "condo-townhome-living",
+   "amenity-reservation",
+   "parking-permit-manager"
+  ]
+ },
+ "amenity-reservation": {
+  "listPrice": 82,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Home Owner Associations",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Amenity Reservation on our TownHall in an afternoon. The visual booking calendar is exactly what our homeowners association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.6.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Home Owner Associations",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Deposit & fee tracking saved our team hours of setup, and support from TownHall Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.6.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Home Owner Associations",
+    "initials": "ER",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $59 for a plugin built specifically for home owner associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.6.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Home Owner Associations",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Amenity Reservation. Visual booking calendar was the deciding factor, and it has worked reliably for our home owner associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.6.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Home Owner Associations",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Deposit & fee tracking is the feature our staff reach for most, and TownHall Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.6.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Home Owner Associations",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Reserve the clubhouse, pool, courts and guest parking without the phone tag. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.6.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Home Owner Associations",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $59. Resident confirmation emails integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.6.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Home Owner Associations",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Amenity Reservation out to a small group first, then everyone. Blackout dates & rules earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.6.0"
+   }
+  ],
+  "related": [
+   "maple-grove-community",
+   "architectural-request-manager",
+   "lakeside-estates-hoa",
+   "condo-townhome-living",
+   "parking-permit-manager"
+  ]
+ },
+ "city-of-riverton-civic": {
+  "listPrice": 278,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Local Governments",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed City of Riverton Civic on our TownHall in an afternoon. The council agenda & minutes layouts is exactly what our city government needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Local Governments",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Public notice postings saved our team hours of setup, and support from Northstar Themes was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Local Governments",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $199 for a template built specifically for local governments. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Local Governments",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing City of Riverton Civic. Council agenda & minutes layouts was the deciding factor, and it has worked reliably for our local governments community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Local Governments",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Public notice postings is the feature our staff reach for most, and Northstar Themes answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Local Governments",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "A civic home for council agendas, public notices, petitions and open meetings. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Local Governments",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $199. Resident petition pages integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.4.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Local Governments",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled City of Riverton Civic out to a small group first, then everyone. Department directory earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.4.0"
+   }
+  ],
+  "related": [
+   "permit-license-tracker",
+   "township-borough-portal",
+   "county-services-portal",
+   "public-records-request",
+   "agenda-minutes-publisher"
+  ]
+ },
+ "county-services-portal": {
+  "listPrice": 236,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Local Governments",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed County Services Portal on our TownHall in an afternoon. The service directory with search is exactly what our city government needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.5.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Local Governments",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Downloadable forms library saved our team hours of setup, and support from OpenBoard Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.5.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Local Governments",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $169 for a template built specifically for local governments. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.5.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Local Governments",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing County Services Portal. Service directory with search was the deciding factor, and it has worked reliably for our local governments community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.5.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Local Governments",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Downloadable forms library is the feature our staff reach for most, and OpenBoard Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.5.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Local Governments",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Services, forms and meeting calendars for county governments and boards. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.5.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Local Governments",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $169. Board meeting calendar integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.5.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Local Governments",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled County Services Portal out to a small group first, then everyone. Emergency alert banners earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 2.5.0"
+   }
+  ],
+  "related": [
+   "city-of-riverton-civic",
+   "permit-license-tracker",
+   "township-borough-portal",
+   "public-records-request",
+   "agenda-minutes-publisher"
+  ]
+ },
+ "public-records-request": {
+  "listPrice": 138,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Local Governments",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Public Records Request on our TownHall in an afternoon. The online request intake form is exactly what our city government needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.6.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Local Governments",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Deadline countdown & alerts saved our team hours of setup, and support from TownHall Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.6.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Local Governments",
+    "initials": "ER",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $99 for a plugin built specifically for local governments. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.6.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Local Governments",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Public Records Request. Online request intake form was the deciding factor, and it has worked reliably for our local governments community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.6.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Local Governments",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Deadline countdown & alerts is the feature our staff reach for most, and TownHall Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.6.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Local Governments",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Intake, track and fulfill public records requests with statutory deadlines. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.6.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Local Governments",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $99. Fee estimation & tracking integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.6.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Local Governments",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Public Records Request out to a small group first, then everyone. Redaction checklist earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 3.6.0"
+   }
+  ],
+  "related": [
+   "city-of-riverton-civic",
+   "permit-license-tracker",
+   "township-borough-portal",
+   "county-services-portal",
+   "agenda-minutes-publisher"
+  ]
+ },
+ "permit-license-tracker": {
+  "listPrice": 180,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Local Governments",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Permit & License Tracker on our TownHall in an afternoon. The permit application forms is exactly what our city government needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Local Governments",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Inspection scheduling saved our team hours of setup, and support from CoopWorks Design was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Local Governments",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $129 for a plugin built specifically for local governments. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Local Governments",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Permit & License Tracker. Permit application forms was the deciding factor, and it has worked reliably for our local governments community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Local Governments",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Inspection scheduling is the feature our staff reach for most, and CoopWorks Design answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Local Governments",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Residents apply for permits and licenses and follow every step online. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Local Governments",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $129. Status notifications integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Local Governments",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Permit & License Tracker out to a small group first, then everyone. Staff review queues earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.7.0"
+   }
+  ],
+  "related": [
+   "city-of-riverton-civic",
+   "township-borough-portal",
+   "county-services-portal",
+   "public-records-request",
+   "agenda-minutes-publisher"
+  ]
+ },
+ "willow-creek-health-alliance": {
+  "listPrice": 250,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Healthcare",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Willow Creek Health Alliance on our TownHall in an afternoon. The provider & clinic directory is exactly what our healthcare alliance needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Healthcare",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Board & committee pages saved our team hours of setup, and support from OpenBoard Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Healthcare",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $179 for a template built specifically for healthcare. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Healthcare",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Willow Creek Health Alliance. Provider & clinic directory was the deciding factor, and it has worked reliably for our healthcare community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Healthcare",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Board & committee pages is the feature our staff reach for most, and OpenBoard Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Healthcare",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Provider directories, board governance and patient community pages. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.5.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Healthcare",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $179. Patient education blog integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.5.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Healthcare",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Willow Creek Health Alliance out to a small group first, then everyone. Community health events earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.5.0"
+   }
+  ],
+  "related": [
+   "appointment-reminders",
+   "senior-care-community",
+   "patient-education-library",
+   "clinic-patient-community",
+   "wellness-challenge"
+  ]
+ },
+ "clinic-patient-community": {
+  "listPrice": 194,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Healthcare",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Clinic & Patient Community on our TownHall in an afternoon. The accessible large-type layouts is exactly what our healthcare alliance needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.6.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Healthcare",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Support group pages saved our team hours of setup, and support from TownHall Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.6.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Healthcare",
+    "initials": "ER",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $139 for a template built specifically for healthcare. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.6.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Healthcare",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Clinic & Patient Community. Accessible large-type layouts was the deciding factor, and it has worked reliably for our healthcare community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.6.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Healthcare",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Support group pages is the feature our staff reach for most, and TownHall Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.6.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Healthcare",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Warm, accessible pages for clinics, support groups and patient resources. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.6.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Healthcare",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $139. Patient resource library integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.6.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Healthcare",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Clinic & Patient Community out to a small group first, then everyone. Appointment request forms earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 2.6.0"
+   }
+  ],
+  "related": [
+   "appointment-reminders",
+   "senior-care-community",
+   "willow-creek-health-alliance",
+   "patient-education-library",
+   "wellness-challenge"
+  ]
+ },
+ "appointment-reminders": {
+  "listPrice": 124,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Healthcare",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Appointment Reminders on our TownHall in an afternoon. The automated reminder schedules is exactly what our healthcare alliance needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.7.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Healthcare",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Confirm / reschedule links saved our team hours of setup, and support from CoopWorks Design was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.7.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Healthcare",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $89 for a plugin built specifically for healthcare. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.7.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Healthcare",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Appointment Reminders. Automated reminder schedules was the deciding factor, and it has worked reliably for our healthcare community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.7.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Healthcare",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Confirm / reschedule links is the feature our staff reach for most, and CoopWorks Design answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.7.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Healthcare",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Email and on-site reminders that cut no-shows for clinics and programs. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.7.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Healthcare",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $89. No-show reporting integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.7.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Healthcare",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Appointment Reminders out to a small group first, then everyone. Program session reminders earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 3.7.0"
+   }
+  ],
+  "related": [
+   "senior-care-community",
+   "willow-creek-health-alliance",
+   "patient-education-library",
+   "clinic-patient-community",
+   "wellness-challenge"
+  ]
+ },
+ "wellness-challenge": {
+  "listPrice": 82,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Healthcare",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Wellness Challenge on our TownHall in an afternoon. The team & individual challenges is exactly what our healthcare alliance needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Healthcare",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Daily check-in tracking saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Healthcare",
+    "initials": "JL",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $59 for a plugin built specifically for healthcare. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Healthcare",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Wellness Challenge. Team & individual challenges was the deciding factor, and it has worked reliably for our healthcare community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Healthcare",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Daily check-in tracking is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Healthcare",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Team step, hydration and healthy-habit challenges for members and staff. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Healthcare",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $59. Leaderboards & badges integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.8.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Healthcare",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Wellness Challenge out to a small group first, then everyone. Prize drawing export earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.8.0"
+   }
+  ],
+  "related": [
+   "appointment-reminders",
+   "senior-care-community",
+   "willow-creek-health-alliance",
+   "patient-education-library",
+   "clinic-patient-community"
+  ]
+ },
+ "riverbend-school-district": {
+  "listPrice": 236,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Education",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Riverbend School District on our TownHall in an afternoon. The school board meeting layouts is exactly what our school district needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.6.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Education",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Individual school pages saved our team hours of setup, and support from TownHall Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.6.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Education",
+    "initials": "ER",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $169 for a template built specifically for education. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.6.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Education",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Riverbend School District. School board meeting layouts was the deciding factor, and it has worked reliably for our education community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.6.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Education",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Individual school pages is the feature our staff reach for most, and TownHall Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.6.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Education",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Board meetings, school pages and parent engagement for districts. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.6.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Education",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $169. Parent announcement center integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.6.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Education",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Riverbend School District out to a small group first, then everyone. Bond & levy information pages earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.6.0"
+   }
+  ],
+  "related": [
+   "parent-teacher-conferences",
+   "charter-school-community",
+   "alumni-foundation",
+   "course-catalog-enrollment",
+   "bus-route-pickup-alerts"
+  ]
+ },
+ "alumni-foundation": {
+  "listPrice": 166,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Education",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Alumni & Foundation on our TownHall in an afternoon. The class notes & directory is exactly what our school district needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.7.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Education",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Giving campaign pages saved our team hours of setup, and support from CoopWorks Design was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.7.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Education",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $119 for a template built specifically for education. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.7.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Education",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Alumni & Foundation. Class notes & directory was the deciding factor, and it has worked reliably for our education community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.7.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Education",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Giving campaign pages is the feature our staff reach for most, and CoopWorks Design answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.7.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Education",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Class notes, giving campaigns and alumni events with a classic academic feel. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.7.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Education",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $119. Reunion event layouts integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.7.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Education",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Alumni & Foundation out to a small group first, then everyone. Scholarship showcase earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 2.7.0"
+   }
+  ],
+  "related": [
+   "riverbend-school-district",
+   "parent-teacher-conferences",
+   "charter-school-community",
+   "course-catalog-enrollment",
+   "bus-route-pickup-alerts"
+  ]
+ },
+ "course-catalog-enrollment": {
+  "listPrice": 138,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Education",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Course Catalog & Enrollment on our TownHall in an afternoon. The course catalog with categories is exactly what our school district needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.8.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Education",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Enrollment & waitlists saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.8.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Education",
+    "initials": "JL",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $99 for a plugin built specifically for education. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.8.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Education",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Course Catalog & Enrollment. Course catalog with categories was the deciding factor, and it has worked reliably for our education community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.8.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Education",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Enrollment & waitlists is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.8.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Education",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Publish courses and let members enroll, pay and track completion. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.8.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Education",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $99. Instructor pages integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.8.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Education",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Course Catalog & Enrollment out to a small group first, then everyone. Completion tracking earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 3.8.0"
+   }
+  ],
+  "related": [
+   "riverbend-school-district",
+   "parent-teacher-conferences",
+   "charter-school-community",
+   "alumni-foundation",
+   "bus-route-pickup-alerts"
+  ]
+ },
+ "parent-teacher-conferences": {
+  "listPrice": 68,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Education",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Parent-Teacher Conference Scheduler on our TownHall in an afternoon. The teacher availability setup is exactly what our school district needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Education",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Parent booking flow saved our team hours of setup, and support from MemberFirst Labs was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Education",
+    "initials": "ER",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $49 for a plugin built specifically for education. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Education",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Parent-Teacher Conference Scheduler. Teacher availability setup was the deciding factor, and it has worked reliably for our education community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Education",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Parent booking flow is the feature our staff reach for most, and MemberFirst Labs answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Education",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Parents book conference slots; teachers manage their day in one view. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Education",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $49. Reminder emails integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Education",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Parent-Teacher Conference Scheduler out to a small group first, then everyone. Day-of schedule printouts earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "riverbend-school-district",
+   "charter-school-community",
+   "alumni-foundation",
+   "course-catalog-enrollment",
+   "bus-route-pickup-alerts"
+  ]
+ },
+ "northstar-tech-collective": {
+  "listPrice": 208,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Technology",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Northstar Technology Collective on our TownHall in an afternoon. The project showcase grids is exactly what our technology collective needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Technology",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Meetup & event pages saved our team hours of setup, and support from CoopWorks Design was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Technology",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $149 for a template built specifically for technology. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Technology",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Northstar Technology Collective. Project showcase grids was the deciding factor, and it has worked reliably for our technology community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Technology",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Meetup & event pages is the feature our staff reach for most, and CoopWorks Design answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Technology",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "A sharp, modern home for tech collectives, meetups and member projects. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Technology",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $149. Member skill directory integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.7.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Technology",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Northstar Technology Collective out to a small group first, then everyone. Sponsor recognition earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.7.0"
+   }
+  ],
+  "related": [
+   "open-source-project-hub",
+   "saas-user-community",
+   "developer-api-keys",
+   "release-notes-changelog",
+   "status-page-incident-alerts"
+  ]
+ },
+ "open-source-project-hub": {
+  "listPrice": 180,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Technology",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Open Source Project Hub on our TownHall in an afternoon. The release & roadmap pages is exactly what our technology collective needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.8.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Technology",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Contributor wall saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.8.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Technology",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $129 for a template built specifically for technology. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.8.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Technology",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Open Source Project Hub. Release & roadmap pages was the deciding factor, and it has worked reliably for our technology community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.8.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Technology",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Contributor wall is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.8.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Technology",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Releases, roadmaps, contributors and governance for open-source projects. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.8.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Technology",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $129. Governance & voting layouts integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.8.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Technology",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Open Source Project Hub out to a small group first, then everyone. Documentation landing pages earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 2.8.0"
+   }
+  ],
+  "related": [
+   "northstar-tech-collective",
+   "saas-user-community",
+   "developer-api-keys",
+   "release-notes-changelog",
+   "status-page-incident-alerts"
+  ]
+ },
+ "release-notes-changelog": {
+  "listPrice": 54,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Technology",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Release Notes & Changelog on our TownHall in an afternoon. The versioned changelog pages is exactly what our technology collective needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.0.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Technology",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Subscribe-to-updates emails saved our team hours of setup, and support from MemberFirst Labs was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.0.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Technology",
+    "initials": "ER",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $39 for a plugin built specifically for technology. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.0.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Technology",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Release Notes & Changelog. Versioned changelog pages was the deciding factor, and it has worked reliably for our technology community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Technology",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Subscribe-to-updates emails is the feature our staff reach for most, and MemberFirst Labs answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Technology",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Publish beautiful release notes and notify members of every update. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.0.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Technology",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $39. Breaking-change highlights integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.0.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Technology",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Release Notes & Changelog out to a small group first, then everyone. RSS & JSON feeds earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 3.0.0"
+   }
+  ],
+  "related": [
+   "northstar-tech-collective",
+   "open-source-project-hub",
+   "saas-user-community",
+   "developer-api-keys",
+   "status-page-incident-alerts"
+  ]
+ },
+ "developer-api-keys": {
+  "listPrice": 110,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Technology",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Developer API Keys on our TownHall in an afternoon. The self-service key creation is exactly what our technology collective needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Technology",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Scope & rate-limit controls saved our team hours of setup, and support from Northstar Themes was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Technology",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $79 for a plugin built specifically for technology. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Technology",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Developer API Keys. Self-service key creation was the deciding factor, and it has worked reliably for our technology community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Technology",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Scope & rate-limit controls is the feature our staff reach for most, and Northstar Themes answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Technology",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Issue, scope and revoke API keys for members building on your TownHall. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Technology",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $79. Usage dashboards integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.1.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Technology",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Developer API Keys out to a small group first, then everyone. Instant revocation earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.1.0"
+   }
+  ],
+  "related": [
+   "northstar-tech-collective",
+   "open-source-project-hub",
+   "saas-user-community",
+   "release-notes-changelog",
+   "status-page-incident-alerts"
+  ]
+ },
+ "united-builders-trade": {
+  "listPrice": 222,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Trade Associations",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed United Builders Trade Association on our TownHall in an afternoon. The member company directory is exactly what our trade association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Trade Associations",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Advocacy & legislative updates saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Trade Associations",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $159 for a template built specifically for trade associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Trade Associations",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing United Builders Trade Association. Member company directory was the deciding factor, and it has worked reliably for our trade associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Trade Associations",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Advocacy & legislative updates is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Trade Associations",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Member directory, advocacy updates and events for trade associations. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.8.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Trade Associations",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $159. Conference & expo pages integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.8.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Trade Associations",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled United Builders Trade Association out to a small group first, then everyone. Committee workspaces earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.8.0"
+   }
+  ],
+  "related": [
+   "certification-ce-credits",
+   "contractors-association-hub",
+   "job-board-career-center",
+   "professional-association-pro",
+   "expo-booth-manager"
+  ]
+ },
+ "professional-association-pro": {
+  "listPrice": 194,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Trade Associations",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Professional Association Pro on our TownHall in an afternoon. The chapter landing pages is exactly what our trade association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.0.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Trade Associations",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Credential showcase saved our team hours of setup, and support from MemberFirst Labs was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.0.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Trade Associations",
+    "initials": "ER",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $139 for a template built specifically for trade associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 2.0.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Trade Associations",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Professional Association Pro. Chapter landing pages was the deciding factor, and it has worked reliably for our trade associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Trade Associations",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Credential showcase is the feature our staff reach for most, and MemberFirst Labs answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 2.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Trade Associations",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Chapters, credentials and member benefits for professional associations. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.0.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Trade Associations",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $139. Member benefits center integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 2.0.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Trade Associations",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Professional Association Pro out to a small group first, then everyone. Annual conference layouts earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 2.0.0"
+   }
+  ],
+  "related": [
+   "certification-ce-credits",
+   "contractors-association-hub",
+   "united-builders-trade",
+   "job-board-career-center",
+   "expo-booth-manager"
+  ]
+ },
+ "certification-ce-credits": {
+  "listPrice": 166,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Trade Associations",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Certification & CE Credits on our TownHall in an afternoon. The cE credit ledger is exactly what our trade association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.1.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Trade Associations",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Certificate generation saved our team hours of setup, and support from Northstar Themes was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.1.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Trade Associations",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $119 for a plugin built specifically for trade associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 3.1.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Trade Associations",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Certification & CE Credits. CE credit ledger was the deciding factor, and it has worked reliably for our trade associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.1.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Trade Associations",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Certificate generation is the feature our staff reach for most, and Northstar Themes answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 3.1.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Trade Associations",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Track certifications and continuing-education credits with renewal reminders. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.1.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Trade Associations",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $119. Renewal reminders integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 3.1.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Trade Associations",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Certification & CE Credits out to a small group first, then everyone. Audit exports earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 3.1.0"
+   }
+  ],
+  "related": [
+   "contractors-association-hub",
+   "united-builders-trade",
+   "job-board-career-center",
+   "professional-association-pro",
+   "expo-booth-manager"
+  ]
+ },
+ "job-board-career-center": {
+  "listPrice": 124,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Trade Associations",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Job Board & Career Center on our TownHall in an afternoon. The employer job postings is exactly what our trade association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Trade Associations",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Resume & profile apply saved our team hours of setup, and support from OpenBoard Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Trade Associations",
+    "initials": "JL",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $89 for a plugin built specifically for trade associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Trade Associations",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Job Board & Career Center. Employer job postings was the deciding factor, and it has worked reliably for our trade associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Trade Associations",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Resume & profile apply is the feature our staff reach for most, and OpenBoard Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Trade Associations",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Member companies post jobs; members apply with their TownHall profile. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.2.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Trade Associations",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $89. Featured listing upsells integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.2.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Trade Associations",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Job Board & Career Center out to a small group first, then everyone. Application tracking earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.2.0"
+   }
+  ],
+  "related": [
+   "certification-ce-credits",
+   "contractors-association-hub",
+   "united-builders-trade",
+   "professional-association-pro",
+   "expo-booth-manager"
+  ]
+ },
+ "harvest-commons-cooperative": {
+  "listPrice": 195,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Cooperatives",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Harvest Commons Cooperative on our TownHall in an afternoon. The producer & grower profile pages is exactly what our member-owned cooperative needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Cooperatives",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Weekly specials and seasonal features saved our team hours of setup, and support from CoopWorks Design was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Cooperatives",
+    "initials": "ER",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $139 for a template built specifically for cooperatives. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Cooperatives",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Harvest Commons Cooperative. Producer & grower profile pages was the deciding factor, and it has worked reliably for our cooperatives community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Cooperatives",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Weekly specials and seasonal features is the feature our staff reach for most, and CoopWorks Design answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Cooperatives",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Producer profiles, weekly specials and member-owner pages for food and farm cooperatives. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Cooperatives",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $139. Member-owner meeting layouts integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Cooperatives",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Harvest Commons Cooperative out to a small group first, then everyone. Local food story blog styling earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "patronage-dividend-calculator",
+   "member-owned-cooperative-pro",
+   "rural-electric-coop",
+   "member-equity-tracker",
+   "annual-meeting-ballot-box"
+  ]
+ },
+ "annual-meeting-ballot-box": {
+  "listPrice": 83,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Cooperatives",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Annual Meeting Ballot Box on our TownHall in an afternoon. The proxy assignment forms is exactly what our member-owned cooperative needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Cooperatives",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Quorum tracker with live count saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Cooperatives",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $59 for a plugin built specifically for cooperatives. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Cooperatives",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Annual Meeting Ballot Box. Proxy assignment forms was the deciding factor, and it has worked reliably for our cooperatives community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Cooperatives",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Quorum tracker with live count is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Cooperatives",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Proxy forms, quorum tracking and certified ballot tallies for cooperative annual meetings. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Cooperatives",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $59. Certified results export integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Cooperatives",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Annual Meeting Ballot Box out to a small group first, then everyone. Director election ballots earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "patronage-dividend-calculator",
+   "member-owned-cooperative-pro",
+   "harvest-commons-cooperative",
+   "rural-electric-coop",
+   "member-equity-tracker"
+  ]
+ },
+ "community-action-network": {
+  "listPrice": 181,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Non-Profits",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Community Action Network on our TownHall in an afternoon. The program & service directory is exactly what our nonprofit organization needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Non-Profits",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Neighborhood resource pages saved our team hours of setup, and support from MemberFirst Labs was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Non-Profits",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $129 for a template built specifically for non-profits. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Non-Profits",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Community Action Network. Program & service directory was the deciding factor, and it has worked reliably for our non-profits community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Non-Profits",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Neighborhood resource pages is the feature our staff reach for most, and MemberFirst Labs answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Non-Profits",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Program directories, resource guides and neighborhood pages for community nonprofits. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Non-Profits",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $129. Volunteer opportunity board integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Non-Profits",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Community Action Network out to a small group first, then everyone. Impact report layouts earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "donor-giving-suite",
+   "mission-impact",
+   "charity-gala-fundraising",
+   "grant-deadline-tracker",
+   "volunteer-hours"
+  ]
+ },
+ "grant-deadline-tracker": {
+  "listPrice": 97,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Non-Profits",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Grant Deadline Tracker on our TownHall in an afternoon. The one-time & monthly giving forms is exactly what our nonprofit organization needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Non-Profits",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Funder requirement checklists saved our team hours of setup, and support from OpenBoard Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Non-Profits",
+    "initials": "ER",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $69 for a plugin built specifically for non-profits. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Non-Profits",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Grant Deadline Tracker. Deadline calendar with reminders was the deciding factor, and it has worked reliably for our non-profits community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Non-Profits",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Funder requirement checklists is the feature our staff reach for most, and OpenBoard Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Non-Profits",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Track grant deadlines, reporting dates and funder requirements in one calendar. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Non-Profits",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $69. Report due-date alerts integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Non-Profits",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Grant Deadline Tracker out to a small group first, then everyone. Grant pipeline dashboard earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "donor-giving-suite",
+   "mission-impact",
+   "community-action-network",
+   "charity-gala-fundraising",
+   "volunteer-hours"
+  ]
+ },
+ "community-first-credit-union": {
+  "listPrice": 223,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Credit Unions",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Community First Credit Union on our TownHall in an afternoon. The rates & product showcase pages is exactly what our credit union needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Credit Unions",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Branch and ATM locator layouts saved our team hours of setup, and support from TownHall Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Credit Unions",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $159 for a template built specifically for credit unions. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Credit Unions",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Community First Credit Union. Rates & fees showcase pages was the deciding factor, and it has worked reliably for our credit unions community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Credit Unions",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Branch and ATM locator layouts is the feature our staff reach for most, and TownHall Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Credit Unions",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Rates, branches and member stories for community credit unions that put members first. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Credit Unions",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $159. Member story features integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Credit Unions",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Community First Credit Union out to a small group first, then everyone. Financial wellness blog styling earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "harbor-federal-member-portal",
+   "loan-application-tracker",
+   "financial-literacy-academy",
+   "youth-savings-club",
+   "rate-alert-cd-maturity"
+  ]
+ },
+ "rate-alert-cd-maturity": {
+  "listPrice": 83,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Credit Unions",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Rate Alert & CD Maturity on our TownHall in an afternoon. The rate-change member alerts is exactly what our credit union needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Credit Unions",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. CD maturity reminders saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Credit Unions",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $59 for a plugin built specifically for credit unions. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Credit Unions",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Rate Alert & CD Maturity. Rate-change member alerts was the deciding factor, and it has worked reliably for our credit unions community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Credit Unions",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. CD maturity reminders is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Credit Unions",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Notify members when rates change and when their certificates are about to mature. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Credit Unions",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $59. Renewal option links integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Credit Unions",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Rate Alert & CD Maturity out to a small group first, then everyone. Admin notification log earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "community-first-credit-union",
+   "harbor-federal-member-portal",
+   "loan-application-tracker",
+   "financial-literacy-academy",
+   "youth-savings-club"
+  ]
+ },
+ "lakeside-estates-hoa": {
+  "listPrice": 167,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Home Owner Associations",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Lakeside Estates HOA on our TownHall in an afternoon. The community news & announcements is exactly what our homeowners association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Home Owner Associations",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Governing document library saved our team hours of setup, and support from Northstar Themes was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Home Owner Associations",
+    "initials": "ER",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $119 for a template built specifically for home owner associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Home Owner Associations",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Lakeside Estates HOA. Amenity showcase pages was the deciding factor, and it has worked reliably for our home owner associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Home Owner Associations",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Governing document library is the feature our staff reach for most, and Northstar Themes answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Home Owner Associations",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Amenities, documents and community news for lake and resort-style HOA neighborhoods. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Home Owner Associations",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $119. Community news & events integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Home Owner Associations",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Lakeside Estates HOA out to a small group first, then everyone. Board and committee pages earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "maple-grove-community",
+   "architectural-request-manager",
+   "condo-townhome-living",
+   "amenity-reservation",
+   "parking-permit-manager"
+  ]
+ },
+ "parking-permit-manager": {
+  "listPrice": 83,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Home Owner Associations",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Parking Permit Manager on our TownHall in an afternoon. The resident permit applications is exactly what our homeowners association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Home Owner Associations",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Guest pass generator saved our team hours of setup, and support from MemberFirst Labs was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Home Owner Associations",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $59 for a plugin built specifically for home owner associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Home Owner Associations",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Parking Permit Manager. Resident permit applications was the deciding factor, and it has worked reliably for our home owner associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Home Owner Associations",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Guest pass generator is the feature our staff reach for most, and MemberFirst Labs answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Home Owner Associations",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Resident parking permits, guest passes and vehicle registration for HOA communities. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Home Owner Associations",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $59. Vehicle registry per home integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Home Owner Associations",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Parking Permit Manager out to a small group first, then everyone. Renewal reminders earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "maple-grove-community",
+   "architectural-request-manager",
+   "lakeside-estates-hoa",
+   "condo-townhome-living",
+   "amenity-reservation"
+  ]
+ },
+ "township-borough-portal": {
+  "listPrice": 209,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Local Governments",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Township & Borough Portal on our TownHall in an afternoon. The council agenda & minutes layouts is exactly what our city government needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Local Governments",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Public notice postings saved our team hours of setup, and support from TownHall Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Local Governments",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $149 for a template built specifically for local governments. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Local Governments",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Township & Borough Portal. Council meeting & agenda pages was the deciding factor, and it has worked reliably for our local governments community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Local Governments",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Public notice postings is the feature our staff reach for most, and TownHall Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Local Governments",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Meetings, notices and resident services for townships, boroughs and small cities. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Local Governments",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $149. Resident service directory integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Local Governments",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Township & Borough Portal out to a small group first, then everyone. Elected official profiles earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "city-of-riverton-civic",
+   "permit-license-tracker",
+   "county-services-portal",
+   "public-records-request",
+   "agenda-minutes-publisher"
+  ]
+ },
+ "agenda-minutes-publisher": {
+  "listPrice": 125,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Local Governments",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Agenda & Minutes Publisher on our TownHall in an afternoon. The agenda builder with packets is exactly what our city government needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Local Governments",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Minutes publishing workflow saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Local Governments",
+    "initials": "ER",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $89 for a plugin built specifically for local governments. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Local Governments",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Agenda & Minutes Publisher. Agenda builder with packets was the deciding factor, and it has worked reliably for our local governments community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Local Governments",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Minutes publishing workflow is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Local Governments",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Publish meeting agendas and minutes with searchable archives and packet downloads. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Local Governments",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $89. Searchable meeting archive integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Local Governments",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Agenda & Minutes Publisher out to a small group first, then everyone. Public comment sign-ups earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "city-of-riverton-civic",
+   "permit-license-tracker",
+   "township-borough-portal",
+   "county-services-portal",
+   "public-records-request"
+  ]
+ },
+ "senior-care-community": {
+  "listPrice": 209,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Healthcare",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Senior Care Community on our TownHall in an afternoon. The provider & clinic directory is exactly what our healthcare alliance needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Healthcare",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Activities calendar layouts saved our team hours of setup, and support from CoopWorks Design was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Healthcare",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $149 for a template built specifically for healthcare. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Healthcare",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Senior Care Community. Family update feed was the deciding factor, and it has worked reliably for our healthcare community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Healthcare",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Activities calendar layouts is the feature our staff reach for most, and CoopWorks Design answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Healthcare",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Family updates, activities and care-team pages for senior living communities. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Healthcare",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $149. Care-team profiles integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Healthcare",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Senior Care Community out to a small group first, then everyone. Tour & inquiry pages earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "appointment-reminders",
+   "willow-creek-health-alliance",
+   "patient-education-library",
+   "clinic-patient-community",
+   "wellness-challenge"
+  ]
+ },
+ "patient-education-library": {
+  "listPrice": 97,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Healthcare",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Patient Education Library on our TownHall in an afternoon. The searchable article library is exactly what our healthcare alliance needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Healthcare",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Video education playlists saved our team hours of setup, and support from OpenBoard Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Healthcare",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $69 for a plugin built specifically for healthcare. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Healthcare",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Patient Education Library. Searchable article library was the deciding factor, and it has worked reliably for our healthcare community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Healthcare",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Video education playlists is the feature our staff reach for most, and OpenBoard Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Healthcare",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "A searchable library of patient education articles, videos and care guides. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Healthcare",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $69. Condition care guides integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Healthcare",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Patient Education Library out to a small group first, then everyone. Print-friendly handouts earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "appointment-reminders",
+   "senior-care-community",
+   "willow-creek-health-alliance",
+   "clinic-patient-community",
+   "wellness-challenge"
+  ]
+ },
+ "charter-school-community": {
+  "listPrice": 195,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Education",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Charter School Community on our TownHall in an afternoon. The enrollment & lottery pages is exactly what our school district needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Education",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Board transparency center saved our team hours of setup, and support from Northstar Themes was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Education",
+    "initials": "ER",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $139 for a template built specifically for education. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Education",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Charter School Community. Enrollment & lottery pages was the deciding factor, and it has worked reliably for our education community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Education",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Board transparency center is the feature our staff reach for most, and Northstar Themes answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Education",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Enrollment, board transparency and family pages for charter and independent schools. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Education",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $139. Family resource hub integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Education",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Charter School Community out to a small group first, then everyone. School news and events earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "riverbend-school-district",
+   "parent-teacher-conferences",
+   "alumni-foundation",
+   "course-catalog-enrollment",
+   "bus-route-pickup-alerts"
+  ]
+ },
+ "bus-route-pickup-alerts": {
+  "listPrice": 83,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Education",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Bus Route & Pickup Alerts on our TownHall in an afternoon. The route-based family alerts is exactly what our school district needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Education",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Delay & closure notices saved our team hours of setup, and support from CivicPixel was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Education",
+    "initials": "JL",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $59 for a plugin built specifically for education. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Education",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Bus Route & Pickup Alerts. Route-based family alerts was the deciding factor, and it has worked reliably for our education community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Education",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Delay & closure notices is the feature our staff reach for most, and CivicPixel answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Education",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Route changes, delays and pickup alerts sent to families by bus route. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Education",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $59. Pickup change requests integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Education",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Bus Route & Pickup Alerts out to a small group first, then everyone. Driver route sheets earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "riverbend-school-district",
+   "parent-teacher-conferences",
+   "charter-school-community",
+   "alumni-foundation",
+   "course-catalog-enrollment"
+  ]
+ },
+ "saas-user-community": {
+  "listPrice": 223,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Technology",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed SaaS User Community on our TownHall in an afternoon. The feature request voting boards is exactly what our technology collective needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Technology",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Changelog & roadmap pages saved our team hours of setup, and support from TownHall Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Technology",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $159 for a template built specifically for technology. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Technology",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing SaaS User Community. Feature request voting boards was the deciding factor, and it has worked reliably for our technology community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Technology",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Changelog & roadmap pages is the feature our staff reach for most, and TownHall Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Technology",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Product community pages with feature voting, changelogs and customer showcases. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Technology",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $159. Customer showcase layouts integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Technology",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled SaaS User Community out to a small group first, then everyone. Community event pages earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "northstar-tech-collective",
+   "open-source-project-hub",
+   "developer-api-keys",
+   "release-notes-changelog",
+   "status-page-incident-alerts"
+  ]
+ },
+ "status-page-incident-alerts": {
+  "listPrice": 97,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Sarah Mitchell",
+    "role": "Board Secretary · Technology",
+    "initials": "SM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Status Page & Incident Alerts on our TownHall in an afternoon. The public status page is exactly what our technology collective needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "David Chen",
+    "role": "Operations Manager · Technology",
+    "initials": "DC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Incident timeline updates saved our team hours of setup, and support from MemberFirst Labs was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Emily Rodriguez",
+    "role": "Communications Lead · Technology",
+    "initials": "ER",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Worth the $69 for a plugin built specifically for technology. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Technology",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Status Page & Incident Alerts. Public status page was the deciding factor, and it has worked reliably for our technology community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Technology",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Incident timeline updates is the feature our staff reach for most, and MemberFirst Labs answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "General Manager · Technology",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "A public status page with incident updates and subscriber notifications. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Anna Kowalski",
+    "role": "Office Administrator · Technology",
+    "initials": "AK",
+    "rating": 4.0,
+    "stars": "★★★★☆",
+    "text": "Good value at $69. Subscriber email alerts integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Hayes",
+    "role": "Treasurer · Technology",
+    "initials": "RH",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Status Page & Incident Alerts out to a small group first, then everyone. Uptime history reports earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "northstar-tech-collective",
+   "open-source-project-hub",
+   "saas-user-community",
+   "developer-api-keys",
+   "release-notes-changelog"
+  ]
+ },
+ "contractors-association-hub": {
+  "listPrice": 209,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "Anna Garcia",
+    "role": "Community Manager · Trade Associations",
+    "initials": "AG",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Contractors Association Hub on our TownHall in an afternoon. The contractor member directory is exactly what our trade association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Robert Wilson",
+    "role": "Board Chair · Trade Associations",
+    "initials": "RW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Safety resource library saved our team hours of setup, and support from CoopWorks Design was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Jennifer Lee",
+    "role": "Program Coordinator · Trade Associations",
+    "initials": "JL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $149 for a template built specifically for trade associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Program Coordinator · Trade Associations",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several templates before choosing Contractors Association Hub. Contractor member directory was the deciding factor, and it has worked reliably for our trade associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Tom Becker",
+    "role": "Board President · Trade Associations",
+    "initials": "TB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Safety resource library is the feature our staff reach for most, and CoopWorks Design answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Grace Liu",
+    "role": "Membership Manager · Trade Associations",
+    "initials": "GL",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Member directory, safety resources and events for contractor and builder associations. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Carlos Mendez",
+    "role": "Community Manager · Trade Associations",
+    "initials": "CM",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $149. Training & event pages integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Helen Wright",
+    "role": "Executive Director · Trade Associations",
+    "initials": "HW",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Contractors Association Hub out to a small group first, then everyone. Advocacy update layouts earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "certification-ce-credits",
+   "united-builders-trade",
+   "job-board-career-center",
+   "professional-association-pro",
+   "expo-booth-manager"
+  ]
+ },
+ "expo-booth-manager": {
+  "listPrice": 167,
+  "savePct": 29,
+  "reviews": [
+   {
+    "name": "James Okafor",
+    "role": "Technology Director · Trade Associations",
+    "initials": "JO",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Installed Expo Booth Manager on our TownHall in an afternoon. The interactive booth map is exactly what our trade association needed, and members noticed the improvement right away.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Lisa Thompson",
+    "role": "Member Director · Trade Associations",
+    "initials": "LT",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Clean, professional and easy to customize with our logo and colors. Sponsorship packages saved our team hours of setup, and support from OpenBoard Studio was responsive.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Michael Brown",
+    "role": "Administrator · Trade Associations",
+    "initials": "MB",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Worth the $119 for a plugin built specifically for trade associations. It works with our existing petitions, meetings and members — no content had to move.",
+    "meta": "Verified purchase · Dec 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Sam Carter",
+    "role": "IT Administrator · Trade Associations",
+    "initials": "SC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We compared several plugins before choosing Expo Booth Manager. Interactive booth map was the deciding factor, and it has worked reliably for our trade associations community from day one.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Nora Fitzgerald",
+    "role": "Events Coordinator · Trade Associations",
+    "initials": "NF",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "The setup was straightforward and the documentation was clear. Sponsorship packages is the feature our staff reach for most, and OpenBoard Studio answered our questions quickly.",
+    "meta": "Verified purchase · Nov 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Paul Nguyen",
+    "role": "Finance Manager · Trade Associations",
+    "initials": "PN",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Sell and assign expo booths, sponsorships and exhibitor listings for trade shows. That description is accurate — our members found it easy to use on phones as well as desktop, with no training needed.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "Bethany Cole",
+    "role": "Volunteer Coordinator · Trade Associations",
+    "initials": "BC",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "Good value at $119. Exhibitor directory integrated with our existing TownHall content without any migration, and updates have been painless.",
+    "meta": "Verified purchase · Oct 2026 · Version 1.0.0"
+   },
+   {
+    "name": "George Ellis",
+    "role": "Committee Chair · Trade Associations",
+    "initials": "GE",
+    "rating": 5.0,
+    "stars": "★★★★★",
+    "text": "We rolled Expo Booth Manager out to a small group first, then everyone. Booth payment tracking earned the most positive feedback, and adoption has stayed high.",
+    "meta": "Verified purchase · Sep 2026 · Version 1.0.0"
+   }
+  ],
+  "related": [
+   "certification-ce-credits",
+   "contractors-association-hub",
+   "united-builders-trade",
+   "job-board-career-center",
+   "professional-association-pro"
+  ]
+ }
+}

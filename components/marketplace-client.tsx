@@ -1,0 +1,334 @@
+// @ts-nocheck
+"use client";
+// Interactive marketplace behavior ported from the static site's
+// assets/marketplace.js: cart (localStorage), discount code, demo checkout
+// validation + confirmation, shop filters, vertical dropdown + product tabs,
+// hero explainer video modal, seller sign-up form, review slider with
+// arrows/auto-scroll, lazy-image fade-in, and the promo Demo/Download modals.
+// It re-initializes on every route change; persistent header/footer
+// bindings are guarded so client navigation never double-binds them.
+import { useEffect } from "react";
+import { usePathname } from "next/navigation";
+import productsData from "@/lib/products.json";
+
+const PRODUCTS_DATA = productsData;
+
+function initMarketplace() {
+
+(function(){
+"use strict";
+var BASE="/", PRODUCTS=PRODUCTS_DATA;
+var bySlug={}; PRODUCTS.forEach(function(p){bySlug[p.slug]=p});
+function cart(){try{return JSON.parse(localStorage.getItem("th-market-cart")||"[]")}catch(e){return[]}}
+function save(c){localStorage.setItem("th-market-cart",JSON.stringify(c));badge()}
+function badge(){var n=cart().length;document.querySelectorAll("[data-cart-count]").forEach(function(el){el.textContent=n;el.hidden=n===0})}
+function money(n){return "$"+n.toFixed(2)}
+function toast(msg){var t=document.getElementById("toast");if(!t)return;t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("show")},2600)}
+function add(slug){var c=cart();if(c.indexOf(slug)===-1){c.push(slug);save(c);toast("Added to cart: "+bySlug[slug].name)}else{toast("Already in your cart: "+bySlug[slug].name)}}
+if(!window.__thMarketDocBound){window.__thMarketDocBound=true;document.addEventListener("click",function(e){
+ var a=e.target.closest("[data-add-to-cart]"); if(a){add(a.getAttribute("data-add-to-cart"));return}
+ var b=e.target.closest("[data-buy-now]"); if(b){add(b.getAttribute("data-buy-now"));location.href="/checkout";return}
+ var r=e.target.closest("[data-remove]"); if(r){save(cart().filter(function(s){return s!==r.getAttribute("data-remove")}));renderCart();renderCheckout();return}
+});}
+var burger=document.getElementById("burger"),menu=document.getElementById("menu");
+if(burger&&menu&&!burger.dataset.bound){burger.dataset.bound="1";burger.addEventListener("click",function(){menu.classList.toggle("open")});}
+document.querySelectorAll("[data-newsletter]").forEach(function(f){if(f.dataset.bound)return;f.dataset.bound="1";f.addEventListener("submit",function(e){e.preventDefault();var m=f.parentElement.querySelector(".newsletter-msg");if(m)m.textContent="Thanks — you're on the list for TownHall updates.";f.reset();toast("Subscribed to TownHall updates")})});
+function totals(){var c=cart(),sub=c.reduce(function(s,slug){return s+(bySlug[slug]?bySlug[slug].price:0)},0);
+ var code=(localStorage.getItem("th-market-discount")||"").toUpperCase(),disc=code==="TOWNHALL10"?sub*0.10:0;
+ return {items:c,sub:sub,disc:disc,total:sub-disc,code:code}}
+function summaryHTML(t){return '<div class="space-y-2.5 text-sm"><div class="flex justify-between"><span class="text-slate-500">Subtotal ('+t.items.length+' item'+(t.items.length===1?"":"s")+')</span><strong>'+money(t.sub)+'</strong></div>'
+ +(t.disc?'<div class="flex justify-between text-emerald-600"><span>Discount ('+t.code+')</span><strong>−'+money(t.disc)+'</strong></div>':"")
+ +'<div class="flex justify-between"><span class="text-slate-500">Delivery</span><strong>Instant download</strong></div>'
+ +'<div class="flex justify-between border-t border-slate-100 pt-3 text-lg"><span class="font-bold">Total</span><strong>'+money(t.total)+'</strong></div></div>'}
+function itemRow(slug,removable){var p=bySlug[slug];if(!p)return "";
+ return '<div class="flex gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><a href="'+'/products/'+p.slug+'" class="flex-none"><img src="'+'/'+p.img+'" alt="" class="h-20 w-32 rounded-xl object-cover"></a>'
+ +'<div class="min-w-0 flex-1"><p class="text-xs font-bold uppercase tracking-wider" style="color:'+p.primary+'">'+p.type+' · '+p.vertical_name+'</p>'
+ +'<a href="'+'/products/'+p.slug+'" class="font-bold text-slate-900 hover:text-[#155282]">'+p.name+'</a>'
+ +'<p class="text-sm text-slate-400">Single-site license · 1 year of updates</p></div>'
+ +'<div class="flex flex-col items-end justify-between"><strong class="text-lg">$'+p.price+'</strong>'
+ +(removable?'<button class="text-sm font-semibold text-red-600 hover:underline" data-remove="'+p.slug+'">Remove</button>':"")+'</div></div>'}
+function renderCart(){var box=document.getElementById("cart-items");if(!box)return;var t=totals();
+ box.innerHTML=t.items.length?t.items.map(function(s){return itemRow(s,true)}).join("")
+ :'<div class="rounded-3xl border border-slate-200 bg-white p-12 text-center shadow-sm"><p class="text-5xl">🛒</p><h2 class="mt-4 text-2xl font-extrabold text-slate-900">Your cart is empty</h2><p class="mt-2 text-slate-500">Browse premium templates and plugins for your vertical.</p><a class="btn mt-6" href="/shop">Browse the Marketplace</a></div>';
+ var s=document.getElementById("cart-summary");if(s)s.innerHTML=summaryHTML(t);
+ var btn=document.getElementById("to-checkout");if(btn){btn.style.opacity=t.items.length?"1":".45";btn.style.pointerEvents=t.items.length?"auto":"none"}}
+function renderCheckout(){var box=document.getElementById("checkout-items");if(!box)return;var t=totals();
+ box.innerHTML=t.items.length?'<div class="space-y-3">'+t.items.map(function(s){return itemRow(s,false)}).join("")+"</div>"
+ :'<p class="rounded-xl bg-[#f4f8fc] p-4 text-slate-500">Your cart is empty. <a class="font-bold text-[#155282] underline" href="/shop">Browse products</a></p>';
+ var s=document.getElementById("checkout-summary");if(s)s.innerHTML=summaryHTML(t)}
+var applyBtn=document.getElementById("apply-discount");
+if(applyBtn)applyBtn.addEventListener("click",function(){var v=document.getElementById("discount").value.trim().toUpperCase();
+ if(v==="TOWNHALL10"){localStorage.setItem("th-market-discount",v);toast("10% discount applied")}else{localStorage.removeItem("th-market-discount");toast("That code is not valid")}renderCart()});
+var form=document.getElementById("checkout-form");
+if(form)form.addEventListener("submit",function(e){e.preventDefault();var t=totals(),err=document.getElementById("checkout-error");
+ function fail(m){err.textContent=m;err.classList.remove("hidden");err.scrollIntoView({behavior:"smooth",block:"center"})}
+ if(!t.items.length)return fail("Your cart is empty — add a template or plugin first.");
+ var fd=new FormData(form);
+ if(!String(fd.get("name")||"").trim())return fail("Please enter your full name.");
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(fd.get("email")||"")))return fail("Please enter a valid email address.");
+ if(!String(fd.get("org")||"").trim())return fail("Please enter your organization.");
+ if(!String(fd.get("address1")||"").trim())return fail("Please enter your street address.");
+ if(!String(fd.get("city")||"").trim())return fail("Please enter your city.");
+ if(!String(fd.get("state")||"").trim())return fail("Please enter your state or province.");
+ if(!String(fd.get("zip")||"").trim())return fail("Please enter your ZIP or postal code.");
+ if(!String(fd.get("country")||"").trim())return fail("Please select your country.");
+ if(String(fd.get("card")||"").replace(/\D/g,"").length<12)return fail("Please enter a valid card number (demo: 4242 4242 4242 4242).");
+ if(!/^\d{2}\/\d{2}$/.test(String(fd.get("expiry")||"")))return fail("Please enter the card expiry as MM/YY.");
+ if(String(fd.get("cvc")||"").replace(/\D/g,"").length<3)return fail("Please enter the 3-digit CVC.");
+ err.classList.add("hidden");
+ var num="TH-MKT-"+Math.random().toString(36).slice(2,8).toUpperCase();
+ document.getElementById("order-number").textContent=num;
+ document.getElementById("order-email").textContent=String(fd.get("email"));
+ var addrLines=[String(fd.get("name")||""),String(fd.get("org")||""),String(fd.get("address1")||""),String(fd.get("address2")||""),[fd.get("city"),fd.get("state"),fd.get("zip")].filter(Boolean).join(", "),String(fd.get("country")||"")].filter(function(x){return String(x).trim()});
+ var addrBox=document.getElementById("order-address");
+ if(addrBox)addrBox.innerHTML='<h3 class="font-extrabold text-slate-900">Billing address</h3><p class="mt-2 text-sm leading-6 text-slate-600">'+addrLines.map(function(x){return String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;")}).join("<br>")+"</p>";
+ document.getElementById("order-items").innerHTML='<div class="space-y-3">'+t.items.map(function(s){return itemRow(s,false)}).join("")+"</div>"+summaryHTML(t);
+ document.getElementById("checkout-wrap").classList.add("hidden");
+ document.getElementById("order-confirmation").classList.remove("hidden");
+ localStorage.removeItem("th-market-cart");localStorage.removeItem("th-market-discount");badge();
+ window.scrollTo({top:0,behavior:"smooth"})});
+/* shop filters */
+var grid=document.getElementById("shop-grid");
+if(grid){var q=document.getElementById("f-q"),fv=document.getElementById("f-vertical"),ft=document.getElementById("f-type"),fs=document.getElementById("f-sort");
+ var params=new URLSearchParams(location.search);
+ if(params.get("q"))q.value=params.get("q"); if(params.get("vertical"))fv.value=params.get("vertical"); if(params.get("type"))ft.value=params.get("type");
+ function apply(){var cards=Array.prototype.slice.call(grid.children),shown=0;
+  var selected=fv.options[fv.selectedIndex],verticalName=fv.value&&selected?selected.textContent.trim():"";
+  var heading=document.getElementById("shop-title"),eyebrow=document.getElementById("shop-eyebrow");
+  if(heading)heading.textContent=verticalName?verticalName+" templates & plugins":"Shop templates & plugins";
+  if(eyebrow)eyebrow.textContent=verticalName?"Marketplace · "+verticalName:"Marketplace";
+  document.title=verticalName?verticalName+" | Shop | TownHall Marketplace":"Shop | TownHall Marketplace";
+  var ogTitle=document.querySelector('meta[property="og:title"]');
+  if(ogTitle)ogTitle.setAttribute("content",document.title);
+  cards.forEach(function(c){var ok=(!q.value||c.dataset.name.indexOf(q.value.toLowerCase())>-1)&&(!fv.value||c.dataset.vertical===fv.value)&&(!ft.value||c.dataset.type===ft.value);
+   c.style.display=ok?"":"none";if(ok)shown++});
+  cards.sort(function(a,b){var s=fs.value;
+   if(s==="price-asc")return a.dataset.price-b.dataset.price; if(s==="price-desc")return b.dataset.price-a.dataset.price;
+   if(s==="rating")return b.dataset.rating-a.dataset.rating; if(s==="name")return a.dataset.name.localeCompare(b.dataset.name); return 0})
+   .forEach(function(c){grid.appendChild(c)});
+  document.getElementById("shop-count").textContent="Showing "+shown+" of "+cards.length+" products";
+  document.getElementById("shop-empty").classList.toggle("hidden",shown>0)}
+ [q,fv,ft,fs].forEach(function(el){el.addEventListener("input",apply);el.addEventListener("change",apply)});
+ var clear=document.getElementById("f-clear");if(clear)clear.addEventListener("click",function(){q.value=fv.value=ft.value="";fs.value="featured";apply()});
+ apply();setTimeout(apply,350)}
+badge();renderCart();renderCheckout();
+})();
+
+/* 2026-12-21: vertical dropdown, product tabs, hero video, seller form */
+(function(){
+"use strict";
+var toggle=document.getElementById("vertical-toggle"),menu=document.getElementById("vertical-menu");
+var filterState={vertical:"all",verticalName:"",type:"all"};
+function applyMarketFilter(){
+ var shown=0;
+ document.querySelectorAll(".product-card[data-type]").forEach(function(card){
+  var ok=(filterState.type==="all"||card.dataset.type===filterState.type)
+      &&(filterState.vertical==="all"||card.dataset.vertical===filterState.vertical);
+  card.style.display=ok?"":"none";if(ok)shown++;
+ });
+ document.querySelectorAll("main section").forEach(function(sec){
+  var cards=sec.querySelectorAll(".product-card[data-type]");if(!cards.length)return;
+  var any=Array.prototype.some.call(cards,function(c){return c.style.display!=="none"});
+  sec.style.display=any?"":"none";
+ });
+ var st=document.getElementById("tab-status");
+ if(st){
+  var what=filterState.type==="all"?"premium templates and plugins":"premium "+(filterState.type==="Template"?"templates":"plugins");
+  st.textContent=filterState.vertical==="all"
+   ?"Showing "+shown+" "+what+"."
+   :"Showing "+shown+" "+what+" for "+filterState.verticalName+" only.";
+ }
+}
+if(toggle&&menu){
+ function close(){menu.hidden=true;toggle.setAttribute("aria-expanded","false")}
+ toggle.addEventListener("click",function(e){e.stopPropagation();var open=menu.hidden;menu.hidden=!open;toggle.setAttribute("aria-expanded",String(open))});
+ menu.addEventListener("click",function(e){
+  var item=e.target.closest("[data-vertical-filter]");if(!item)return;
+  e.preventDefault(); /* filter in place — no anchor jump */
+  filterState.vertical=item.getAttribute("data-vertical-filter");
+  filterState.verticalName=item.textContent.trim();
+  toggle.innerHTML=(filterState.vertical==="all"?"Browse by Vertical":filterState.verticalName)+' <span aria-hidden="true">▾</span>';
+  menu.querySelectorAll("[data-vertical-filter]").forEach(function(a){
+   a.setAttribute("aria-current",a===item&&filterState.vertical!=="all"?"true":"false")});
+  close();applyMarketFilter();
+ });
+ document.addEventListener("click",function(e){if(!e.target.closest(".vertical-dropdown"))close()});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
+}
+var tabs=document.querySelectorAll("[data-product-tab]");
+if(tabs.length){
+ tabs.forEach(function(tab){tab.addEventListener("click",function(){
+  filterState.type=tab.getAttribute("data-product-tab");
+  tabs.forEach(function(t){var on=t===tab;t.classList.toggle("active",on);t.setAttribute("aria-selected",String(on))});
+  applyMarketFilter();
+ })});
+}
+var hp=document.querySelector(".hero-play"),vm=document.getElementById("videoModal");
+if(hp&&vm){
+ var mv=vm.querySelector("video"),box=vm.querySelector(".modal-box"),
+     closeBtn=vm.querySelector(".x"),fsBtn=vm.querySelector(".fullscreen-toggle");
+ function openModal(){vm.hidden=false;vm.classList.add("open");document.body.style.overflow="hidden";var p=mv.play();if(p&&p.catch)p.catch(function(){});closeBtn.focus()}
+ function closeModal(){mv.pause();if(document.fullscreenElement)document.exitFullscreen();box.classList.remove("modal-fullscreen");vm.classList.remove("open");vm.hidden=true;document.body.style.overflow="";hp.focus()}
+ hp.addEventListener("click",openModal);
+ closeBtn.addEventListener("click",closeModal);
+ vm.addEventListener("click",function(e){if(e.target===vm)closeModal()});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&vm.classList.contains("open")&&!document.fullscreenElement)closeModal()});
+ fsBtn.addEventListener("click",function(){
+  if(document.fullscreenElement){document.exitFullscreen();return}
+  if(box.classList.contains("modal-fullscreen")){box.classList.remove("modal-fullscreen");syncFs();return}
+  if(box.requestFullscreen){var p=box.requestFullscreen();if(p&&p.catch)p.catch(function(){box.classList.add("modal-fullscreen");syncFs()})}
+  else{box.classList.add("modal-fullscreen");syncFs()}
+ });
+ function syncFs(){var on=document.fullscreenElement===box||box.classList.contains("modal-fullscreen");
+  fsBtn.setAttribute("aria-pressed",String(on));
+  fsBtn.setAttribute("aria-label",on?"Exit full screen":"Make modal full screen");
+  fsBtn.title=on?"Exit full screen":"Full screen"}
+ document.addEventListener("fullscreenchange",syncFs);
+}
+var sf=document.getElementById("seller-form");
+if(sf)sf.addEventListener("submit",function(e){
+ e.preventDefault();
+ var err=document.getElementById("seller-error"),fd=new FormData(sf);
+ function fail(m){err.textContent=m;err.classList.remove("hidden");err.scrollIntoView({behavior:"smooth",block:"center"})}
+ if(!String(fd.get("name")||"").trim())return fail("Please enter your full name.");
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(fd.get("email")||"")))return fail("Please enter a valid email address.");
+ if(!String(fd.get("store")||"").trim())return fail("Please enter your seller / store name.");
+ if(!fd.get("type"))return fail("Please choose whether you will sell templates, plugins, or both.");
+ if(!fd.get("vertical"))return fail("Please choose your primary vertical.");
+ if(!fd.get("agree"))return fail("Please agree to the seller terms to continue.");
+ err.classList.add("hidden");
+ var app={name:String(fd.get("name")),email:String(fd.get("email")),store:String(fd.get("store")),type:String(fd.get("type")),vertical:String(fd.get("vertical")),website:String(fd.get("website")||""),about:String(fd.get("about")||""),submitted:new Date().toISOString()};
+ try{localStorage.setItem("th-market-seller-application",JSON.stringify(app))}catch(_){}
+ document.getElementById("seller-store-name").textContent=app.store;
+ document.getElementById("seller-email-confirm").textContent=app.email;
+ document.getElementById("seller-form-wrap").classList.add("hidden");
+ document.getElementById("seller-success").classList.remove("hidden");
+ window.scrollTo({top:0,behavior:"smooth"});
+});
+})();
+
+/* product review slider: arrows, dots, auto-scroll */
+(function(){
+"use strict";
+document.querySelectorAll("[data-review-slider]").forEach(function(slider){
+ var track=slider.querySelector("[data-review-track]");
+ var cards=Array.prototype.slice.call(slider.querySelectorAll(".review-card"));
+ var prev=slider.querySelector("[data-review-prev]");
+ var next=slider.querySelector("[data-review-next]");
+ var dotsBox=slider.querySelector("[data-review-dots]");
+ if(!track||cards.length<2)return;
+ var index=0,timer=null,paused=false;
+ var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ var dots=cards.map(function(_,i){
+  var d=document.createElement("button");
+  d.type="button";d.className="review-dot";d.setAttribute("aria-label","Go to review "+(i+1));
+  d.addEventListener("click",function(){go(i);restart()});
+  if(dotsBox)dotsBox.appendChild(d);
+  return d;
+ });
+ function maxScroll(){return Math.max(0,track.scrollWidth-track.clientWidth)}
+ function targetFor(i){
+  var card=cards[i];
+  var left=card.offsetLeft-(track.clientWidth-card.offsetWidth)/2;
+  return Math.max(0,Math.min(maxScroll(),left));
+ }
+ function paint(){
+  dots.forEach(function(d,i){d.classList.toggle("active",i===index);d.setAttribute("aria-current",i===index?"true":"false")});
+ }
+ function go(i){
+  index=(i+cards.length)%cards.length;
+  track.scrollTo({left:targetFor(index),behavior:reduce?"auto":"smooth"});
+  paint();
+ }
+ function nearest(){
+  var best=0,bestDist=Infinity;
+  cards.forEach(function(_,i){var dist=Math.abs(track.scrollLeft-targetFor(i));if(dist<bestDist){bestDist=dist;best=i}});
+  index=best;paint();
+ }
+ function stop(){if(timer){clearInterval(timer);timer=null}}
+ function start(){
+  stop();
+  if(reduce||paused||document.hidden)return;
+  timer=setInterval(function(){go(index+1)},3500);
+ }
+ function restart(){start()}
+ if(prev)prev.addEventListener("click",function(){go(index-1);restart()});
+ if(next)next.addEventListener("click",function(){go(index+1);restart()});
+ var scrollTimer=null;
+ track.addEventListener("scroll",function(){
+  clearTimeout(scrollTimer);scrollTimer=setTimeout(nearest,90);
+ },{passive:true});
+ ["mouseenter","focusin","touchstart"].forEach(function(ev){
+  slider.addEventListener(ev,function(){paused=true;stop()},{passive:true});
+ });
+ ["mouseleave","focusout","touchend"].forEach(function(ev){
+  slider.addEventListener(ev,function(){paused=false;restart()},{passive:true});
+ });
+ document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else restart()});
+ window.addEventListener("resize",function(){go(index)});
+ paint();start();
+});
+})();
+
+/* lazy-load images fade in on scroll (hero/logo stay eager for first paint) */
+(function(){
+"use strict";
+var imgs=Array.prototype.slice.call(document.querySelectorAll('img[loading="lazy"],img[src$="app-logo-footer.svg"]'));
+if(!imgs.length)return;
+imgs.forEach(function(img){img.loading="lazy";img.decoding="async";img.classList.add("lazy-fade")});
+function reveal(img){
+ if(img.complete&&img.naturalWidth){img.classList.add("loaded");return}
+ img.addEventListener("load",function(){img.classList.add("loaded")},{once:true});
+ img.addEventListener("error",function(){img.classList.add("loaded")},{once:true});
+}
+if(!("IntersectionObserver" in window)){imgs.forEach(reveal);return}
+var io=new IntersectionObserver(function(entries){
+ entries.forEach(function(en){if(en.isIntersecting){reveal(en.target);io.unobserve(en.target)}});
+},{rootMargin:"120px 0px",threshold:0.05});
+imgs.forEach(function(img){io.observe(img)});
+})();
+
+/* download + demo modals (promo style) from primary nav */
+(function(){
+"use strict";
+var lastFocus=null,activeModal=null;
+function open(modal,trigger){
+ lastFocus=trigger||document.activeElement;
+ var menu=document.getElementById("menu"); if(menu)menu.classList.remove("open");
+ activeModal=modal;
+ modal.hidden=false; modal.classList.add("open");
+ document.body.style.overflow="hidden";
+ var closeBtn=modal.querySelector(".x"); if(closeBtn)closeBtn.focus();
+}
+function close(){
+ if(!activeModal)return;
+ activeModal.classList.remove("open"); activeModal.hidden=true; activeModal=null;
+ document.body.style.overflow="";
+ if(lastFocus&&lastFocus.focus)lastFocus.focus();
+}
+document.querySelectorAll("[data-open]").forEach(function(el){
+ if(el.dataset.bound)return;el.dataset.bound="1";
+ var modal=document.querySelector(el.getAttribute("data-open"));
+ if(!modal)return;
+ el.addEventListener("click",function(e){e.preventDefault();open(modal,el)});
+});
+document.querySelectorAll("#downloadModal,#demoModal").forEach(function(modal){
+ if(modal.dataset.bound)return;modal.dataset.bound="1";
+ var closeBtn=modal.querySelector(".x");
+ if(closeBtn)closeBtn.addEventListener("click",close);
+ modal.addEventListener("click",function(e){if(e.target===modal)close()});
+});
+document.addEventListener("keydown",function(e){
+ if(e.key==="Escape"&&activeModal)close();
+});
+})();
+
+}
+
+export default function MarketplaceClient() {
+  const pathname = usePathname();
+  useEffect(() => {
+    initMarketplace();
+  }, [pathname]);
+  return null;
+}

@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import ShopMain from "@/components/pages/ShopMain";
+import { products } from "@/lib/products";
+
+const description =
+  "Browse all premium TownHall templates and plugins by vertical, type, price and rating.";
+
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<{ vertical?: string }>;
+}): Promise<Metadata> {
+  const { vertical } = await searchParams;
+  const match = products.find((p) => p.vertical === vertical);
+  const title = match
+    ? `${match.vertical_name} | Shop | TownHall Marketplace`
+    : "Shop | TownHall Marketplace";
+  return {
+    title,
+    description,
+    openGraph: { title, description, images: ["/assets/marketplace-hero.jpg"] },
+  };
+}
+
+export default function ShopPage() {
+  return <ShopMain />;
+}
