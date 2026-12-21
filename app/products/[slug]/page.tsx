@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProductCard from "@/components/product-card";
 import { getProduct, productDetails, products } from "@/lib/products";
-import { featuredOgImage } from "@/lib/og";
+import { productOgImage } from "@/lib/og";
 import ProductGallery from "@/components/product-gallery";
 import Breadcrumbs from "@/components/breadcrumbs";
 import { galleryFor, faqsFor, installFor, docsFor, relatedFor } from "@/lib/product-extras";
@@ -30,13 +30,13 @@ export async function generateMetadata({
       title,
       description: p.tagline,
       url: `https://marketplace.townhall.software/products/${p.slug}`,
-      images: [featuredOgImage],
+      images: [productOgImage(p.slug, p.name)],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: p.tagline,
-      images: [featuredOgImage.url],
+      images: [productOgImage(p.slug, p.name).url],
     },
   };
 }

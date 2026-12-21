@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { featuredOgImage } from "@/lib/og";
+import { ogImage } from "@/lib/og";
 
 const title = "Page Not Found | TownHall Marketplace";
 const description = "The TownHall Marketplace page you requested could not be found.";
@@ -8,8 +8,8 @@ export const metadata: Metadata = {
   title,
   description,
   robots: { index: false, follow: false },
-  openGraph: { title, description, images: [featuredOgImage] },
-  twitter: { card: "summary_large_image", title, description, images: [featuredOgImage.url] },
+  openGraph: { title, description, images: [ogImage("not-found", "Page Not Found — TownHall Marketplace")] },
+  twitter: { card: "summary_large_image", title, description, images: [ogImage("not-found", "Page Not Found — TownHall Marketplace").url] },
 };
 
 export default function NotFound() {

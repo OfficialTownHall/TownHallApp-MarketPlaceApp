@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import SellerMain from "@/components/pages/SellerMain";
-import { featuredOgImage } from "@/lib/og";
+import { ogImage } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "Become a Seller | TownHall Marketplace",
@@ -10,14 +10,14 @@ export const metadata: Metadata = {
     title: "Become a Seller | TownHall Marketplace",
     description:
       "Sign up to sell premium TownHall templates and plugins. Designers and developers keep 70% of every sale.",
-    images: [featuredOgImage],
+    images: [ogImage("seller", "Become a Seller — TownHall Marketplace")],
   },
   twitter: {
     card: "summary_large_image",
     title: "Become a Seller | TownHall Marketplace",
     description:
       "Sign up to sell premium TownHall templates and plugins. Designers and developers keep 70% of every sale.",
-    images: [featuredOgImage.url],
+    images: [ogImage("seller", "Become a Seller — TownHall Marketplace").url],
   },
 };
 
