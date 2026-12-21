@@ -427,8 +427,8 @@ export default function AuthPage({ mode }: { mode: Mode }) {
 
           <div className="auth-hero-side">
             <div className="auth-hero">
-              {mode === "register" ? (
-                <img src="/assets/marketplace-explainer-poster.jpg" alt="Council meeting in a town hall council chamber" />
+              {mode === "login" || mode === "register" ? (
+                <img src="/assets/hero-bg-4.jpg" alt="TownHall members collaborating" />
               ) : (
                 <img src="/assets/login-hero.jpg" alt="Server racks behind a globe balanced on scales with a ballot box" />
               )}
