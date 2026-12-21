@@ -427,3 +427,29 @@ body:has(.auth-shell) .topbar,body:has(.auth-shell)>header,body:has(.auth-shell)
 .topbar-auth{font-weight:400}
 @media(max-width:640px){.topbar{font-size:11.5px}.topbar .wrap{padding-left:10px;padding-right:10px;gap:6px}.topbar-links{gap:6px}.topbar-links a{gap:4px}.topbar-links svg{width:14px;height:14px}.topbar-search input{width:92px;padding-left:9px;font-size:12px}.topbar-search button{width:24px}.topbar-divider{height:14px}}
 @media(max-width:420px){.topbar-links{gap:4px}.topbar-search input{width:76px;padding-left:8px}.topbar .wrap{padding-left:8px;padding-right:8px}}
+
+/* Primary navigation: every link vertically centered on the same line.
+   Text links previously had 6px bottom padding and no top padding (room for
+   the hover underline), which pushed their labels above the center line
+   shared by the cart and Download button. Symmetric padding + inline-flex
+   centering keeps Home/Features/How It Works/Demo/Support/About/Blog, the
+   cart, and Download aligned; the underline still sits below the label. */
+.menu{align-items:center}
+.menu>a{display:inline-flex;align-items:center;line-height:1.5}
+.menu a:not(.btn){padding-top:6px;padding-bottom:6px}
+.menu .cart-link{line-height:1}
+
+/* Client top bar + primary navigation: no background color on hover for
+   any link. Text/icon links stay transparent (color/underline feedback
+   only); the Download button keeps its resting blue fill instead of
+   darkening, and the top-bar search button no longer fills either. */
+.topbar a:hover{background:transparent}
+.topbar-search button:hover{background:transparent}
+.menu a:not(.btn):hover{background:transparent}
+.menu a.btn:hover{background:var(--blue)}
+
+/* Top bar order: Search far left with GitHub to its right, Log In far right (
+   Join Now beside Log In, tagline centered on wider screens). */
+.topbar-tagline{overflow:hidden;text-overflow:ellipsis;text-align:center}
+@media(max-width:900px){.topbar-tagline{display:none}}
+@media(max-width:640px){.topbar .wrap>span:first-child{display:inline-flex}.topbar-links{margin-left:0}}
