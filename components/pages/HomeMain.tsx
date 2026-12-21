@@ -1,5 +1,6 @@
 // Page body converted verbatim from the static marketplace (index.html);
 // interactive behavior lives in components/marketplace-client.tsx.
+import TopPicks from "@/components/top-picks";
 export default function HomeMain() {
   return (
 <main>
@@ -15,89 +16,7 @@ export default function HomeMain() {
 <div className="product-tabs" role="tablist" aria-label="Product category"><button role="tab" aria-selected="true" className="product-tab active" data-product-tab="all" type="button">All Products</button><button role="tab" aria-selected="false" className="product-tab" data-product-tab="Template" type="button">Premium Templates</button><button role="tab" aria-selected="false" className="product-tab" data-product-tab="Plugin" type="button">Premium Plugins</button></div>
 </div>
 <p className="tab-status" id="tab-status" role="status">Showing all premium templates and plugins.</p></div></section>
-<section className="py-14"><div className="wrap"><p className="eyebrow-dark">Customer Favorites</p><h2 className="text-3xl font-extrabold text-slate-900 md:text-4xl">Top Picks</h2><p className="mt-3 max-w-2xl text-slate-600">8 top rated premium templates and plugins this month, hand-picked from TownHall verticals.</p>
-<div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3" data-top-picks-grid="rows-of-3"><article className="product-card group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl" data-vertical="non-profits" data-type="Plugin" data-name="donor giving suite" data-price="89" data-rating="4.9">
-<a href="/products/donor-giving-suite" className="relative block overflow-hidden"><img src="/assets/products/donor-giving-suite.jpg" alt="Donor Giving Suite plugin preview" className="aspect-[8/5] w-full object-cover transition duration-300 group-hover:scale-[1.03]" loading="lazy" /><span className="absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-bold text-white shadow" style={{background: "#665c99"}}>Plugin</span></a>
-<div className="flex flex-1 flex-col p-5">
-<p className="text-xs font-bold uppercase tracking-wider" style={{color: "#665c99"}}>Non-Profits</p>
-<h3 className="mt-1 text-lg font-bold leading-snug text-slate-900"><a className="hover:text-[#155282]" href="/products/donor-giving-suite">Donor Giving Suite</a></h3>
-<p className="mt-1 text-sm text-slate-500">by MemberFirst Labs</p>
-<div className="mt-2 flex items-center gap-2 text-sm"><span className="text-amber-500 tracking-tight" aria-label="Rated 4.9 out of 5">★★★★⯨</span><span className="font-bold text-slate-800">4.9</span><span className="text-slate-400">(401 reviews)</span></div>
-<p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Recurring giving, donor tiers and thank-you automation for TownHall sites.</p>
-<div className="mt-4 flex items-center justify-between gap-3"><span className="text-2xl font-extrabold text-slate-900">$89</span><span className="text-xs text-slate-400">323 sales</span></div>
-<div className="mt-3 flex gap-2"><button className="btn flex-1 justify-center !px-4 !py-2.5 text-sm" data-add-to-cart="donor-giving-suite">Add to Cart</button><a className="btn ghost !px-4 !py-2.5 text-sm" href="/products/donor-giving-suite">Details</a></div>
-</div></article><article className="product-card group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl" data-vertical="cooperatives" data-type="Plugin" data-name="patronage dividend calculator" data-price="79" data-rating="4.9">
-<a href="/products/patronage-dividend-calculator" className="relative block overflow-hidden"><img src="/assets/products/patronage-dividend-calculator.jpg" alt="Patronage Dividend Calculator plugin preview" className="aspect-[8/5] w-full object-cover transition duration-300 group-hover:scale-[1.03]" loading="lazy" /><span className="absolute left-3 top-3 rounded-full bg-amber-500 px-3 py-1 text-xs font-bold text-[#231600] shadow">Staff Pick</span><span className="absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-bold text-white shadow" style={{background: "#2e7cc0"}}>Plugin</span></a>
-<div className="flex flex-1 flex-col p-5">
-<p className="text-xs font-bold uppercase tracking-wider" style={{color: "#2e7cc0"}}>Cooperatives</p>
-<h3 className="mt-1 text-lg font-bold leading-snug text-slate-900"><a className="hover:text-[#155282]" href="/products/patronage-dividend-calculator">Patronage Dividend Calculator</a></h3>
-<p className="mt-1 text-sm text-slate-500">by CivicPixel</p>
-<div className="mt-2 flex items-center gap-2 text-sm"><span className="text-amber-500 tracking-tight" aria-label="Rated 4.9 out of 5">★★★★⯨</span><span className="font-bold text-slate-800">4.9</span><span className="text-slate-400">(342 reviews)</span></div>
-<p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Calculate, allocate and announce patronage dividends from member purchase data.</p>
-<div className="mt-4 flex items-center justify-between gap-3"><span className="text-2xl font-extrabold text-slate-900">$79</span><span className="text-xs text-slate-400">286 sales</span></div>
-<div className="mt-3 flex gap-2"><button className="btn flex-1 justify-center !px-4 !py-2.5 text-sm" data-add-to-cart="patronage-dividend-calculator">Add to Cart</button><a className="btn ghost !px-4 !py-2.5 text-sm" href="/products/patronage-dividend-calculator">Details</a></div>
-</div></article><article className="product-card group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl" data-vertical="trade-associations" data-type="Plugin" data-name="certification & ce credits" data-price="119" data-rating="4.9">
-<a href="/products/certification-ce-credits" className="relative block overflow-hidden"><img src="/assets/products/certification-ce-credits.jpg" alt="Certification & CE Credits plugin preview" className="aspect-[8/5] w-full object-cover transition duration-300 group-hover:scale-[1.03]" loading="lazy" /><span className="absolute left-3 top-3 rounded-full bg-amber-500 px-3 py-1 text-xs font-bold text-[#231600] shadow">Staff Pick</span><span className="absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-bold text-white shadow" style={{background: "#8a3b2e"}}>Plugin</span></a>
-<div className="flex flex-1 flex-col p-5">
-<p className="text-xs font-bold uppercase tracking-wider" style={{color: "#8a3b2e"}}>Trade Associations</p>
-<h3 className="mt-1 text-lg font-bold leading-snug text-slate-900"><a className="hover:text-[#155282]" href="/products/certification-ce-credits">Certification &amp; CE Credits</a></h3>
-<p className="mt-1 text-sm text-slate-500">by Northstar Themes</p>
-<div className="mt-2 flex items-center gap-2 text-sm"><span className="text-amber-500 tracking-tight" aria-label="Rated 4.9 out of 5">★★★★⯨</span><span className="font-bold text-slate-800">4.9</span><span className="text-slate-400">(276 reviews)</span></div>
-<p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Track certifications and continuing-education credits with renewal reminders.</p>
-<div className="mt-4 flex items-center justify-between gap-3"><span className="text-2xl font-extrabold text-slate-900">$119</span><span className="text-xs text-slate-400">582 sales</span></div>
-<div className="mt-3 flex gap-2"><button className="btn flex-1 justify-center !px-4 !py-2.5 text-sm" data-add-to-cart="certification-ce-credits">Add to Cart</button><a className="btn ghost !px-4 !py-2.5 text-sm" href="/products/certification-ce-credits">Details</a></div>
-</div></article><article className="product-card group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl" data-vertical="education" data-type="Template" data-name="riverbend school district" data-price="169" data-rating="4.9">
-<a href="/products/riverbend-school-district" className="relative block overflow-hidden"><img src="/assets/products/riverbend-school-district.jpg" alt="Riverbend School District template preview" className="aspect-[8/5] w-full object-cover transition duration-300 group-hover:scale-[1.03]" loading="lazy" /><span className="absolute left-3 top-3 rounded-full bg-amber-500 px-3 py-1 text-xs font-bold text-[#231600] shadow">Staff Pick</span><span className="absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-bold text-white shadow" style={{background: "#2f4da1"}}>Template</span></a>
-<div className="flex flex-1 flex-col p-5">
-<p className="text-xs font-bold uppercase tracking-wider" style={{color: "#2f4da1"}}>Education</p>
-<h3 className="mt-1 text-lg font-bold leading-snug text-slate-900"><a className="hover:text-[#155282]" href="/products/riverbend-school-district">Riverbend School District</a></h3>
-<p className="mt-1 text-sm text-slate-500">by TownHall Studio</p>
-<div className="mt-2 flex items-center gap-2 text-sm"><span className="text-amber-500 tracking-tight" aria-label="Rated 4.9 out of 5">★★★★⯨</span><span className="font-bold text-slate-800">4.9</span><span className="text-slate-400">(228 reviews)</span></div>
-<p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Board meetings, school pages and parent engagement for districts.</p>
-<div className="mt-4 flex items-center justify-between gap-3"><span className="text-2xl font-extrabold text-slate-900">$169</span><span className="text-xs text-slate-400">342 sales</span></div>
-<div className="mt-3 flex gap-2"><button className="btn flex-1 justify-center !px-4 !py-2.5 text-sm" data-add-to-cart="riverbend-school-district">Add to Cart</button><a className="btn ghost !px-4 !py-2.5 text-sm" href="/products/riverbend-school-district">Details</a></div>
-</div></article><article className="product-card group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl" data-vertical="credit-unions" data-type="Template" data-name="harbor federal member portal" data-price="179" data-rating="4.9">
-<a href="/products/harbor-federal-member-portal" className="relative block overflow-hidden"><img src="/assets/products/harbor-federal-member-portal.jpg" alt="Harbor Federal Member Portal template preview" className="aspect-[8/5] w-full object-cover transition duration-300 group-hover:scale-[1.03]" loading="lazy" /><span className="absolute left-3 top-3 rounded-full bg-amber-500 px-3 py-1 text-xs font-bold text-[#231600] shadow">Staff Pick</span><span className="absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-bold text-white shadow" style={{background: "#114a73"}}>Template</span></a>
-<div className="flex flex-1 flex-col p-5">
-<p className="text-xs font-bold uppercase tracking-wider" style={{color: "#114a73"}}>Credit Unions</p>
-<h3 className="mt-1 text-lg font-bold leading-snug text-slate-900"><a className="hover:text-[#155282]" href="/products/harbor-federal-member-portal">Harbor Federal Member Portal</a></h3>
-<p className="mt-1 text-sm text-slate-500">by CivicPixel</p>
-<div className="mt-2 flex items-center gap-2 text-sm"><span className="text-amber-500 tracking-tight" aria-label="Rated 4.9 out of 5">★★★★⯨</span><span className="font-bold text-slate-800">4.9</span><span className="text-slate-400">(198 reviews)</span></div>
-<p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">A trustworthy member portal with rates, board governance and member voting.</p>
-<div className="mt-4 flex items-center justify-between gap-3"><span className="text-2xl font-extrabold text-slate-900">$179</span><span className="text-xs text-slate-400">194 sales</span></div>
-<div className="mt-3 flex gap-2"><button className="btn flex-1 justify-center !px-4 !py-2.5 text-sm" data-add-to-cart="harbor-federal-member-portal">Add to Cart</button><a className="btn ghost !px-4 !py-2.5 text-sm" href="/products/harbor-federal-member-portal">Details</a></div>
-</div></article><article className="product-card group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl" data-vertical="local-governments" data-type="Template" data-name="city of riverton civic" data-price="199" data-rating="4.9">
-<a href="/products/city-of-riverton-civic" className="relative block overflow-hidden"><img src="/assets/products/city-of-riverton-civic.jpg" alt="City of Riverton Civic template preview" className="aspect-[8/5] w-full object-cover transition duration-300 group-hover:scale-[1.03]" loading="lazy" /><span className="absolute left-3 top-3 rounded-full bg-amber-500 px-3 py-1 text-xs font-bold text-[#231600] shadow">Bestseller</span><span className="absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-bold text-white shadow" style={{background: "#1b5e43"}}>Template</span></a>
-<div className="flex flex-1 flex-col p-5">
-<p className="text-xs font-bold uppercase tracking-wider" style={{color: "#1b5e43"}}>Local Governments</p>
-<h3 className="mt-1 text-lg font-bold leading-snug text-slate-900"><a className="hover:text-[#155282]" href="/products/city-of-riverton-civic">City of Riverton Civic</a></h3>
-<p className="mt-1 text-sm text-slate-500">by Northstar Themes</p>
-<div className="mt-2 flex items-center gap-2 text-sm"><span className="text-amber-500 tracking-tight" aria-label="Rated 4.9 out of 5">★★★★⯨</span><span className="font-bold text-slate-800">4.9</span><span className="text-slate-400">(187 reviews)</span></div>
-<p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">A civic home for council agendas, public notices, petitions and open meetings.</p>
-<div className="mt-4 flex items-center justify-between gap-3"><span className="text-2xl font-extrabold text-slate-900">$199</span><span className="text-xs text-slate-400">268 sales</span></div>
-<div className="mt-3 flex gap-2"><button className="btn flex-1 justify-center !px-4 !py-2.5 text-sm" data-add-to-cart="city-of-riverton-civic">Add to Cart</button><a className="btn ghost !px-4 !py-2.5 text-sm" href="/products/city-of-riverton-civic">Details</a></div>
-</div></article><article className="product-card group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl" data-vertical="healthcare" data-type="Plugin" data-name="appointment reminders" data-price="89" data-rating="4.8">
-<a href="/products/appointment-reminders" className="relative block overflow-hidden"><img src="/assets/products/appointment-reminders.jpg" alt="Appointment Reminders plugin preview" className="aspect-[8/5] w-full object-cover transition duration-300 group-hover:scale-[1.03]" loading="lazy" /><span className="absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-bold text-white shadow" style={{background: "#0f7a94"}}>Plugin</span></a>
-<div className="flex flex-1 flex-col p-5">
-<p className="text-xs font-bold uppercase tracking-wider" style={{color: "#0f7a94"}}>Healthcare</p>
-<h3 className="mt-1 text-lg font-bold leading-snug text-slate-900"><a className="hover:text-[#155282]" href="/products/appointment-reminders">Appointment Reminders</a></h3>
-<p className="mt-1 text-sm text-slate-500">by CoopWorks Design</p>
-<div className="mt-2 flex items-center gap-2 text-sm"><span className="text-amber-500 tracking-tight" aria-label="Rated 4.8 out of 5">★★★★⯨</span><span className="font-bold text-slate-800">4.8</span><span className="text-slate-400">(367 reviews)</span></div>
-<p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Email and on-site reminders that cut no-shows for clinics and programs.</p>
-<div className="mt-4 flex items-center justify-between gap-3"><span className="text-2xl font-extrabold text-slate-900">$89</span><span className="text-xs text-slate-400">471 sales</span></div>
-<div className="mt-3 flex gap-2"><button className="btn flex-1 justify-center !px-4 !py-2.5 text-sm" data-add-to-cart="appointment-reminders">Add to Cart</button><a className="btn ghost !px-4 !py-2.5 text-sm" href="/products/appointment-reminders">Details</a></div>
-</div></article><article className="product-card group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl" data-vertical="home-owner-associations" data-type="Template" data-name="maple grove community" data-price="129" data-rating="4.8">
-<a href="/products/maple-grove-community" className="relative block overflow-hidden"><img src="/assets/products/maple-grove-community.jpg" alt="Maple Grove Community template preview" className="aspect-[8/5] w-full object-cover transition duration-300 group-hover:scale-[1.03]" loading="lazy" /><span className="absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-bold text-white shadow" style={{background: "#5c7a3f"}}>Template</span></a>
-<div className="flex flex-1 flex-col p-5">
-<p className="text-xs font-bold uppercase tracking-wider" style={{color: "#5c7a3f"}}>Home Owner Associations</p>
-<h3 className="mt-1 text-lg font-bold leading-snug text-slate-900"><a className="hover:text-[#155282]" href="/products/maple-grove-community">Maple Grove Community</a></h3>
-<p className="mt-1 text-sm text-slate-500">by MemberFirst Labs</p>
-<div className="mt-2 flex items-center gap-2 text-sm"><span className="text-amber-500 tracking-tight" aria-label="Rated 4.8 out of 5">★★★★⯨</span><span className="font-bold text-slate-800">4.8</span><span className="text-slate-400">(312 reviews)</span></div>
-<p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Neighborhood news, documents, amenities and board voting for HOAs.</p>
-<div className="mt-4 flex items-center justify-between gap-3"><span className="text-2xl font-extrabold text-slate-900">$129</span><span className="text-xs text-slate-400">231 sales</span></div>
-<div className="mt-3 flex gap-2"><button className="btn flex-1 justify-center !px-4 !py-2.5 text-sm" data-add-to-cart="maple-grove-community">Add to Cart</button><a className="btn ghost !px-4 !py-2.5 text-sm" href="/products/maple-grove-community">Details</a></div>
-</div></article>
-</div></div></section>
+<TopPicks />
 <div id="verticals"><section id="cooperatives" className="scroll-mt-32 py-12 bg-white">
 <div className="wrap"><div className="mb-7 flex flex-wrap items-end justify-between gap-4">
 <div><p className="eyebrow-dark" style={{color: "#2e7cc0"}}>Business Vertical</p><h2 className="text-3xl font-extrabold text-slate-900 md:text-4xl">Cooperatives</h2><p className="mt-2 max-w-2xl text-slate-600">Member-owned organizations, electric co-ops, food co-ops and cooperative boards.</p></div>

@@ -32,7 +32,7 @@ async function main(){
  }
  const settings:Record<string,any>={
   cart:{discountCode:"TOWNHALL10",discountPercent:10,allowGuestCheckout:true,moneyBackDays:30},
-  listing:{productsPerPage:12,relatedCount:6,reviewsPerProduct:8,requireReviewApproval:true},
+  listing:{productsPerPage:12,topPicksCount:8,relatedCount:6,reviewsPerProduct:8,requireReviewApproval:true},
   stripe:{enabled:false,mode:"test",publishableKey:"",secretKeyConfigured:false,webhookConfigured:false},
   tax:{enabled:false,defaultRatePercent:0,pricesIncludeTax:false},
   seller:{revenueSharePercent:70,payoutSchedule:"Monthly"}};
