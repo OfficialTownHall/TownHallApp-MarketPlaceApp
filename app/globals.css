@@ -256,3 +256,45 @@ img.lazy-fade.loaded{opacity:1}
 .demo-option p{margin:0 0 18px;color:#475569;line-height:1.6;font-size:15px}
 .demo-option .btn{width:100%;justify-content:center;box-sizing:border-box}
 @media(max-width:640px){.demo-body{padding:22px}.demo-options{grid-template-columns:1fr}#demoModal .dl-head h2{font-size:26px}}
+
+/* Marketplace Admin — TownHall admin blue */
+body:has(.admin-shell) .topbar,body:has(.admin-shell)>header,body:has(.admin-shell)>footer{display:none}
+.admin-shell{display:grid;grid-template-columns:270px 1fr;min-height:100vh;background:#eef4fa;color:#172b3a;font-family:Poppins,system-ui,sans-serif}
+.admin-side{background:linear-gradient(180deg,#0d3f6e,#155282 55%,#0d2f52);color:#fff;padding:22px 16px;position:sticky;top:0;height:100vh;overflow:auto}
+.admin-logo img{height:48px}.admin-market{letter-spacing:.18em;font-size:11px;color:#f5b942;font-weight:800;margin:8px 8px 20px}
+.admin-side h3{font-size:11px;letter-spacing:.16em;color:#9fc7e8;margin:20px 10px 7px}
+.admin-side button,.admin-back{display:block;width:100%;text-align:left;background:transparent;border:0;color:#fff;padding:9px 11px;border-radius:9px;font:inherit;font-size:14px;cursor:pointer;text-decoration:none}
+.admin-side button{display:flex;align-items:center;gap:10px}
+.admin-nav-icon{flex:0 0 auto;opacity:.92}
+.admin-side button:hover,.admin-side button.active{background:#2e7cc0}
+.admin-main{padding:28px;min-width:0}.admin-main>header{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:20px}
+.admin-main header p{margin:0;color:#2e7cc0;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12px}.admin-main h1{margin:2px 0;font-size:34px}
+.pill{display:inline-block;background:#fff3d6;color:#8a5a00;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700;margin-left:8px}
+.admin-msg,.admin-note{background:#e7f6ec;border:1px solid #9bd3ae;padding:12px 16px;border-radius:12px;margin-bottom:16px}
+.admin-btn{background:#2e7cc0;color:#fff;border:0;border-radius:999px;padding:11px 20px;font-weight:700;cursor:pointer}.admin-btn.secondary{background:#f59e0b;color:#231600}
+.admin-toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}.admin-toolbar input{flex:1;min-width:220px}
+.admin-shell input,.admin-shell select,.admin-shell textarea{width:100%;box-sizing:border-box;border:1px solid #cbd9e6;border-radius:10px;padding:10px 12px;background:#fff;font:inherit}
+.admin-shell button{cursor:pointer}.danger{color:#b42318}
+.admin-tablewrap{overflow:auto;background:#fff;border-radius:16px;box-shadow:0 8px 28px rgba(13,27,46,.08)}
+.admin-tablewrap table{border-collapse:collapse;width:100%;min-width:820px}.admin-tablewrap th,.admin-tablewrap td{padding:13px;text-align:left;border-bottom:1px solid #e6eef6;vertical-align:middle}
+.admin-tablewrap th{background:#155282;color:#fff}.admin-tablewrap td img{width:64px;height:40px;object-fit:cover;border-radius:7px;vertical-align:middle;margin-right:10px}
+.admin-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}.admin-card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 8px 28px rgba(13,27,46,.08);margin-bottom:16px}
+.admin-card .row,.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.swatch{display:block;width:44px;height:44px;border-radius:12px}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:16px}.stat{background:linear-gradient(135deg,#155282,#2e7cc0);color:#fff;border-radius:16px;padding:20px}.stat span{display:block;color:#cfe7fa}.stat strong{font-size:30px}
+.admin-grid2{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}.bars{display:flex;align-items:end;gap:14px;min-height:230px;overflow:auto}.bars>div{text-align:center}.bars span{display:block;width:42px;background:linear-gradient(#f5b942,#2e7cc0);border-radius:8px 8px 0 0;margin:auto}
+.doughnut{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;margin:18px auto;position:relative}.doughnut:before{content:"";position:absolute;inset:34px;background:#fff;border-radius:50%}.doughnut span{position:relative;font-size:34px;font-weight:800}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%}.dot.blue{background:#2e7cc0}.dot.amber{background:#f59e0b}
+.rank{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #e6eef6}
+.admin-form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;border-radius:16px;padding:22px;margin-bottom:18px;box-shadow:0 8px 28px rgba(13,27,46,.08)}
+.admin-form label{font-weight:600;display:grid;gap:7px}.admin-form .wide{grid-column:1/-1}.admin-form fieldset{border:1px solid #dbe7f3;border-radius:12px;padding:16px;display:grid;gap:10px}
+.admin-form .check{display:flex;align-items:center;gap:9px}.admin-form .check input[type=checkbox]{width:18px;height:18px;flex:none}
+.editor-preview{max-width:360px;border-radius:14px}
+.admin-login{min-height:100vh;display:grid;place-items:center;background:linear-gradient(135deg,#0d1b2e,#155282)}.admin-login form{background:#fff;padding:34px;border-radius:20px;width:min(420px,90vw);display:grid;gap:16px}.admin-login img{height:54px}.admin-login input{width:100%;padding:11px;border:1px solid #cbd9e6;border-radius:10px}.admin-login button{background:#2e7cc0;color:#fff;border:0;padding:13px;border-radius:999px;font-weight:700}
+.buy-now-orange{background:#f97316!important;color:#fff!important;box-shadow:0 10px 24px rgba(249,115,22,.35)}.buy-now-orange:hover{background:#ea580c!important}
+.product-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px;margin-top:16px}.product-gallery button{border:0;padding:0;background:none;cursor:zoom-in}.product-gallery img{width:100%;height:82px;object-fit:cover;border-radius:12px}
+.lightbox{position:fixed;inset:0;background:rgba(5,15,28,.92);z-index:100;display:grid;place-items:center;padding:24px}.lightbox img{max-width:min(1100px,94vw);max-height:84vh;border-radius:16px}.lightbox button{position:absolute;background:#fff;border:0;border-radius:999px;width:46px;height:46px;font-size:22px;cursor:pointer}.lightbox .close{top:20px;right:20px}.lightbox .prev{left:20px}.lightbox .next{right:20px}.lightbox figcaption{color:#fff;text-align:center;margin-top:12px}
+.faq-item{border-top:1px solid #e2e8f0;padding:14px 0}.faq-item summary{font-weight:700;cursor:pointer}.faq-item p{color:#475569;line-height:1.7}
+@media(max-width:900px){.admin-shell{grid-template-columns:1fr}.admin-side{position:static;height:auto}.admin-grid2,.admin-form{grid-template-columns:1fr}.admin-main{padding:18px}}
+@media print{body:has(.admin-shell) .admin-side,.admin-toolbar{display:none}.admin-shell{display:block;background:#fff}}
+
+.topbar-marketplace{font-weight:400}.topbar-marketplace svg{stroke-width:1.5;font-weight:400}

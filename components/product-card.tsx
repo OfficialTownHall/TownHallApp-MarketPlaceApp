@@ -1,7 +1,13 @@
 import type { Product } from "@/lib/products";
 
 // Card markup matches the static marketplace product cards exactly.
-export default function ProductCard({ product: p }: { product: Product }) {
+export default function ProductCard({
+  product: p,
+  detailsLabel = "Details",
+}: {
+  product: Product;
+  detailsLabel?: string;
+}) {
   return (
     <article
       className="product-card group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
@@ -57,8 +63,12 @@ export default function ProductCard({ product: p }: { product: Product }) {
           <button className="btn flex-1 justify-center !px-4 !py-2.5 text-sm" data-add-to-cart={p.slug}>
             Add to Cart
           </button>
-          <a className="btn ghost !px-4 !py-2.5 text-sm" href={`/products/${p.slug}`}>
-            Details
+          <a
+            className="btn ghost !px-4 !py-2.5 text-sm"
+            href={`/products/${p.slug}`}
+            aria-label={`View details for ${p.name}`}
+          >
+            {detailsLabel}
           </a>
         </div>
       </div>

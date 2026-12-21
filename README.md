@@ -74,3 +74,20 @@ Demo/Download links open the promo-style modals in place.
 Any Node host: `npm run build && npm start`, or deploy to Vercel/Netlify.
 For marketplace.townhall.software, point the subdomain at the running
 Next.js app (reverse proxy to the Node process).
+
+
+## MySQL database & admin panel
+
+The marketplace includes a Prisma/MySQL database (`prisma/schema.prisma`) seeded with all demo content: 54 templates/plugins, 9 vertical categories, authors/designers/developers, gallery images, FAQs, installation/documentation, 432 reviews, demo orders, cart/listing/Stripe/tax/seller settings.
+
+```bash
+cp .env.example .env   # set DATABASE_URL, ADMIN_PASSWORD, Stripe keys
+npm install
+npm run db:migrate
+npm run db:seed
+npm run build && npm start
+```
+
+Admin panel: `/admin` (TownHall-blue sidebar; Overview/Reports with charts, print + XLS, Templates, Plugins, Vertical Categories, Licenses, Orders, Cart Settings, Stripe, Tax, Users/Designers/Developers/Sellers, Listing/General settings). Product editor covers title/description/about, featured image upload/URL, vertical, author, price/discount, version/upgrade/last-updated, 30-day guarantee, staff pick, what's-included checkboxes, requirements, gallery, FAQ, installation and documentation. Reviews support approval/rejection.
+
+Without `DATABASE_URL`/`ADMIN_PASSWORD`, `/admin` runs in clearly-labelled browser demo mode with the same seeded demo data (changes saved in localStorage). With MySQL configured, admin changes persist via Prisma. Stripe secrets stay in server env vars; checkout sessions are created at `/api/checkout/stripe` when `STRIPE_SECRET_KEY` is set, otherwise demo checkout remains.

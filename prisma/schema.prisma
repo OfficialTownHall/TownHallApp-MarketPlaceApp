@@ -1,0 +1,231 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+enum ProductType {
+  TEMPLATE
+  PLUGIN
+}
+
+enum ProductStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum ReviewStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum UserRole {
+  ADMIN
+  DESIGNER
+  DEVELOPER
+  SELLER
+  CUSTOMER
+}
+
+enum OrderStatus {
+  PENDING
+  PAID
+  FULFILLED
+  REFUNDED
+  CANCELLED
+}
+
+model User {
+  id           Int       @id @default(autoincrement())
+  name         String
+  email        String    @unique
+  passwordHash String?   @db.Text
+  role         UserRole  @default(CUSTOMER)
+  storeName    String?
+  portfolioUrl String?   @db.Text
+  active       Boolean   @default(true)
+  permissions  Json?
+  products     Product[] @relation("ProductAuthor")
+  reviews      Review[]
+  orders       Order[]
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@map("users")
+}
+
+model Category {
+  id           Int       @id @default(autoincrement())
+  slug         String    @unique
+  name         String
+  description  String?   @db.Text
+  primaryColor String    @default("#2e7cc0")
+  accentColor  String    @default("#f59e0b")
+  sortOrder    Int       @default(0)
+  products     Product[]
+
+  @@map("categories")
+}
+
+model Product {
+  id                 Int            @id @default(autoincrement())
+  slug               String         @unique
+  title              String
+  description        String         @db.Text
+  about              String?        @db.LongText
+  type               ProductType
+  status             ProductStatus  @default(PUBLISHED)
+  featuredImage      String         @db.Text
+  priceCents         Int
+  listPriceCents     Int?
+  discountPercent    Int            @default(0)
+  rating             Decimal        @default(0) @db.Decimal(2, 1)
+  reviewCount        Int            @default(0)
+  sales              Int            @default(0)
+  version            String         @default("1.0.0")
+  upgradeVersion     String?
+  upgradeNotes       String?        @db.Text
+  lastUpdatedAt      DateTime       @default(now())
+  moneyBackGuarantee Boolean        @default(true)
+  guaranteeDays      Int            @default(30)
+  staffPick          Boolean        @default(false)
+  badge              String         @default("")
+  license            String         @default("Single site")
+  included           Json
+  requirements       String?        @db.Text
+  installation       String?        @db.LongText
+  documentation      String?        @db.LongText
+  primaryColor       String         @default("#2e7cc0")
+  accentColor        String         @default("#f59e0b")
+  categoryId         Int
+  category           Category       @relation(fields: [categoryId], references: [id])
+  authorId           Int?
+  author             User?          @relation("ProductAuthor", fields: [authorId], references: [id])
+  gallery            GalleryImage[]
+  faqs               Faq[]
+  reviews            Review[]
+  orderItems         OrderItem[]
+  createdAt          DateTime       @default(now())
+  updatedAt          DateTime       @updatedAt
+
+  @@index([type, status])
+  @@map("products")
+}
+
+model GalleryImage {
+  id        Int     @id @default(autoincrement())
+  productId Int
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  url       String  @db.Text
+  alt       String
+  sortOrder Int     @default(0)
+
+  @@map("product_gallery_images")
+}
+
+model Faq {
+  id        Int     @id @default(autoincrement())
+  productId Int
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  question  String  @db.Text
+  answer    String  @db.Text
+  sortOrder Int     @default(0)
+
+  @@map("product_faqs")
+}
+
+model Review {
+  id           Int          @id @default(autoincrement())
+  productId    Int
+  product      Product      @relation(fields: [productId], references: [id], onDelete: Cascade)
+  userId       Int?
+  user         User?        @relation(fields: [userId], references: [id])
+  reviewerName String
+  reviewerRole String       @default("")
+  rating       Decimal      @db.Decimal(2, 1)
+  body         String       @db.Text
+  status       ReviewStatus @default(PENDING)
+  createdAt    DateTime     @default(now())
+
+  @@index([status])
+  @@map("reviews")
+}
+
+model Order {
+  id              Int         @id @default(autoincrement())
+  number          String      @unique
+  userId          Int?
+  user            User?       @relation(fields: [userId], references: [id])
+  customerName    String
+  customerEmail   String
+  organization    String?
+  billingAddress  Json?
+  subtotalCents   Int
+  discountCents   Int         @default(0)
+  taxCents        Int         @default(0)
+  totalCents      Int
+  status          OrderStatus @default(PENDING)
+  stripeSessionId String?
+  items           OrderItem[]
+  createdAt       DateTime    @default(now())
+
+  @@map("orders")
+}
+
+model OrderItem {
+  id         Int     @id @default(autoincrement())
+  orderId    Int
+  order      Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId  Int
+  product    Product @relation(fields: [productId], references: [id])
+  priceCents Int
+  licenseKey String? @unique
+
+  @@map("order_items")
+}
+
+model Setting {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt
+
+  @@map("settings")
+}
+
+model TaxRate {
+  id          Int     @id @default(autoincrement())
+  name        String
+  region      String  @default("*")
+  ratePercent Decimal @db.Decimal(6, 3)
+  enabled     Boolean @default(true)
+
+  @@map("tax_rates")
+}
+
+model SellerApplication {
+  id                 Int      @id @default(autoincrement())
+  name               String
+  email              String
+  storeName          String
+  sellerType         String
+  vertical           String
+  portfolioUrl       String?  @db.Text
+  productDescription String?  @db.Text
+  status             String   @default("PENDING")
+  createdAt          DateTime @default(now())
+
+  @@map("seller_applications")
+}
+
+model NewsletterSignup {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  createdAt DateTime @default(now())
+
+  @@map("newsletter_signups")
+}

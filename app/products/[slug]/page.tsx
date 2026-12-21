@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import ProductCard from "@/components/product-card";
 import { getProduct, productDetails, products } from "@/lib/products";
 import { featuredOgImage } from "@/lib/og";
+import ProductGallery from "@/components/product-gallery";
+import { galleryFor, faqsFor, installFor, docsFor, relatedFor } from "@/lib/product-extras";
 
 export const dynamicParams = false;
 
@@ -43,9 +45,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const p = getProduct(slug);
   if (!p) notFound();
   const details = productDetails[p.slug];
-  const related = details.related
-    .map((s) => getProduct(s))
-    .filter((x): x is NonNullable<typeof x> => Boolean(x));
+const related = relatedFor(p);
   const typeLower = p.type.toLowerCase();
 
   return (
@@ -98,6 +98,13 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                   </li>
                 ))}
               </ul>
+              <ProductGallery images={galleryFor(p)} title={p.name} />
+              <h3 className="mt-7 text-xl font-bold text-slate-900">Frequently Asked Questions</h3>
+              <div>{faqsFor(p).map(f=><details className="faq-item" key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+              <h3 className="mt-7 text-xl font-bold text-slate-900">Installation Instructions</h3>
+              <ol className="mt-3 list-decimal space-y-2 pl-6 text-slate-600">{installFor(p).map(step=><li key={step}>{step}</li>)}</ol>
+              <h3 className="mt-7 text-xl font-bold text-slate-900">Documentation</h3>
+              <p className="mt-2 leading-relaxed text-slate-600">{docsFor(p)}</p>
               <h3 className="mt-7 text-xl font-bold text-slate-900">Requirements</h3>
               <p className="mt-2 text-slate-600">
                 TownHall app (current release) on your own domain. Installs from Admin → Template →
@@ -128,7 +135,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               <button className="btn mt-6 w-full justify-center !py-3.5" data-add-to-cart={p.slug}>
                 Add to Cart
               </button>
-              <button className="btn amber mt-3 w-full justify-center !py-3.5" data-buy-now={p.slug}>
+              <button className="btn buy-now-orange mt-3 w-full justify-center !py-3.5" data-buy-now={p.slug}>
                 Buy Now
               </button>
               <dl
@@ -277,9 +284,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         </div>
         <div className="wrap mt-20 pt-12">
           <h2 className="text-3xl font-extrabold text-slate-900">Related Products</h2>
-          <div className="mt-7 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((rel) => (
-              <ProductCard key={rel.slug} product={rel} />
+              <ProductCard key={rel.slug} product={rel} detailsLabel="View Details" />
             ))}
           </div>
         </div>
