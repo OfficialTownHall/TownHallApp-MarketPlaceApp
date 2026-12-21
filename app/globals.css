@@ -453,3 +453,7 @@ body:has(.auth-shell) .topbar,body:has(.auth-shell)>header,body:has(.auth-shell)
 .topbar-tagline{overflow:hidden;text-overflow:ellipsis;text-align:center}
 @media(max-width:900px){.topbar-tagline{display:none}}
 @media(max-width:640px){.topbar .wrap>span:first-child{display:inline-flex}.topbar-links{margin-left:0}}
+
+/* Primary nav cart: bigger outline icon, count badge rides its corner. */
+.menu .cart-link svg{display:block}
+.menu .cart-count{top:-7px;right:-11px}

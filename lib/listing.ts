@@ -3,7 +3,7 @@
 export const DEFAULT_LISTING_SETTINGS = {
   productsPerPage: 12,
   topPicksCount: 6,
-  relatedCount: 6,
+  relatedCount: 3,
   reviewsPerProduct: 8,
   requireReviewApproval: true,
 };
