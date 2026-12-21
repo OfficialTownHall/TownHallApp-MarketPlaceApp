@@ -26,6 +26,7 @@ export async function GET(r:NextRequest){if(!authed(r))return NextResponse.json(
 export async function POST(r:NextRequest){
  const body=await r.json().catch(()=>({}));
  if(body.action==="login"){if(process.env.ADMIN_PASSWORD&&body.password!==process.env.ADMIN_PASSWORD)return NextResponse.json({error:"Invalid password"},{status:401});const res=NextResponse.json({ok:true});res.cookies.set("mkt_admin",token(),{httpOnly:true,sameSite:"lax",path:"/",maxAge:86400});return res;}
+ if(body.action==="logout"){const res=NextResponse.json({ok:true});res.cookies.set("mkt_admin","",{httpOnly:true,sameSite:"lax",path:"/",maxAge:0});return res;}
  if(!authed(r))return NextResponse.json({error:"login-required"},{status:401});
  if(!hasDatabase())return NextResponse.json({ok:true,mode:"demo",note:"Saved in this browser demo. Configure DATABASE_URL for MySQL persistence."});
  try{

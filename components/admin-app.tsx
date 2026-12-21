@@ -35,7 +35,7 @@ function NavIcon({id}:{id:string}){
  return <svg className="admin-nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{(icons[id]||icons.overview).map((d,i)=><path key={i} d={d}/>)}</svg>;
 }
 export default function AdminApp(){
- const [data,setData]=useState<Any>(null),[view,setView]=useState("overview"),[msg,setMsg]=useState(""),[login,setLogin]=useState(false),[pw,setPw]=useState(""),[editing,setEditing]=useState<Any>(null),[query,setQuery]=useState(""),[collapsed,setCollapsed]=useState(false);
+ const [data,setData]=useState<Any>(null),[view,setView]=useState("overview"),[msg,setMsg]=useState(""),[login,setLogin]=useState(false),[pw,setPw]=useState(""),[editing,setEditing]=useState<Any>(null),[query,setQuery]=useState(""),[collapsed,setCollapsed]=useState(false),[userMenu,setUserMenu]=useState(false);
  useEffect(()=>{setCollapsed(localStorage.getItem("mkt-admin-collapsed")==="1");},[]);
  function toggleCollapsed(){setCollapsed(c=>{localStorage.setItem("mkt-admin-collapsed",c?"0":"1");return !c;});}
  async function load(){const r=await fetch("/api/admin/bootstrap");if(r.status===401){setLogin(true);return;}const d=await r.json();const saved=localStorage.getItem("mkt-admin-demo");setData(d.mode==="mysql"||!saved?d:JSON.parse(saved));}
@@ -56,7 +56,20 @@ export default function AdminApp(){
   <aside className="admin-side"><div className="admin-side-top"><a href="/" className="admin-logo" title="TownHall Marketplace"><img src="/assets/app-logo-footer.svg" alt="TownHall"/></a><button type="button" className="admin-hamburger" onClick={toggleCollapsed} aria-label={collapsed?"Expand admin navigation":"Collapse admin navigation"} aria-expanded={!collapsed} title={collapsed?"Expand navigation":"Collapse navigation"} data-tooltip={collapsed?"Expand navigation":"Collapse navigation"}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button></div><div className="admin-market">MARKETPLACE</div>
   {nav.map(([section,links])=><div key={section}><h3>{section}</h3>{links.map(([id,label])=><button key={id} className={view===id?"active":""} onClick={()=>openView(id)} title={label} data-tooltip={label+(id.includes("reviews")&&pending?` (${pending})`:"")} aria-label={label}><NavIcon id={id}/><span>{label}{id.includes("reviews")&&pending?` (${pending})`:""}</span></button>)}</div>)}
   <a className="admin-back" href="/" title="View Marketplace" data-tooltip="View Marketplace"><span aria-hidden="true">←</span><span className="admin-back-label"> View Marketplace</span></a></aside>
-  <section className="admin-main"><header><div><p>Admin Panel</p><h1>{editing?`${editing.title?"Edit":"Add"} ${editing.type}`:title}</h1></div><span className="pill">{data.mode==="mysql"?"MySQL connected":"Demo data — configure DATABASE_URL for MySQL"}</span></header>
+  <section className="admin-main"><header className="admin-topbar"><div><p>Admin Panel</p><h1>{editing?`${editing.title?"Edit":"Add"} ${editing.type}`:title}</h1></div><div className="admin-topbar-right"><span className="pill">{data.mode==="mysql"?"MySQL connected":"Demo data — configure DATABASE_URL for MySQL"}</span>
+   <div className="admin-user">
+    <button type="button" className="admin-user-btn" onClick={()=>setUserMenu(m=>!m)} aria-haspopup="menu" aria-expanded={userMenu}>
+     <span className="admin-avatar" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span>
+     <span className="admin-user-name">Admin</span>
+     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    {userMenu&&<div className="admin-user-menu" role="menu">
+     <div className="admin-user-head"><strong>Marketplace Admin</strong><small>admin@townhall.software</small></div>
+     <button type="button" role="menuitem" onClick={()=>{setUserMenu(false);openView("general");}}>General Settings</button>
+     <a role="menuitem" href="/">View Marketplace</a>
+     <button type="button" role="menuitem" className="admin-logout" onClick={async()=>{setUserMenu(false);await fetch("/api/admin/logout",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"logout"})}).catch(()=>null);setData(null);setLogin(true);}}>Logout</button>
+    </div>}
+   </div></div></header>
   {msg&&<div className="admin-msg">{msg}</div>}
   {editing?<ProductEditor p={editing} categories={data.categories} onCancel={()=>setEditing(null)} onSave={saveProduct}/>:
   view==="overview"||view==="reports"?<Overview data={data} templates={templates} plugins={plugins} revenue={revenue} pending={pending} xls={xls}/>:
@@ -74,11 +87,46 @@ export default function AdminApp(){
   </section></main>;
 }
 function Overview({data,templates,plugins,revenue,pending,xls}:Any){
- const months=useMemo(()=>{const m=new Map<string,number>();data.orders.forEach((o:Any)=>m.set(o.date.slice(0,7),(m.get(o.date.slice(0,7))||0)+o.total));return [...m.entries()];},[data]);
- const max=Math.max(...months.map(x=>x[1]),1);const total=data.products.length||1;
+ const [stat,setStat]=useState("revenue"),[timeframe,setTimeframe]=useState("month"),[graph,setGraph]=useState("line");
+ const total=data.products.length||1;
+ const statOptions:[string,string][]=[["revenue","Revenue"],["orders","Orders"],["developer","Developer Earnings (70%)"],["marketplace","Marketplace Share (30%)"],["average","Average Order Value"]];
+ const statLabel=statOptions.find(x=>x[0]===stat)?.[1]||"Revenue";
+ const fmt=(v:number)=>stat==="orders"?String(Math.round(v)):money(v);
+ const series=useMemo(()=>{
+  const now=new Date();const buckets:{label:string,start:number,end:number,orders:Any[]}[]=[];
+  const day=86400000;
+  if(timeframe==="hour"){const end=new Date(now);end.setMinutes(0,0,0);for(let i=23;i>=0;i--){const s=end.getTime()-i*3600000;buckets.push({label:new Date(s).toLocaleTimeString([],{hour:"numeric"}),start:s,end:s+3600000,orders:[]});}}
+  else if(timeframe==="day"){const end=new Date(now);end.setHours(0,0,0,0);for(let i=29;i>=0;i--){const s=end.getTime()-i*day;buckets.push({label:new Date(s).toLocaleDateString([],{month:"short",day:"numeric"}),start:s,end:s+day,orders:[]});}}
+  else if(timeframe==="week"){const end=new Date(now);end.setHours(0,0,0,0);for(let i=11;i>=0;i--){const s=end.getTime()-(i*7+6)*day;buckets.push({label:new Date(s).toLocaleDateString([],{month:"short",day:"numeric"}),start:s,end:s+7*day,orders:[]});}}
+  else if(timeframe==="month"){const first=new Date(now.getFullYear(),now.getMonth(),1);const days=new Date(now.getFullYear(),now.getMonth()+1,0).getDate();for(let i=0;i<days;i++){const s=first.getTime()+i*day;buckets.push({label:String(i+1),start:s,end:s+day,orders:[]});}}
+  else{const count=timeframe==="6months"?6:12;for(let i=count-1;i>=0;i--){const s=new Date(now.getFullYear(),now.getMonth()-i,1);const e=new Date(now.getFullYear(),now.getMonth()-i+1,1);buckets.push({label:s.toLocaleDateString([],{month:"short",year:"2-digit"}),start:s.getTime(),end:e.getTime(),orders:[]});}}
+  data.orders.forEach((o:Any)=>{const t=new Date(o.date).getTime();const b=buckets.find(x=>t>=x.start&&t<x.end);if(b)b.orders.push(o);});
+  return buckets.map(b=>{const rev=b.orders.reduce((a:number,o:Any)=>a+o.total,0);const value=stat==="orders"?b.orders.length:stat==="developer"?rev*0.7:stat==="marketplace"?rev*0.3:stat==="average"?(b.orders.length?rev/b.orders.length:0):rev;return{label:b.label,value};});
+ },[data,stat,timeframe]);
+ const max=Math.max(...series.map(x=>x.value),1);
+ const W=640,H=230,P=34;
+ const points=series.map((x,i)=>[P+(series.length>1?i*(W-2*P)/(series.length-1):(W-2*P)/2),H-28-(x.value/max)*(H-64)] as const);
+ const line=points.map(p=>p.join(",")).join(" ");
+ const pieTotal=series.reduce((a,x)=>a+x.value,0);
+ const pieColors=["#2e7cc0","#f59e0b","#155282","#80b0dc","#b57e10","#0f7a94","#665c99","#5c7a3f","#c96f3b","#8a3b2e","#22b8cf","#e4572e"];
+ let acc=0;const pieStops=series.filter(x=>x.value>0).map((x,i)=>{const from=pieTotal?acc/pieTotal*100:0;acc+=x.value;const to=pieTotal?acc/pieTotal*100:0;return`${pieColors[i%pieColors.length]} ${from}% ${to}%`;}).join(",");
  return <><div className="admin-toolbar"><button className="admin-btn" onClick={()=>window.print()}>Print Report</button><button className="admin-btn secondary" onClick={xls}>Download XLS</button></div>
  <div className="stat-grid">{[["Revenue",money(revenue)],["Orders",data.orders.length],["Templates",templates.length],["Plugins",plugins.length],["Products",data.products.length],["Pending Reviews",pending],["Designers / Developers",data.users.length],["Sales (catalog)",data.products.reduce((a:number,p:Any)=>a+p.sales,0)],["Developer Earnings (70%)",money(revenue*0.7)],["Marketplace Share (30%)",money(revenue*0.3)]].map(([k,v])=><article className="stat" key={k}><span>{k}</span><strong>{v}</strong></article>)}</div>
- <div className="admin-grid2"><article className="admin-card"><h2>Revenue by Month</h2><div className="bars">{months.map(([m,v])=><div key={m}><span style={{height:`${Math.max(8,v/max*180)}px`}}/><small>{m}<br/>{money(v)}</small></div>)}</div></article>
+ <div className="admin-grid2"><article className="admin-card"><div className="graph-head"><h2>{statLabel}</h2><div className="graph-controls">
+  <label>Statistic<select aria-label="Statistic" value={stat} onChange={e=>setStat(e.target.value)}>{statOptions.map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>
+  <label>Timeframe<select aria-label="Timeframe" value={timeframe} onChange={e=>setTimeframe(e.target.value)}><option value="hour">Hour</option><option value="day">Day</option><option value="week">Week</option><option value="month">Month</option><option value="6months">Last 6 Months</option><option value="year">Past Year</option></select></label>
+  <label>Graph<select aria-label="Graph type" value={graph} onChange={e=>setGraph(e.target.value)}><option value="line">Line</option><option value="bar">Bar</option><option value="area">Area</option><option value="pie">Pie</option><option value="doughnut">Doughnut</option></select></label>
+ </div></div>
+ {graph==="pie"||graph==="doughnut"?<><div className={"doughnut"+(graph==="pie"?" pie":"")} style={{background:pieTotal?`conic-gradient(${pieStops})`:"#e2e8f0"}}><span>{fmt(pieTotal)}</span></div><div className="graph-legend">{series.filter(x=>x.value>0).map((x,i)=><span key={x.label+i}><i style={{background:pieColors[i%pieColors.length]}}/>{x.label}: {fmt(x.value)}</span>)}{!pieTotal&&<span>No {statLabel.toLowerCase()} in this timeframe.</span>}</div></>
+ :graph==="bar"?<div className="bars">{series.map((x,i)=><div key={x.label+i}><span title={`${x.label}: ${fmt(x.value)}`} style={{height:`${Math.max(4,x.value/max*170)}px`}}/><small>{x.label}<br/>{fmt(x.value)}</small></div>)}</div>
+ :<><svg className="graph-svg" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${statLabel} ${graph} graph`}>
+   {[0,.25,.5,.75,1].map(f=><g key={f}><line x1={P} x2={W-P} y1={H-28-f*(H-64)} y2={H-28-f*(H-64)} stroke="#e2e8f0"/><text x={2} y={H-24-f*(H-64)} fontSize="10" fill="#64748b">{fmt(max*f)}</text></g>)}
+   {graph==="area"&&<polygon points={`${P},${H-28} ${line} ${W-P},${H-28}`} fill="rgba(46,124,192,.22)"/>}
+   <polyline points={line} fill="none" stroke="#2e7cc0" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round"/>
+   {points.map((p,i)=><circle key={i} cx={p[0]} cy={p[1]} r="3.5" fill="#f59e0b" stroke="#fff"><title>{series[i].label}: {fmt(series[i].value)}</title></circle>)}
+   {series.map((x,i)=>i%Math.ceil(series.length/8)===0?<text key={i} x={points[i][0]} y={H-8} fontSize="10" fill="#64748b" textAnchor="middle">{x.label}</text>:null)}
+  </svg><p className="graph-total">Total in timeframe: <b>{fmt(pieTotal)}</b> · per-period values, not cumulative</p></>}
+ </article>
  <article className="admin-card"><h2>Catalog Mix</h2><div className="doughnut" style={{background:`conic-gradient(#2e7cc0 0 ${templates.length/total*100}%,#f59e0b ${templates.length/total*100}% 100%)`}}><span>{data.products.length}</span></div><p><i className="dot blue"/>Templates {templates.length} &nbsp; <i className="dot amber"/>Plugins {plugins.length}</p></article></div>
  <article className="admin-card"><h2>Top Products</h2>{[...data.products].sort((a:Any,b:Any)=>b.sales-a.sales).slice(0,8).map((p:Any)=><div className="rank" key={p.slug}><span>{p.title}</span><b>{p.sales} sales · {money(p.price*p.sales)}</b></div>)}</article></>;
 }
