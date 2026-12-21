@@ -263,10 +263,20 @@ body:has(.admin-shell) .topbar,body:has(.admin-shell)>header,body:has(.admin-she
 .admin-side{background:linear-gradient(180deg,#0d3f6e,#155282 55%,#0d2f52);color:#fff;padding:22px 16px;position:sticky;top:0;height:100vh;overflow:auto}
 .admin-logo img{height:48px}.admin-market{letter-spacing:.18em;font-size:11px;color:#f5b942;font-weight:800;margin:8px 8px 20px}
 .admin-side h3{font-size:11px;letter-spacing:.16em;color:#9fc7e8;margin:20px 10px 7px}
-.admin-side button,.admin-back{display:block;width:100%;text-align:left;background:transparent;border:0;color:#fff;padding:9px 11px;border-radius:9px;font:inherit;font-size:14px;cursor:pointer;text-decoration:none}
+.admin-side button,.admin-back{display:block;width:100%;text-align:left;background:transparent;border:0;color:#fff;padding:9px 11px;border-radius:9px;font:inherit;font-size:14px;font-weight:400;cursor:pointer;text-decoration:none}
 .admin-side button{display:flex;align-items:center;gap:10px}
 .admin-nav-icon{flex:0 0 auto;opacity:.92}
 .admin-side button:hover,.admin-side button.active{background:#2e7cc0}
+.admin-side-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.admin-side .admin-hamburger{display:flex;align-items:center;justify-content:center;width:38px;height:38px;flex:0 0 auto;padding:0;border:1px solid rgba(255,255,255,.35);border-radius:9px;position:relative}
+.admin-shell.collapsed{grid-template-columns:76px 1fr}
+.admin-shell.collapsed .admin-side{padding:22px 12px;overflow:visible}
+.admin-shell.collapsed .admin-side-top{flex-direction:column}
+.admin-shell.collapsed .admin-logo img{height:34px;max-width:44px;object-fit:contain;object-position:left}
+.admin-shell.collapsed .admin-market,.admin-shell.collapsed .admin-side h3,.admin-shell.collapsed .admin-side button span,.admin-shell.collapsed .admin-back-label{display:none}
+.admin-shell.collapsed .admin-side button,.admin-shell.collapsed .admin-back{justify-content:center;text-align:center;padding:11px 0;position:relative}
+.admin-shell.collapsed .admin-back{display:flex}
+.admin-shell.collapsed .admin-side [data-tooltip]:hover::after,.admin-shell.collapsed .admin-side [data-tooltip]:focus-visible::after{content:attr(data-tooltip);position:absolute;left:calc(100% + 14px);top:50%;transform:translateY(-50%);background:#0d2f52;color:#fff;font-size:13px;font-weight:600;white-space:nowrap;padding:7px 11px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.35);z-index:60;pointer-events:none}
 .admin-main{padding:28px;min-width:0}.admin-main>header{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:20px}
 .admin-main header p{margin:0;color:#2e7cc0;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12px}.admin-main h1{margin:2px 0;font-size:34px}
 .pill{display:inline-block;background:#fff3d6;color:#8a5a00;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700;margin-left:8px}
@@ -294,7 +304,7 @@ body:has(.admin-shell) .topbar,body:has(.admin-shell)>header,body:has(.admin-she
 .product-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px;margin-top:16px}.product-gallery button{border:0;padding:0;background:none;cursor:zoom-in}.product-gallery img{width:100%;height:82px;object-fit:cover;border-radius:12px}
 .lightbox{position:fixed;inset:0;background:rgba(5,15,28,.92);z-index:100;display:grid;place-items:center;padding:24px}.lightbox img{max-width:min(1100px,94vw);max-height:84vh;border-radius:16px}.lightbox button{position:absolute;background:#fff;border:0;border-radius:999px;width:46px;height:46px;font-size:22px;cursor:pointer}.lightbox .close{top:20px;right:20px}.lightbox .prev{left:20px}.lightbox .next{right:20px}.lightbox figcaption{color:#fff;text-align:center;margin-top:12px}
 .faq-item{border-top:1px solid #e2e8f0;padding:14px 0}.faq-item summary{font-weight:700;cursor:pointer}.faq-item p{color:#475569;line-height:1.7}
-@media(max-width:900px){.admin-shell{grid-template-columns:1fr}.admin-side{position:static;height:auto}.admin-grid2,.admin-form{grid-template-columns:1fr}.admin-main{padding:18px}}
+@media(max-width:900px){.admin-shell{grid-template-columns:1fr}.admin-side{position:static;height:auto}.admin-grid2,.admin-form{grid-template-columns:1fr}.admin-main{padding:18px}.admin-shell.collapsed{grid-template-columns:76px 1fr}.admin-shell.collapsed .admin-side{position:sticky;top:0;height:100vh;overflow:visible}.admin-shell.collapsed .admin-main{padding:14px;min-width:0}}
 @media print{body:has(.admin-shell) .admin-side,.admin-toolbar{display:none}.admin-shell{display:block;background:#fff}}
 
 .topbar-marketplace{font-weight:400}.topbar-marketplace svg{stroke-width:1.5;font-weight:400}
