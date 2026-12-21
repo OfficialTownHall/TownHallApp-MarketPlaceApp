@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ShopMain from "@/components/pages/ShopMain";
 import { products } from "@/lib/products";
+import { featuredOgImage } from "@/lib/og";
 
 const description =
   "Browse all premium TownHall templates and plugins by vertical, type, price and rating.";
@@ -18,7 +19,8 @@ export async function generateMetadata({
   return {
     title,
     description,
-    openGraph: { title, description, images: ["/assets/marketplace-hero.jpg"] },
+    openGraph: { title, description, images: [featuredOgImage] },
+    twitter: { card: "summary_large_image", title, description, images: [featuredOgImage.url] },
   };
 }
 

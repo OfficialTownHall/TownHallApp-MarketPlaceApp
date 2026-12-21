@@ -60,8 +60,9 @@ data to replace with real listings.
 - `lib/products.json` — the 54-product catalog; `lib/product-details.json` —
   per-product list price, 8 reviews and related products;
   `lib/products.ts` — typed accessors. Product pages are generated from
-  this data (`generateStaticParams`), with per-product Open Graph/Twitter
-  metadata using the featured image.
+  this data (`generateStaticParams`), with Open Graph/Twitter metadata on every page
+  (meta title + description) using the shared featured image
+  `public/assets/marketplace-featured.jpg` (1200×630).
 - `public/assets/` — images, product previews, explainer video
   (MP4 + captions + transcript), logos
 

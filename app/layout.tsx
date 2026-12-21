@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 import { SiteFooter, SiteHeader } from "@/components/chrome";
 import MarketplaceClient from "@/components/marketplace-client";
+import { featuredOgImage } from "@/lib/og";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://marketplace.townhall.software"),
@@ -15,9 +16,15 @@ export const metadata: Metadata = {
     title: "TownHall Marketplace | Premium Templates & Plugins",
     description:
       "Premium templates and plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
-    images: ["/assets/marketplace-hero.jpg"],
+    images: [featuredOgImage],
   },
-  twitter: { card: "summary_large_image" },
+  twitter: {
+    card: "summary_large_image",
+    title: "TownHall Marketplace | Premium Templates & Plugins",
+    description:
+      "Premium templates and plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
+    images: [featuredOgImage.url],
+  },
   icons: { icon: "/assets/logo.svg" },
 };
 

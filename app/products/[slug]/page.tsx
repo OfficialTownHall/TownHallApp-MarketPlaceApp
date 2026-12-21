@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProductCard from "@/components/product-card";
 import { getProduct, productDetails, products } from "@/lib/products";
+import { featuredOgImage } from "@/lib/og";
 
 export const dynamicParams = false;
 
@@ -18,7 +19,6 @@ export async function generateMetadata({
   const p = getProduct(slug);
   if (!p) return {};
   const title = `${p.name} | TownHall Marketplace`;
-  const image = `https://marketplace.townhall.software/${p.img}`;
   return {
     title,
     description: p.tagline,
@@ -27,13 +27,13 @@ export async function generateMetadata({
       title,
       description: p.tagline,
       url: `https://marketplace.townhall.software/products/${p.slug}`,
-      images: [{ url: image, width: 800, height: 500, alt: `${p.name} preview` }],
+      images: [featuredOgImage],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: p.tagline,
-      images: [image],
+      images: [featuredOgImage.url],
     },
   };
 }
