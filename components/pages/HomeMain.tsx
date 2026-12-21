@@ -597,8 +597,8 @@ export default function HomeMain() {
 <section className="border-t border-[#d5e3f0] bg-[#eef6fd] py-16"><div className="wrap">
 <div className="mx-auto max-w-3xl rounded-3xl border border-[#d5e3f0] border-t-4 border-t-[#2e7cc0] bg-white px-6 py-12 text-center shadow-sm md:px-12">
 <p className="eyebrow-dark">For Designers &amp; Developers</p>
-<h2 className="mt-2 text-3xl font-extrabold text-slate-900 md:text-4xl">Buy it. Install it. Make it yours.</h2>
-<p className="mx-auto mt-4 max-w-2xl leading-relaxed text-slate-600">Designers and developers: reach every TownHall community with your templates and plugins. Keep 70% of every sale, with payouts monthly.</p>
+<h2 className="mt-2 text-3xl font-extrabold text-slate-900 md:text-4xl">Build It. Upload It. Sell It.</h2>
+<p className="mx-auto mt-4 max-w-2xl leading-relaxed text-slate-600">Designers and developers can build TownHall templates and plugins, upload them to the Marketplace, and sell them to TownHall communities. Keep 70% of every sale, with payouts monthly.</p>
 <ul className="mt-8 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm font-bold text-slate-800">
 <li>Build</li><li aria-hidden="true" className="text-[#2e7cc0]">·</li>
 <li>Upload</li><li aria-hidden="true" className="text-[#2e7cc0]">·</li>
