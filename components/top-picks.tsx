@@ -4,9 +4,11 @@ import ProductCard from "@/components/product-card";
 import { products } from "@/lib/products";
 import { clampTopPicksCount, DEFAULT_LISTING_SETTINGS } from "@/lib/listing";
 
-// The original hand-picked Top Picks stay first, in their original order;
-// raising the count in Admin → Product Listing Settings fills the extra
-// slots with the next highest-rated products.
+// Top Picks are distributed round-robin across the nine verticals so
+// every vertical is represented as the count grows: the default 6 spans
+// six different verticals, and a count of 27 gives at least 3 Top Picks
+// from each vertical. Within a vertical the original hand-picked product
+// stays first, then the next highest-rated products fill in.
 const PREFERRED = [
   "donor-giving-suite",
   "patronage-dividend-calculator",
@@ -17,12 +19,30 @@ const PREFERRED = [
   "appointment-reminders",
   "maple-grove-community",
 ];
-const pool = [
-  ...PREFERRED.map((slug) => products.find((p) => p.slug === slug)).filter(Boolean),
-  ...products
-    .filter((p) => !PREFERRED.includes(p.slug))
-    .sort((a, b) => b.rating - a.rating || b.reviews - a.reviews || b.sales - a.sales),
-] as typeof products;
+const byVertical = new Map<string, typeof products>();
+for (const slug of PREFERRED) {
+  const p = products.find((x) => x.slug === slug);
+  if (p && !byVertical.has(p.vertical)) byVertical.set(p.vertical, []);
+}
+for (const p of products) if (!byVertical.has(p.vertical)) byVertical.set(p.vertical, []);
+for (const [vertical, list] of byVertical) {
+  list.push(
+    ...products
+      .filter((p) => p.vertical === vertical)
+      .sort(
+        (a, b) =>
+          Number(PREFERRED.includes(b.slug)) - Number(PREFERRED.includes(a.slug)) ||
+          b.rating - a.rating ||
+          b.reviews - a.reviews ||
+          b.sales - a.sales
+      )
+  );
+}
+const verticalLists = [...byVertical.values()];
+const pool: typeof products = [];
+for (let round = 0; pool.length < products.length; round++) {
+  for (const list of verticalLists) if (list[round]) pool.push(list[round]);
+}
 
 export default function TopPicks() {
   const [count, setCount] = useState(DEFAULT_LISTING_SETTINGS.topPicksCount);
