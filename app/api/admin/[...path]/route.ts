@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import crypto from "crypto";
 import { db, hasDatabase } from "@/lib/db";
 import { demoAdminData } from "@/lib/admin-data";
+import Stripe from "stripe";
 export const dynamic="force-dynamic";
 const token=()=>crypto.createHmac("sha256",process.env.ADMIN_SESSION_SECRET||process.env.ADMIN_PASSWORD||"demo").update("townhall-marketplace-admin").digest("hex");
 const authed=(r:NextRequest)=>!process.env.ADMIN_PASSWORD||r.cookies.get("mkt_admin")?.value===token();
@@ -22,12 +23,14 @@ async function bootstrap(){
  orders:orders.map(o=>({id:o.number,customer:o.customerName,email:o.customerEmail,product:o.items.map(i=>i.product.title).join(", "),total:o.totalCents/100,status:o.status,date:o.createdAt.toISOString().slice(0,10)})),
  settings:{...demoAdminData().settings,...s},taxRates:taxRates.map(t=>({id:t.id,name:t.name,region:t.region,ratePercent:Number(t.ratePercent),enabled:t.enabled}))};
 }
-export async function GET(r:NextRequest){if(!authed(r))return NextResponse.json({error:"login-required",demo:!process.env.ADMIN_PASSWORD},{status:401});try{return NextResponse.json(await bootstrap());}catch(e){return NextResponse.json({...demoAdminData(),mode:"demo-fallback",warning:String(e)});}}
+const stripeStatus=()=>{const key=process.env.STRIPE_SECRET_KEY||"";return{secretKeyConfigured:Boolean(key),webhookConfigured:Boolean(process.env.STRIPE_WEBHOOK_SECRET),keyMode:key.startsWith("sk_live_")?"live":key.startsWith("sk_test_")?"test":key?"unknown":null,publishableKeyConfigured:Boolean(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY)};};
+export async function GET(r:NextRequest){if(!authed(r))return NextResponse.json({error:"login-required",demo:!process.env.ADMIN_PASSWORD},{status:401});try{const d:any=await bootstrap();d.stripeStatus=stripeStatus();if(d.settings?.stripe){d.settings.stripe={...d.settings.stripe,...stripeStatus()};delete d.settings.stripe.secretKey;delete d.settings.stripe.webhookSecret;}return NextResponse.json(d);}catch(e){return NextResponse.json({...demoAdminData(),mode:"demo-fallback",stripeStatus:stripeStatus(),warning:String(e)});}}
 export async function POST(r:NextRequest){
  const body=await r.json().catch(()=>({}));
  if(body.action==="login"){if(process.env.ADMIN_PASSWORD&&body.password!==process.env.ADMIN_PASSWORD)return NextResponse.json({error:"Invalid password"},{status:401});const res=NextResponse.json({ok:true});res.cookies.set("mkt_admin",token(),{httpOnly:true,sameSite:"lax",path:"/",maxAge:86400});return res;}
  if(body.action==="logout"){const res=NextResponse.json({ok:true});res.cookies.set("mkt_admin","",{httpOnly:true,sameSite:"lax",path:"/",maxAge:0});return res;}
  if(!authed(r))return NextResponse.json({error:"login-required"},{status:401});
+ if(body.action==="stripeTest"){const key=process.env.STRIPE_SECRET_KEY;if(!key)return NextResponse.json({ok:false,configured:false,error:"STRIPE_SECRET_KEY is not set in the server environment. Add it on the host, then test again."},{status:501});try{const stripe=new Stripe(key);const balance=await stripe.balance.retrieve();return NextResponse.json({ok:true,configured:true,mode:key.startsWith("sk_live_")?"live":"test",livemode:Boolean((balance as any).livemode),currencies:[...new Set([...(balance.available||[]),...(balance.pending||[])].map((b:any)=>b.currency))],webhookConfigured:Boolean(process.env.STRIPE_WEBHOOK_SECRET)});}catch(e:any){return NextResponse.json({ok:false,configured:true,error:e?.message||"Stripe connection failed."},{status:502});}}
  if(!hasDatabase())return NextResponse.json({ok:true,mode:"demo",note:"Saved in this browser demo. Configure DATABASE_URL for MySQL persistence."});
  try{
   if(body.action==="saveProduct"){const p=body.product;const cat=await db.category.findUnique({where:{slug:p.category}});if(!cat)throw new Error("Unknown category");
@@ -41,7 +44,7 @@ export async function POST(r:NextRequest){
   else if(body.action==="deleteReview")await db.review.delete({where:{id:Number(body.id)}});
   else if(body.action==="saveUser"){const u=body.user;await db.user.upsert({where:{email:u.email},update:{name:u.name,role:u.role,storeName:u.storeName,active:u.active,permissions:u.permissions||{}},create:{name:u.name,email:u.email,role:u.role,storeName:u.storeName,active:u.active,permissions:u.permissions||{}}});}
   else if(body.action==="deleteUser")await db.user.delete({where:{id:Number(body.id)}});
-  else if(body.action==="saveSettings"){for(const [key,value] of Object.entries(body.settings)){const v:any={...(value as any)};if(key==="stripe"){v.secretKeyConfigured=Boolean(v.secretKey||process.env.STRIPE_SECRET_KEY);v.webhookConfigured=Boolean(v.webhookSecret||process.env.STRIPE_WEBHOOK_SECRET);delete v.secretKey;delete v.webhookSecret;}await db.setting.upsert({where:{key},update:{value:v},create:{key,value:v}});}}
+  else if(body.action==="saveSettings"){for(const [key,value] of Object.entries(body.settings)){const v:any={...(value as any)};if(key==="stripe"){v.secretKeyConfigured=Boolean(process.env.STRIPE_SECRET_KEY);v.webhookConfigured=Boolean(process.env.STRIPE_WEBHOOK_SECRET);delete v.secretKey;delete v.webhookSecret;}await db.setting.upsert({where:{key},update:{value:v},create:{key,value:v}});}}
   else if(body.action==="saveTax"){for(const t of body.taxRates){if(t.id&&Number(t.id)>0)await db.taxRate.update({where:{id:Number(t.id)},data:{name:t.name,region:t.region,ratePercent:t.ratePercent,enabled:t.enabled}});else await db.taxRate.create({data:{name:t.name,region:t.region,ratePercent:t.ratePercent,enabled:t.enabled}});}}
   else if(body.action==="orderStatus")await db.order.update({where:{number:body.id},data:{status:body.status}});
   return NextResponse.json({ok:true,mode:"mysql"});
