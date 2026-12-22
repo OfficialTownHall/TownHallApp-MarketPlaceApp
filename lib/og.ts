@@ -7,6 +7,7 @@ export function ogImage(slug: string, alt: string) {
     width: 1200,
     height: 630,
     alt,
+    type: "image/jpeg",
   };
 }
 

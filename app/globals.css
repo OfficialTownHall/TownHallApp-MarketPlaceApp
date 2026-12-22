@@ -490,3 +490,8 @@ body:has(.auth-shell) .topbar,body:has(.auth-shell)>header,body:has(.auth-shell)
    on hover it fills blue and the text turns white. */
 .btn.view-details{background:transparent;color:var(--blue)!important;border:2px solid var(--blue);box-shadow:none}
 .btn.view-details:hover,.btn.view-details:focus-visible{background:var(--blue);color:#fff!important}
+
+/* Top bar with MarketPlace link: keep Search | GitHub | MarketPlace |
+   Join Now | Log In on one line at phone width without clipping Log In. */
+@media(max-width:640px){.topbar{font-size:11px}.topbar .wrap{gap:4px;padding-left:8px;padding-right:8px}.topbar-links{gap:5px}.topbar-links a{gap:3px}.topbar-links svg{width:13px;height:13px}.topbar-search input{width:56px;padding-left:7px;font-size:11px}.topbar-search button{width:20px}}
+@media(max-width:420px){.topbar-search input{width:48px}.topbar-links{gap:4px}}

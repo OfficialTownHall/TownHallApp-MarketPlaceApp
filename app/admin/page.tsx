@@ -9,7 +9,8 @@ export const metadata: Metadata = {
   title,
   description,
   robots: { index: false, follow: false },
-  openGraph: { title, description, images: [ogImage("admin", "Marketplace Admin — TownHall")] },
+  alternates: { canonical: "/admin" },
+  openGraph: { type: "website", siteName: "TownHall Marketplace", url: "https://marketplace.townhall.software/admin", title, description, images: [ogImage("admin", "Marketplace Admin — TownHall")] },
   twitter: { card: "summary_large_image", title, description, images: [ogImage("admin", "Marketplace Admin — TownHall").url] },
 };
 

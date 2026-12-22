@@ -5,7 +5,8 @@ import { ogImage } from "@/lib/og";
 export const metadata: Metadata = {
   title: "Join Now | TownHall Marketplace",
   description: "Create your TownHall Marketplace account to buy premium templates and plugins and sell your own work to TownHall organizations.",
-  openGraph: { title: "Join Now | TownHall Marketplace", description: "Create your TownHall Marketplace account to buy premium templates and plugins and sell your own work to TownHall organizations.", images: [ogImage("register", "Join Now — TownHall Marketplace")] },
+  alternates: { canonical: "/register" },
+  openGraph: { type: "website", siteName: "TownHall Marketplace", url: "https://marketplace.townhall.software/register", title: "Join Now | TownHall Marketplace", description: "Create your TownHall Marketplace account to buy premium templates and plugins and sell your own work to TownHall organizations.", images: [ogImage("register", "Join Now — TownHall Marketplace")] },
   twitter: { card: "summary_large_image", title: "Join Now | TownHall Marketplace", description: "Create your TownHall Marketplace account to buy premium templates and plugins and sell your own work to TownHall organizations.", images: [ogImage("register", "Join Now — TownHall Marketplace").url] },
 };
 

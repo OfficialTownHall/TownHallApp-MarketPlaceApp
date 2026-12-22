@@ -10,8 +10,10 @@ export const metadata: Metadata = {
   title: "TownHall Marketplace | Premium Templates & Plugins",
   description:
     "Premium templates and plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
+    url: "https://marketplace.townhall.software/",
     siteName: "TownHall Marketplace",
     title: "TownHall Marketplace | Premium Templates & Plugins",
     description:

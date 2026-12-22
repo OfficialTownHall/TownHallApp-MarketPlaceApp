@@ -25,7 +25,9 @@ export async function generateMetadata({
   return {
     title,
     description: p.tagline,
+    alternates: { canonical: `/products/${p.slug}` },
     openGraph: {
+      type: "website",
       siteName: "TownHall Marketplace",
       title,
       description: p.tagline,

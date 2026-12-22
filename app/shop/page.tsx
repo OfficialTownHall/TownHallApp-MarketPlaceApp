@@ -19,7 +19,8 @@ export async function generateMetadata({
   return {
     title,
     description,
-    openGraph: { title, description, images: [shopOgImage(match?.vertical)] },
+    alternates: { canonical: match ? `/shop?vertical=${match.vertical}` : "/shop" },
+    openGraph: { type: "website", siteName: "TownHall Marketplace", url: match ? `https://marketplace.townhall.software/shop?vertical=${match.vertical}` : "https://marketplace.townhall.software/shop", title, description, images: [shopOgImage(match?.vertical)] },
     twitter: { card: "summary_large_image", title, description, images: [shopOgImage(match?.vertical).url] },
   };
 }

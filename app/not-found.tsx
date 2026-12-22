@@ -8,7 +8,8 @@ export const metadata: Metadata = {
   title,
   description,
   robots: { index: false, follow: false },
-  openGraph: { title, description, images: [ogImage("not-found", "Page Not Found — TownHall Marketplace")] },
+  alternates: { canonical: "/404" },
+  openGraph: { type: "website", siteName: "TownHall Marketplace", url: "https://marketplace.townhall.software/404", title, description, images: [ogImage("not-found", "Page Not Found — TownHall Marketplace")] },
   twitter: { card: "summary_large_image", title, description, images: [ogImage("not-found", "Page Not Found — TownHall Marketplace").url] },
 };
 
