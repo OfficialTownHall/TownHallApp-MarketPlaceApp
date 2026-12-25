@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProductCard from "@/components/product-card";
-import { getProduct, productDetails, products } from "@/lib/products";
+import { getCatalogProduct } from "@/lib/catalog";
 import { productOgImage } from "@/lib/og";
 import ProductGallery from "@/components/product-gallery";
 import Breadcrumbs from "@/components/breadcrumbs";
 import { galleryFor, faqsFor, installFor, docsFor, relatedFor } from "@/lib/product-extras";
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return products.map((p) => ({ slug: p.slug }));
-}
+// Dynamic so MySQL product edits (price/title/status) show immediately;
+// without a database the labelled demo catalog is used.
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({
   params,
@@ -19,7 +17,8 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const p = getProduct(slug);
+  const found = await getCatalogProduct(slug);
+  const p = found?.product;
   if (!p) return {};
   const title = `${p.name} | TownHall Marketplace`;
   return {
@@ -45,10 +44,11 @@ export async function generateMetadata({
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const p = getProduct(slug);
-  if (!p) notFound();
-  const details = productDetails[p.slug];
-const related = relatedFor(p);
+  const found = await getCatalogProduct(slug);
+  if (!found) notFound();
+  const p = found.product;
+  const details = found.details;
+  const related = relatedFor(p, found.all);
   const typeLower = p.type.toLowerCase();
 
   return (
@@ -66,7 +66,7 @@ const related = relatedFor(p);
           <div>
             <div className="overflow-hidden rounded-3xl shadow-lg">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`/${p.img}`} alt={`${p.name} preview`} className="w-full" />
+              <img src={p.img.startsWith("http") ? p.img : `/${p.img.replace(/^\//, "")}`} alt={`${p.name} preview`} className="w-full" />
             </div>
             <div className="mt-8 rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
               <h2 className="text-2xl font-extrabold text-slate-900">About this {typeLower}</h2>
@@ -102,8 +102,8 @@ const related = relatedFor(p);
               <p className="mt-2 leading-relaxed text-slate-600">{docsFor(p)}</p>
               <h3 className="mt-7 text-xl font-bold text-slate-900">Requirements</h3>
               <p className="mt-2 text-slate-600">
-                TownHall app (current release) on your own domain. Installs from Admin → Template →
-                Marketplace. No code changes required.
+                TownHall app (current release) on your own domain. Installs from Admin → {p.type === "Template" ? "TEMPLATES" : "PLUGINS"} → Upload, paste your API key and
+                choose Activate. No code changes required.
               </p>
             </div>
           </div>
@@ -116,7 +116,7 @@ const related = relatedFor(p);
                 {p.type} · {p.vertical_name}
               </span>
               <div className="mt-4 flex items-end gap-2">
-                <span className="text-4xl font-extrabold text-slate-900">${p.price}</span>
+                <span className="text-4xl font-extrabold text-slate-900">${Number.isInteger(p.price) ? p.price : p.price.toFixed(2)}</span>
                 <span className="pb-1 text-slate-400 line-through">${details.listPrice}</span>
                 <span className="pb-1 font-bold text-emerald-600">Save {details.savePct}%</span>
               </div>

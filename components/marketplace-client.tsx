@@ -22,6 +22,7 @@ var bySlug={}; PRODUCTS.forEach(function(p){bySlug[p.slug]=p});
 function cart(){try{return JSON.parse(localStorage.getItem("th-market-cart")||"[]")}catch(e){return[]}}
 function save(c){localStorage.setItem("th-market-cart",JSON.stringify(c));badge()}
 function badge(){var n=cart().length;document.querySelectorAll("[data-cart-count]").forEach(function(el){el.textContent=n;el.hidden=n===0})}
+function esc(x){return String(x==null?"":x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
 function money(n){return "$"+n.toFixed(2)}
 function toast(msg){var t=document.getElementById("toast");if(!t)return;t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("show")},2600)}
 function add(slug){var c=cart();if(c.indexOf(slug)===-1){c.push(slug);save(c);toast("Added to cart: "+bySlug[slug].name)}else{toast("Already in your cart: "+bySlug[slug].name)}}
@@ -41,12 +42,12 @@ function summaryHTML(t){return '<div class="space-y-2.5 text-sm"><div class="fle
  +'<div class="flex justify-between"><span class="text-slate-500">Delivery</span><strong>Instant download</strong></div>'
  +'<div class="flex justify-between border-t border-slate-100 pt-3 text-lg"><span class="font-bold">Total</span><strong>'+money(t.total)+'</strong></div></div>'}
 function itemRow(slug,removable){var p=bySlug[slug];if(!p)return "";
- return '<div class="flex gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><a href="'+'/products/'+p.slug+'" class="flex-none"><img src="'+'/'+p.img+'" alt="" class="h-20 w-32 rounded-xl object-cover"></a>'
- +'<div class="min-w-0 flex-1"><p class="text-xs font-bold uppercase tracking-wider" style="color:'+p.primary+'">'+p.type+' · '+p.vertical_name+'</p>'
- +'<a href="'+'/products/'+p.slug+'" class="font-bold text-slate-900 hover:text-[#155282]">'+p.name+'</a>'
+ return '<div class="flex gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><a href="'+'/products/'+encodeURIComponent(p.slug)+'" class="flex-none"><img src="'+'/'+esc(String(p.img||"").replace(/^\/+/,''))+'" alt="" class="h-20 w-32 rounded-xl object-cover"></a>'
+ +'<div class="min-w-0 flex-1"><p class="text-xs font-bold uppercase tracking-wider" style="color:'+esc(p.primary)+'">'+esc(p.type)+' · '+esc(p.vertical_name)+'</p>'
+ +'<a href="'+'/products/'+encodeURIComponent(p.slug)+'" class="font-bold text-slate-900 hover:text-[#155282]">'+esc(p.name)+'</a>'
  +'<p class="text-sm text-slate-400">Single-site license · 1 year of updates</p></div>'
- +'<div class="flex flex-col items-end justify-between"><strong class="text-lg">$'+p.price+'</strong>'
- +(removable?'<button class="text-sm font-semibold text-red-600 hover:underline" data-remove="'+p.slug+'">Remove</button>':"")+'</div></div>'}
+ +'<div class="flex flex-col items-end justify-between"><strong class="text-lg">$'+esc(p.price)+'</strong>'
+ +(removable?'<button class="text-sm font-semibold text-red-600 hover:underline" data-remove="'+esc(p.slug)+'">Remove</button>':"")+'</div></div>'}
 function renderCart(){var box=document.getElementById("cart-items");if(!box)return;var t=totals();
  box.innerHTML=t.items.length?t.items.map(function(s){return itemRow(s,true)}).join("")
  :'<div class="rounded-3xl border border-slate-200 bg-white p-12 text-center shadow-sm"><p class="text-5xl">🛒</p><h2 class="mt-4 text-2xl font-extrabold text-slate-900">Your cart is empty</h2><p class="mt-2 text-slate-500">Browse premium templates and plugins for your vertical.</p><a class="btn mt-6" href="/shop">Browse the Marketplace</a></div>';
@@ -62,6 +63,48 @@ if(applyBtn)applyBtn.addEventListener("click",function(){var v=document.getEleme
 var savedNote=document.getElementById("saved-card-note");
 function showSavedCard(){if(!savedNote)return;try{var sc=JSON.parse(localStorage.getItem("th-market-saved-card")||"null");if(sc&&sc.last4){savedNote.innerHTML="Saved card on file: "+String(sc.brand||"Card").replace(/</g,"&lt;")+" •••• "+String(sc.last4).replace(/</g,"&lt;")+' <button type="button" id="remove-saved-card" class="ml-2 font-bold underline">Remove</button>';savedNote.classList.remove("hidden");var rb=document.getElementById("remove-saved-card");if(rb)rb.addEventListener("click",function(){localStorage.removeItem("th-market-saved-card");savedNote.classList.add("hidden");toast("Saved card removed")});}else savedNote.classList.add("hidden")}catch(_){savedNote.classList.add("hidden")}}
 showSavedCard();
+var checkoutMode={mode:"demo",demo:true};
+var modeNote=document.getElementById("checkout-mode-note");
+function applyCheckoutMode(){
+ var pay=document.getElementById("payment-section"),btn=document.getElementById("place-order");
+ if(checkoutMode.demo){return}
+ if(pay)pay.style.display="none";var billing=document.getElementById("billing-section");if(billing)billing.style.display="none";
+ if(checkoutMode.simulatedSandbox){
+  if(modeNote)modeNote.textContent="Stripe Test / Sandbox mode (simulated locally): this creates a TEST order with TEST API keys. No real charge and no payment-network request is made.";
+  if(btn)btn.textContent="Place Test Order";
+ }else if(checkoutMode.sandbox){
+  if(modeNote)modeNote.textContent="Stripe Test / Sandbox mode: you will pay with a Stripe test card on Stripe Checkout. This creates a TEST order with TEST API keys — no real charge.";
+  if(btn)btn.textContent="Continue to Stripe Test Checkout";
+ }else{
+  if(modeNote)modeNote.textContent="Secure checkout by Stripe. After payment your API key is shown on screen to copy, and your package ZIP is in My Downloads.";
+  if(btn)btn.textContent="Continue to Stripe Checkout";
+ }
+}
+if(document.getElementById("checkout-form")){
+ fetch("/api/settings").then(function(r){return r.json()}).then(function(d){
+  if(d&&d.checkout){checkoutMode=d.checkout;applyCheckoutMode();}
+ }).catch(function(){});
+}
+function escHtml(x){return String(x==null?"":x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function showServerConfirmation(conf,simulated){
+ document.getElementById("order-number").textContent=conf.orderNumber;
+ document.getElementById("order-email").textContent=conf.email;
+ var text=document.getElementById("order-confirmation-text");
+ if(text)text.innerHTML="Order <strong>"+escHtml(conf.orderNumber)+"</strong> is confirmed"+(conf.test?" (TEST order — Stripe Test / Sandbox mode, no real charge)":"")+". Copy your API key below, then download the package ZIP on its own from <a class=\"font-bold underline\" href=\"/account/downloads\">My Downloads</a>. In your TownHall admin open TEMPLATES or PLUGINS, choose Upload, upload the package ZIP, paste in your API key and choose Activate.";
+ var box=document.getElementById("order-licenses");
+ if(box){box.innerHTML=conf.purchases.map(function(p){
+  return '<div class="mb-4 rounded-2xl border border-emerald-200 bg-emerald-50 p-5"><p class="text-xs font-bold uppercase tracking-wider text-emerald-700">'+escHtml(p.type)+" · "+escHtml(p.vertical)+(p.test?" · TEST":"")+'</p><h3 class="mt-1 font-extrabold text-slate-900">'+escHtml(p.productTitle)+'</h3><p class="mt-3 text-sm font-semibold text-slate-700">Your API key — copy it now:</p><div class="mt-2 flex flex-wrap items-center gap-2"><code class="rounded-lg bg-white px-3 py-2 font-mono text-sm font-bold text-slate-900" data-api-key>'+escHtml(p.apiKey)+'</code><button type="button" class="btn !px-4 !py-2 text-sm" data-copy-api-key="'+escHtml(p.apiKey)+'">Copy API key</button><a class="btn ghost !px-4 !py-2 text-sm" href="'+escHtml(p.downloadUrl)+'">Download package</a></div><p class="mt-3 text-sm text-slate-600">Upload the package ZIP in your TownHall admin ('+(p.kind==="template"?"TEMPLATES":"PLUGINS")+' → Upload), paste in this API key and choose Activate.</p></div>';
+ }).join("");
+ box.querySelectorAll("[data-copy-api-key]").forEach(function(b){b.addEventListener("click",function(){
+  var key=b.getAttribute("data-copy-api-key");
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(key).then(function(){toast("API key copied")});
+  else toast("Copy the API key shown on screen");
+ });});}
+ document.getElementById("checkout-wrap").classList.add("hidden");
+ document.getElementById("order-confirmation").classList.remove("hidden");
+ localStorage.removeItem("th-market-cart");localStorage.removeItem("th-market-discount");badge();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
 var form=document.getElementById("checkout-form");
 if(form)form.addEventListener("submit",function(e){e.preventDefault();var t=totals(),err=document.getElementById("checkout-error");
  function fail(m){err.textContent=m;err.classList.remove("hidden");err.scrollIntoView({behavior:"smooth",block:"start"})}
@@ -74,6 +117,23 @@ if(form)form.addEventListener("submit",function(e){e.preventDefault();var t=tota
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(val("email")))return bad("email","Please enter a valid email address.");
  if(!val("org"))return bad("org","Please enter your organization.");
  if(val("site")&&!/^(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/\S*)?$/.test(val("site")))return bad("site","Please enter a valid TownHall site URL, or leave it blank.");
+ if(!checkoutMode.demo){
+  err.classList.add("hidden");
+  var btn=document.getElementById("place-order");if(btn){btn.disabled=true;btn.textContent="Processing…";}
+  fetch("/api/checkout/stripe",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({
+   items:t.items.map(function(slug){return{slug:slug,quantity:1}}),
+   name:val("name"),email:val("email"),organization:val("org"),siteUrl:val("site"),
+   discountCode:(localStorage.getItem("th-market-discount")||"")
+  })}).then(function(r){return r.json().then(function(d){return{status:r.status,data:d}})})
+  .then(function(res){
+   var d=res.data;
+   if(d.url){location.href=d.url;return}
+   if(d.confirmation){showServerConfirmation(d.confirmation,d.simulated);return}
+   if(btn){btn.disabled=false;applyCheckoutMode();}
+   fail(d.error||"Checkout failed. Please try again.");
+  }).catch(function(){if(btn){btn.disabled=false;applyCheckoutMode();}fail("Checkout could not reach the server. Please try again.");});
+  return;
+ }
  if(val("address1").length<4)return bad("address1","Please enter your street address.");
  if(!val("city"))return bad("city","Please enter your city.");
  if(!val("state"))return bad("state","Please enter your state or province.");
@@ -128,6 +188,12 @@ if(grid){var q=document.getElementById("f-q"),fv=document.getElementById("f-vert
  var clear=document.getElementById("f-clear");if(clear)clear.addEventListener("click",function(){q.value=fv.value=ft.value="";fs.value="featured";apply()});
  apply();setTimeout(apply,350)}
 badge();renderCart();renderCheckout();
+/* Storefront sync: refresh cart/checkout names+prices from the server
+   catalog (MySQL published products when configured). */
+fetch("/api/catalog").then(function(r){return r.json()}).then(function(d){
+ if(d&&d.products){d.products.forEach(function(p){bySlug[p.slug]=Object.assign({},bySlug[p.slug]||{},p)});
+  var keep=cart().filter(function(slug){return bySlug[slug]});save(keep);renderCart();renderCheckout();}
+}).catch(function(){});
 })();
 
 /* 2026-12-21: vertical dropdown, product tabs, hero video, seller form */

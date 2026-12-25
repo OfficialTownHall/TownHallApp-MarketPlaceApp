@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ShopMain from "@/components/pages/ShopMain";
 import { products } from "@/lib/products";
+import { getCatalog } from "@/lib/catalog";
 import { shopOgImage } from "@/lib/og";
 
 const description =
@@ -25,6 +26,9 @@ export async function generateMetadata({
   };
 }
 
-export default function ShopPage() {
-  return <ShopMain />;
+export const dynamic = "force-dynamic";
+
+export default async function ShopPage() {
+  const catalog = await getCatalog();
+  return <ShopMain products={catalog.products} />;
 }

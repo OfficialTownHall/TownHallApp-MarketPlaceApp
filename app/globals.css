@@ -495,3 +495,9 @@ body:has(.auth-shell) .topbar,body:has(.auth-shell)>header,body:has(.auth-shell)
    Join Now | Log In on one line at phone width without clipping Log In. */
 @media(max-width:640px){.topbar{font-size:11px}.topbar .wrap{gap:4px;padding-left:8px;padding-right:8px}.topbar-links{gap:5px}.topbar-links a{gap:3px}.topbar-links svg{width:13px;height:13px}.topbar-search input{width:56px;padding-left:7px;font-size:11px}.topbar-search button{width:20px}}
 @media(max-width:420px){.topbar-search input{width:48px}.topbar-links{gap:4px}}
+/* My Downloads + Documentation topbar links: keep the bar inside
+   phone widths by dropping GitHub/Join Now/dividers on small screens. */
+@media(max-width:640px){.topbar-links>a:not(.topbar-auth),.topbar-links>a[href="/register"],.topbar-links>.topbar-divider{display:none}.topbar-links{gap:10px}}
+/* Orders toolbar: search + filters share one row on desktop. */
+.admin-toolbar select{flex:0 1 190px;min-width:150px}
+@media(max-width:760px){.admin-toolbar select{flex:1 1 140px}}

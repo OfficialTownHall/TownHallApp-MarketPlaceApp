@@ -1,5 +1,8 @@
 # TownHall Marketplace — Next.js
 
+Repository: https://github.com/OfficialTownHall/TownHallApp-MarketPlaceApp
+(the Marketplace administrative panel / Next.js marketplace app).
+
 Premium templates & plugins marketplace for the TownHall app, converted from the
 static Tailwind CSS marketplace (OfficialTownHall/MarketplaceHTML) to
 **Next.js (App Router) + React + TypeScript + Tailwind CSS v4**, preserving the
@@ -30,11 +33,20 @@ Requires Node.js 18.18+.
   slider (arrows, dots, auto-scroll), and Related Products
 - `/cart` — shopping cart (browser-local, `localStorage`);
   discount code `TOWNHALL10` takes 10% off
-- `/checkout` — **demo checkout**: customer details, billing address
-  (street, apartment/suite, city, state/province, ZIP/postal code, country,
-  optional phone), and payment; validates the form and shows an order
-  confirmation with the billing address. No real payment is processed and
-  card/address details never leave the browser.
+- `/checkout` — checkout. Without `DATABASE_URL` it is a labelled **demo
+  checkout** (no payment, no API key). With MySQL it creates a real order:
+  Stripe Test / Sandbox mode issues TEST API keys with no real charge,
+  live mode goes through Stripe Checkout (card data never touches this
+  server). The confirmation shows the API key on screen to copy.
+- `/account/downloads` — **My Downloads** client control panel: purchases,
+  API key shown/copy, package ZIP download, activation status and install
+  instructions. Guest purchases are claimed by signing in with the same
+  e-mail used at checkout.
+- `/account/documentation` (also `/documentation`) — purchase/install
+  documentation with the How It Works / Install Template / Install Plugin
+  tutorial videos (narration, captions, poster, transcript). Linked as
+  **Documentation** from the client panel and **Documentation Admin**
+  (with icon) from the admin navigation.
 - `/seller` — template & plugin seller sign-up (70% revenue share, how
   selling works, application form; demo — saves in the browser only)
 
@@ -88,7 +100,7 @@ npm run db:seed
 npm run build && npm start
 ```
 
-Admin panel: `/admin` (TownHall-blue sidebar; Overview/Reports with Total Money graph (Statistic/Timeframe/Graph dropdowns), print + XLS, Templates, Plugins, Vertical Categories, Licenses, Orders, Cart Settings, Stripe, Tax, Users/Designers/Developers/Sellers, Listing settings (including Top Picks Count — how many products the client-side Top Picks section lists, in rows of 3)/General settings). Product editor covers title/description/about, featured image upload/URL, vertical, author, price/discount, version/upgrade/last-updated, 30-day guarantee, staff pick, what's-included checkboxes, requirements, gallery, FAQ, installation and documentation, plus a Download Template/Plugin button in each individual editor (downloads the optional Package Download URL file, or a generated ZIP package with manifest/README/installation/documentation/FAQ/license when no package URL is set; `downloadUrl` is stored in MySQL via migration `0003_product_download_url`). Reviews support approval/rejection.
+Admin panel: `/admin` (TownHall-blue sidebar; Overview/Reports with Total Money graph (Statistic/Timeframe/Graph dropdowns), print + XLS, Templates, Plugins, Vertical Categories, Licenses, Orders, Cart Settings, Stripe, Tax, Users/Designers/Developers/Sellers, Listing settings (including Top Picks Count — how many products the client-side Top Picks section lists, in rows of 3)/General settings). Product editor covers title/description/about, featured image upload/URL, vertical, author, price/discount, version/upgrade/last-updated, 30-day guarantee, staff pick, what's-included checkboxes, requirements, gallery, FAQ, installation and documentation, plus an **Admin Download — no purchase / API key** button on every template/plugin row and in each editor (admin-authenticated `/api/admin/download/<slug>`; redirects to the optional Package Download URL, or generates a ZIP package with manifest/README/installation/documentation/license when no package URL is set; never linked from the storefront; `downloadUrl` is stored in MySQL via migration `0003_product_download_url`). Reviews support approval/rejection.
 
 Without `DATABASE_URL`/`ADMIN_PASSWORD`, `/admin` runs in clearly-labelled browser demo mode with the same seeded demo data (changes saved in localStorage). With MySQL configured, admin changes persist via Prisma. Stripe: Admin → Commerce → Stripe Configuration has Enable Stripe Checkout, Test/Live mode, publishable key, server secret/webhook status (values hidden), and a Test Connection button that verifies `STRIPE_SECRET_KEY` against the Stripe Balance API. Secrets stay in server env vars only; checkout sessions are created at `/api/checkout/stripe` when the key is set and Stripe is enabled (mode must match the key), otherwise demo checkout remains.
 
@@ -99,3 +111,50 @@ Without `DATABASE_URL`/`ADMIN_PASSWORD`, `/admin` runs in clearly-labelled brows
 With MySQL configured (`npm run db:migrate` applies `0004_marketplace_auth`): registration creates a CUSTOMER account with an auto-generated username and signs the customer in; login accepts e-mail or username with remember-me (30 days, otherwise 1 day); passwords are scrypt-hashed; sessions and password-reset tokens are stored hashed, reset links are single-use and expire after 1 hour, and resetting revokes all sessions. Forgot-password always returns the same generic message. Reset e-mail is sent through the host `sendmail` binary from `MAIL_FROM` (default `support@townhall.software`); set `MARKETPLACE_URL` to the public origin used in reset links. The `/admin` panel keeps its separate `ADMIN_PASSWORD` sign-in.
 
 Without `DATABASE_URL`, the auth pages run in clearly labelled browser demo mode: demo accounts are saved only in localStorage (PBKDF2-hashed passwords) and the forgot-password demo shows its reset link on screen because no e-mail can be sent from the browser.
+
+## Licensing, API keys & Stripe Test / Sandbox mode
+
+Traditional licensing only. Buying a premium template/plugin issues an
+**API key** (`TH-TPL-…` / `TH-PLG-…`; sandbox purchases get
+`TH-TPL-TEST-…` / `TH-PLG-TEST-…`), shown on screen at checkout and in
+**My Downloads** (`/account/downloads`) for the buyer to copy. The
+package ZIP downloads on its own — the API key is never inside a
+downloaded file. In the TownHall installed on their own domain the
+buyer opens **TEMPLATES** or **PLUGINS → Upload**, uploads the package
+ZIP, pastes the API key and chooses **Activate**; TownHall verifies
+with `POST {MARKETPLACE_API_URL}/api/licenses/verify`
+`{apiKey, productSlug, kind, version, siteUrl}` →
+`{valid:true, productSlug, kind, test}` or `{valid:false, error}`
+(unreachable = do not activate). One API key per purchased unit, one
+site per key (same-site re-verification is idempotent); TEST keys
+verify with `test: true`.
+
+Keys are stored only as a SHA-256 hash + last 4 + an AES-256-GCM
+encrypted panel copy (`LICENSE_ENCRYPTION_KEY`, server env only,
+required in production). Admin → **Purchases & API Keys** lists masked
+keys with mode/status/activations, revoke/restore, and an admin-only
+Reveal/Copy that writes an audit-log entry. Migration
+`0005_licensing` adds `License`/`LicenseActivation`/audit tables, order
+mode/Stripe ids and item quantity, and drops the old plaintext
+`order_items.licenseKey` demo keys; seeded sample orders are labelled
+`DEMO` mode with no licenses.
+
+Stripe: admin **Stripe Test / Sandbox mode** toggle
+(`settings.stripe.sandboxEnabled`) forces test mode — TEST orders and
+TEST API keys, no real charge, through Stripe test Checkout when
+`STRIPE_TEST_SECRET_KEY` is set or simulated locally with zero
+payment-network requests when it is not. Live mode requires Stripe
+enabled, `STRIPE_LIVE_SECRET_KEY` and `STRIPE_LIVE_WEBHOOK_SECRET`
+(single-key `STRIPE_SECRET_KEY`/`STRIPE_WEBHOOK_SECRET` still work);
+point the Stripe webhook at `/api/stripe/webhook`
+(`checkout.session.completed`, `checkout.session.async_payment_succeeded`,
+`charge.refunded`). Secrets are server-env only, never in the database
+or browser; publishable keys must match `pk_test_`/`pk_live_`.
+Fulfillment is idempotent (webhook + success-page retrieval).
+
+Storefront sync: with `DATABASE_URL` configured, home/shop/product
+pages and cart/checkout pricing read **published** products from MySQL
+(admin edits show immediately); without it the bundled 54-product
+sample catalog is used and labelled demo. Tests:
+`npx tsx scripts/test-licensing.ts` (DB integration when
+`TEST_DATABASE_URL` points at a migrated+seeded MySQL).

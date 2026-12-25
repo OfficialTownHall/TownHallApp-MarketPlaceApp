@@ -23,7 +23,7 @@ async function main(){
    discountPercent:d.savePct,rating:p.rating,reviewCount:p.reviews,sales:p.sales,version:p.version,upgradeVersion:p.version,
    moneyBackGuarantee:true,guaranteeDays:30,staffPick:["Bestseller","Staff Pick"].includes(p.badge),badge:p.badge,
    included:p.features,requirements:"TownHall app (current release) on your own domain. No code changes required.",
-   installation:`1. Download ${p.name} from your Marketplace account.\n2. In TownHall, open Admin → Template → Marketplace.\n3. Upload the ZIP, review the preview, then click Install.\n4. Activate it and check your home, blog and member pages.`,
+   installation:`1. Copy the API key shown on screen at checkout (or copy it again from Marketplace → My Downloads).\n2. Download the ${p.name} package ZIP on its own from My Downloads.\n3. In the TownHall installed on your own domain, open Admin → ${p.type==="Template"?"TEMPLATES":"PLUGINS"} and choose Upload.\n4. Upload the package ZIP, paste in your API key, and choose Activate. TownHall verifies the key with the Marketplace before turning it on.`,
    documentation:`Configure ${p.name} from Admin → Marketplace → ${p.name}. Settings include branding, visibility, permissions and update notifications. Keep a backup before upgrading.`,
    primaryColor:p.primary,accentColor:p.accent,categoryId:cats.get(p.vertical).id,authorId:authors.get(p.author).id}});
   if(await db.galleryImage.count({where:{productId:product.id}})===0) await db.galleryImage.createMany({data:galleryFor(p).map((url,i)=>({productId:product.id,url,alt:`${p.name} screenshot ${i+1}`,sortOrder:i}))});
@@ -33,15 +33,17 @@ async function main(){
  const settings:Record<string,any>={
   cart:{discountCode:"TOWNHALL10",discountPercent:10,allowGuestCheckout:true,moneyBackDays:30},
   listing:{productsPerPage:12,topPicksCount:6,relatedCount:3,reviewsPerProduct:8,requireReviewApproval:true},
-  stripe:{enabled:false,mode:"test",publishableKey:"",secretKeyConfigured:false,webhookConfigured:false},
+  stripe:{enabled:false,mode:"test",sandboxEnabled:false,testMode:false,publishableKey:""},
   tax:{enabled:false,defaultRatePercent:0,pricesIncludeTax:false},
   seller:{revenueSharePercent:70,payoutSchedule:"Monthly"}};
  for(const [key,value] of Object.entries(settings)) await db.setting.upsert({where:{key},update:{value},create:{key,value}});
  if(await db.taxRate.count()===0) await db.taxRate.createMany({data:[{name:"No tax (demo)",region:"*",ratePercent:0},{name:"Example state tax",region:"US-FL",ratePercent:6,enabled:false}]});
+ // Sample orders only, labelled DEMO mode. No licenses/API keys are seeded:
+ // real API keys are issued only by checkout fulfillment.
  if(await db.order.count()===0){
   const sample=(products as any[]).slice(0,12);
   for(let i=0;i<sample.length;i++){const p=sample[i];const prod=await db.product.findUnique({where:{slug:p.slug}});if(!prod)continue;
-   await db.order.create({data:{number:`TH-MKT-DEMO-${1001+i}`,customerName:`Demo Customer ${i+1}`,customerEmail:`customer${i+1}@example.com`,organization:p.vertical_name,subtotalCents:p.price*100,totalCents:p.price*100,status:"PAID",createdAt:new Date(Date.now()-(11-i)*86400000*7),items:{create:{productId:prod.id,priceCents:p.price*100,licenseKey:`TH-${p.slug.toUpperCase().slice(0,12)}-DEMO`}}}});}
+   await db.order.create({data:{number:`TH-MKT-DEMO-${1001+i}`,customerName:`Demo Customer ${i+1}`,customerEmail:`customer${i+1}@example.com`,organization:p.vertical_name,subtotalCents:p.price*100,totalCents:p.price*100,status:"PAID",mode:"DEMO",createdAt:new Date(Date.now()-(11-i)*86400000*7),items:{create:{productId:prod.id,priceCents:p.price*100,quantity:1}}}});}
  }
  console.log(`Seeded ${products.length} products, ${cats.size} categories, ${authors.size} authors.`);
 }

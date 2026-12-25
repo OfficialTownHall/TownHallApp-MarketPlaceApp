@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import ProductCard from "@/components/product-card";
-import { products } from "@/lib/products";
+import { products as catalogProducts, type Product } from "@/lib/products";
 import { clampTopPicksCount, DEFAULT_LISTING_SETTINGS } from "@/lib/listing";
 
 // Top Picks are distributed round-robin across the nine verticals so
@@ -19,32 +19,35 @@ const PREFERRED = [
   "appointment-reminders",
   "maple-grove-community",
 ];
-const byVertical = new Map<string, typeof products>();
-for (const slug of PREFERRED) {
-  const p = products.find((x) => x.slug === slug);
-  if (p && !byVertical.has(p.vertical)) byVertical.set(p.vertical, []);
-}
-for (const p of products) if (!byVertical.has(p.vertical)) byVertical.set(p.vertical, []);
-for (const [vertical, list] of byVertical) {
-  list.push(
-    ...products
-      .filter((p) => p.vertical === vertical)
-      .sort(
-        (a, b) =>
-          Number(PREFERRED.includes(b.slug)) - Number(PREFERRED.includes(a.slug)) ||
-          b.rating - a.rating ||
-          b.reviews - a.reviews ||
-          b.sales - a.sales
-      )
-  );
-}
-const verticalLists = [...byVertical.values()];
-const pool: typeof products = [];
-for (let round = 0; pool.length < products.length; round++) {
-  for (const list of verticalLists) if (list[round]) pool.push(list[round]);
+function topPicksPool(products: Product[]): Product[] {
+  const byVertical = new Map<string, Product[]>();
+  for (const slug of PREFERRED) {
+    const p = products.find((x) => x.slug === slug);
+    if (p && !byVertical.has(p.vertical)) byVertical.set(p.vertical, []);
+  }
+  for (const p of products) if (!byVertical.has(p.vertical)) byVertical.set(p.vertical, []);
+  for (const [vertical, list] of byVertical) {
+    list.push(
+      ...products
+        .filter((p) => p.vertical === vertical)
+        .sort(
+          (a, b) =>
+            Number(PREFERRED.includes(b.slug)) - Number(PREFERRED.includes(a.slug)) ||
+            b.rating - a.rating ||
+            b.reviews - a.reviews ||
+            b.sales - a.sales
+        )
+    );
+  }
+  const verticalLists = [...byVertical.values()];
+  const pool: Product[] = [];
+  for (let round = 0; pool.length < products.length; round++) {
+    for (const list of verticalLists) if (list[round]) pool.push(list[round]);
+  }
+  return pool;
 }
 
-export default function TopPicks() {
+export default function TopPicks({ products = catalogProducts }: { products?: Product[] }) {
   const [count, setCount] = useState(DEFAULT_LISTING_SETTINGS.topPicksCount);
   useEffect(() => {
     let cancelled = false;
@@ -73,7 +76,7 @@ export default function TopPicks() {
       cancelled = true;
     };
   }, []);
-  const shown = pool.slice(0, count);
+  const shown = topPicksPool(products).slice(0, count);
   return (
     <section className="py-14">
       <div className="wrap">

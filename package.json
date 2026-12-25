@@ -30,7 +30,8 @@
   "db:generate": "prisma generate",
   "db:migrate": "prisma migrate deploy",
   "db:seed": "tsx prisma/seed.ts",
-  "postinstall": "prisma generate"
+  "postinstall": "prisma generate",
+  "test": "tsx scripts/test-licensing.ts"
  },
  "version": "1.0.0",
  "prisma": {

@@ -40,6 +40,25 @@ enum OrderStatus {
   CANCELLED
 }
 
+// LIVE = real Stripe charge, TEST = Stripe Test / Sandbox mode (test
+// charge or local simulated sandbox), DEMO = seeded sample order.
+enum OrderMode {
+  LIVE
+  TEST
+  DEMO
+}
+
+enum LicenseKind {
+  TEMPLATE
+  PLUGIN
+}
+
+enum LicenseStatus {
+  ACTIVE
+  REVOKED
+  REFUNDED
+}
+
 model User {
   id           Int       @id @default(autoincrement())
   name         String
@@ -54,6 +73,7 @@ model User {
   products     Product[] @relation("ProductAuthor")
   reviews      Review[]
   orders       Order[]
+  licenses     License[]
   sessions     LoginSession[]
   resetTokens  PasswordResetToken[]
   createdAt    DateTime  @default(now())
@@ -142,6 +162,7 @@ model Product {
   faqs               Faq[]
   reviews            Review[]
   orderItems         OrderItem[]
+  licenses           License[]
   createdAt          DateTime       @default(now())
   updatedAt          DateTime       @updatedAt
 
@@ -189,36 +210,106 @@ model Review {
 }
 
 model Order {
-  id              Int         @id @default(autoincrement())
-  number          String      @unique
-  userId          Int?
-  user            User?       @relation(fields: [userId], references: [id])
-  customerName    String
-  customerEmail   String
-  organization    String?
-  billingAddress  Json?
-  subtotalCents   Int
-  discountCents   Int         @default(0)
-  taxCents        Int         @default(0)
-  totalCents      Int
-  status          OrderStatus @default(PENDING)
-  stripeSessionId String?
-  items           OrderItem[]
-  createdAt       DateTime    @default(now())
+  id                    Int         @id @default(autoincrement())
+  number                String      @unique
+  userId                Int?
+  user                  User?       @relation(fields: [userId], references: [id])
+  customerName          String
+  customerEmail         String
+  organization          String?
+  siteUrl               String?     @db.Text
+  billingAddress        Json?
+  subtotalCents         Int
+  discountCents         Int         @default(0)
+  discountCode          String?
+  taxCents              Int         @default(0)
+  totalCents            Int
+  status                OrderStatus @default(PENDING)
+  mode                  OrderMode   @default(LIVE)
+  stripeSessionId       String?     @unique
+  stripePaymentIntentId String?
+  stripeCustomerId      String?
+  paidAt                DateTime?
+  items                 OrderItem[]
+  createdAt             DateTime    @default(now())
+  updatedAt             DateTime    @default(now()) @updatedAt
 
+  @@index([customerEmail])
+  @@index([stripePaymentIntentId])
   @@map("orders")
 }
 
 model OrderItem {
-  id         Int     @id @default(autoincrement())
+  id         Int       @id @default(autoincrement())
   orderId    Int
-  order      Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  order      Order     @relation(fields: [orderId], references: [id], onDelete: Cascade)
   productId  Int
-  product    Product @relation(fields: [productId], references: [id])
+  product    Product   @relation(fields: [productId], references: [id])
   priceCents Int
-  licenseKey String? @unique
+  quantity   Int       @default(1)
+  licenses   License[]
 
   @@map("order_items")
+}
+
+// One license (API key) per purchased unit. The API key itself is never
+// stored in plaintext: keyHash (SHA-256) is used for verification and
+// keyEncrypted (AES-256-GCM, server env LICENSE_ENCRYPTION_KEY) is the
+// copy shown to the buyer in My Downloads / revealed by an admin.
+model License {
+  id              Int                 @id @default(autoincrement())
+  orderItemId     Int
+  orderItem       OrderItem           @relation(fields: [orderItemId], references: [id], onDelete: Cascade)
+  productId       Int
+  product         Product             @relation(fields: [productId], references: [id])
+  userId          Int?
+  user            User?               @relation(fields: [userId], references: [id])
+  customerEmail   String
+  kind            LicenseKind
+  productSlug     String
+  mode            OrderMode           @default(LIVE)
+  status          LicenseStatus       @default(ACTIVE)
+  keyHash         String              @unique
+  keyLast4        String
+  keyEncrypted    String              @db.Text
+  activationLimit Int                 @default(1)
+  issuedAt        DateTime            @default(now())
+  revokedAt       DateTime?
+  activations     LicenseActivation[]
+  auditLogs       LicenseAuditLog[]
+  createdAt       DateTime            @default(now())
+  updatedAt       DateTime            @updatedAt
+
+  @@index([customerEmail])
+  @@index([productSlug, kind])
+  @@map("licenses")
+}
+
+model LicenseActivation {
+  id             Int      @id @default(autoincrement())
+  licenseId      Int
+  license        License  @relation(fields: [licenseId], references: [id], onDelete: Cascade)
+  siteUrl        String   @db.Text
+  siteHost       String
+  version        String?
+  activatedAt    DateTime @default(now())
+  lastVerifiedAt DateTime @default(now())
+
+  @@unique([licenseId, siteHost])
+  @@map("license_activations")
+}
+
+model LicenseAuditLog {
+  id        Int      @id @default(autoincrement())
+  licenseId Int?
+  license   License? @relation(fields: [licenseId], references: [id], onDelete: SetNull)
+  action    String
+  actor     String   @default("admin")
+  detail    String?  @db.Text
+  createdAt DateTime @default(now())
+
+  @@index([licenseId])
+  @@map("license_audit_logs")
 }
 
 model Setting {

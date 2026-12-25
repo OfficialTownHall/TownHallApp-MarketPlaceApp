@@ -20,7 +20,7 @@ export default function ProductCard({
       <a href={`/products/${p.slug}`} className="relative block overflow-hidden">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={`/${p.img}`}
+          src={p.img.startsWith("http") ? p.img : `/${p.img.replace(/^\//, "")}`}
           alt={`${p.name} ${p.type.toLowerCase()} preview`}
           className="aspect-[8/5] w-full object-cover transition duration-300 group-hover:scale-[1.03]"
           loading="lazy"
@@ -56,7 +56,7 @@ export default function ProductCard({
         </div>
         <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{p.tagline}</p>
         <div className="mt-4 flex items-center justify-between gap-3">
-          <span className="text-2xl font-extrabold text-slate-900">${p.price}</span>
+          <span className="text-2xl font-extrabold text-slate-900">${Number.isInteger(p.price) ? p.price : p.price.toFixed(2)}</span>
           <span className="text-xs text-slate-400">{p.sales} sales</span>
         </div>
         <div className="mt-3 flex gap-2">

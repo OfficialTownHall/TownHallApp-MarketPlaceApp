@@ -1,10 +1,14 @@
 import HomeMain from "@/components/pages/HomeMain";
 import { VideoModal } from "@/components/chrome";
+import { getCatalog } from "@/lib/catalog";
 
-export default function HomePage() {
+export const dynamic = "force-dynamic";
+
+export default async function HomePage() {
+  const catalog = await getCatalog();
   return (
     <>
-      <HomeMain />
+      <HomeMain products={catalog.products} />
       <VideoModal />
     </>
   );
