@@ -70,6 +70,23 @@ for html in sorted(root.rglob("*.html")):
         html.write_text(s, encoding="utf-8", errors="surrogateescape")
         changed[str(html.relative_to(root))] = depth
 
+# RSC payload .txt files: same asset-literal rewrites as HTML (no helper
+# script injection — these are data, not documents), depth-relative so
+# client navigation payloads never point at the domain root either.
+for txt in sorted(root.rglob("*.txt")):
+    if "assets" in txt.relative_to(root).parts:
+        continue  # transcripts etc. are content, not payloads
+    depth = len(txt.relative_to(root).parts) - 1
+    prefix = "./" if depth == 0 else "../" * depth
+    s = orig = txt.read_text(encoding="utf-8", errors="surrogateescape")
+    s = re.sub(r'"(/_next/[^"]*|/assets/[^"]*)"',
+               lambda m: f'"{map_path(m.group(1), prefix)}"', s)
+    s = re.sub(r'\\"(/_next/[^"\\]*|/assets/[^"\\]*)\\"',
+               lambda m: f'\\"{map_path(m.group(1), prefix)}\\"', s)
+    if s != orig:
+        txt.write_text(s, encoding="utf-8", errors="surrogateescape")
+        changed[str(txt.relative_to(root))] = depth
+
 # CSS files: url(/assets/...) relative to the CSS file location
 for css in sorted(root.rglob("*.css")):
     depth = len(css.relative_to(root).parts) - 1

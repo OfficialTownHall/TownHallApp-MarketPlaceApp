@@ -4,6 +4,17 @@ import ProductCard from "@/components/product-card";
 import { getCatalogProduct } from "@/lib/catalog";
 import { productOgImage } from "@/lib/og";
 import ProductGallery from "@/components/product-gallery";
+import PluginVideo from "@/components/plugin-video";
+import PluginReviewsCarousel from "@/components/plugin-reviews-carousel";
+import WriteReview from "@/components/write-review";
+import pluginDefinitions from "@/lib/plugin-definitions.json";
+
+// Exact 45 plugin slugs that ship an explainer video at
+// /assets/videos/plugins/<slug>.mp4 (+ .vtt captions, .txt transcript).
+// Templates (and any later admin-added product) keep the plain featured image.
+const PLUGIN_VIDEO_SLUGS = new Set(
+  (pluginDefinitions as { slug: string }[]).map((plugin) => plugin.slug),
+);
 import Breadcrumbs from "@/components/breadcrumbs";
 import { galleryFor, faqsFor, installFor, docsFor, relatedFor } from "@/lib/product-extras";
 
@@ -50,6 +61,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const details = found.details;
   const related = relatedFor(p, found.all);
   const typeLower = p.type.toLowerCase();
+  const isPlugin45 = PLUGIN_VIDEO_SLUGS.has(p.slug);
 
   return (
     <main>
@@ -65,8 +77,18 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         <div className="wrap grid gap-10 lg:grid-cols-[1.6fr_1fr]">
           <div>
             <div className="overflow-hidden rounded-3xl shadow-lg">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={p.img.startsWith("http") ? p.img : `/${p.img.replace(/^\//, "")}`} alt={`${p.name} preview`} className="w-full" />
+              <PluginVideo
+                slug={p.slug}
+                name={p.name}
+                tagline={p.tagline}
+                verticalName={p.vertical_name}
+                imageSrc={p.img.startsWith("http") || p.img.startsWith("data:") ? p.img : `/${p.img.replace(/^\//, "")}`}
+                videoSrc={isPlugin45 ? `/assets/videos/plugins/${p.slug}.mp4` : null}
+                captionsSrc={isPlugin45 ? `/assets/videos/plugins/${p.slug}.vtt` : null}
+                transcriptSrc={isPlugin45 ? `/assets/videos/plugins/${p.slug}.txt` : null}
+                uploadedVideoSrc={p.featuredVideo || ""}
+                uploadedPosterSrc={p.featuredVideoPoster || ""}
+              />
             </div>
             <div className="mt-8 rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
               <h2 className="text-2xl font-extrabold text-slate-900">About this {typeLower}</h2>
@@ -93,7 +115,24 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                   </li>
                 ))}
               </ul>
-              <ProductGallery images={galleryFor(p)} title={p.name} />
+              <ProductGallery
+                images={galleryFor(p)}
+                title={p.name}
+                captions={
+                  isPlugin45
+                    ? (() => {
+                        const def = (pluginDefinitions as any[]).find((d) => d.slug === p.slug);
+                        const settings = (def?.settings || []).map((x: any) => x.label).join(", ");
+                        const fields = (def?.fields || []).slice(0, 4).map((x: any) => x.label).join(", ");
+                        return [
+                          `${p.name} featured image`,
+                          `${p.name} activated in TownHall Admin — settings: ${settings}`,
+                          `${p.name} member view — ${def?.recordLabel || "records"}: ${fields}`,
+                        ];
+                      })()
+                    : []
+                }
+              />
               <h3 className="mt-7 text-xl font-bold text-slate-900">Frequently Asked Questions</h3>
               <div>{faqsFor(p).map(f=><details className="faq-item" key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
               <h3 className="mt-7 text-xl font-bold text-slate-900">Installation Instructions</h3>
@@ -124,9 +163,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 <span className="text-amber-500 tracking-tight" aria-label={`Rated ${p.rating} out of 5`}>
                   {p.rating >= 5 ? "★★★★★" : "★★★★⯨"}
                 </span>
-                {p.reviews > 0 ? (<><strong>{p.rating}</strong>
+                {p.sampleReviews ? (<><strong>{p.rating.toFixed(1)}</strong>
+                <span className="text-slate-400">({p.reviews} temporary sample reviews)</span></>) : p.reviews > 0 ? (<><strong>{p.rating}</strong>
                 <span className="text-slate-400">({p.reviews} reviews)</span></>) : (
-                <><span className="font-bold text-slate-800">{p.rating.toFixed(1)}</span><span className="text-slate-400">sample rating · no reviews yet</span></>)}
+                <><span className="font-bold text-slate-800">{p.rating.toFixed(1)}</span><span className="text-slate-400">no reviews yet</span></>)}
               </div>
               <button className="btn mt-6 w-full justify-center !py-3.5" data-add-to-cart={p.slug}>
                 Add to Cart
@@ -169,6 +209,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             </div>
           </aside>
         </div>
+        {!isPlugin45 && (
         <div
           className="wrap"
           id="product-reviews"
@@ -187,7 +228,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <h2 className="text-3xl font-extrabold text-slate-900">Reviews for {p.name}</h2>
             <p style={{ margin: "0", color: "#475569" }}>
               <strong style={{ color: "#0f172a", fontSize: "24px" }}>{p.rating}</strong>{" "}
-              <span style={{ color: "#f59e0b" }}>★★★★★</span> {p.reviews > 0 ? `from ${p.reviews} reviews` : "sample rating · no reviews yet"} · {p.sales} sales
+              <span style={{ color: "#f59e0b" }}>★★★★★</span> {p.reviews > 0 ? `from ${p.reviews} reviews` : "no reviews yet"} · {p.sales} sales
             </p>
           </div>
           <div className="review-slider" data-review-slider>
@@ -278,6 +319,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <div className="review-dots" data-review-dots aria-label="Review slider position"></div>
           </div>
         </div>
+        )}
         <div className="wrap mt-20 pt-12">
           <h2 className="text-3xl font-extrabold text-slate-900">Related Products</h2>
           <div className="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -286,6 +328,77 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             ))}
           </div>
         </div>
+        {isPlugin45 && (
+          <div
+            className="wrap"
+            id="product-reviews"
+            style={{ marginTop: "72px", paddingTop: "48px", borderTop: "1px solid #dbe7f3" }}
+          >
+            <p className="eyebrow-dark">Temporary Sample Reviews</p>
+            <div
+              style={{
+                display: "flex",
+                flexWrap: "wrap",
+                justifyContent: "space-between",
+                gap: "18px",
+                alignItems: "end",
+              }}
+            >
+              <div>
+                <h2 className="text-3xl font-extrabold text-slate-900">
+                  Sample reviews for {p.name}
+                </h2>
+                <p className="sample-reviews-note">
+                  <strong style={{ color: "#0f172a", fontSize: "24px" }}>{p.rating.toFixed(1)}</strong>{" "}
+                  <span style={{ color: "#f59e0b" }}>★★★★★</span> from {p.reviews} temporary
+                  sample reviews · {p.sales} sales. These sample reviews are shown
+                  for layout until genuine customer reviews replace them — they are
+                  not customer reviews.
+                </p>
+              </div>
+              <WriteReview slug={p.slug} productName={p.name} verticalName={p.vertical_name} />
+            </div>
+            <PluginReviewsCarousel
+              reviews={details.reviews}
+              productName={p.name}
+              primary={p.primary}
+            />
+            <details className="sample-reviews-full-list">
+              <summary>
+                Read all {details.reviews.length} temporary sample reviews
+              </summary>
+              <div className="mt-5 grid gap-5 md:grid-cols-2">
+                {details.reviews.map((review, i) => (
+                  <article
+                    key={`${review.name}-full-${i}`}
+                    className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm"
+                  >
+                    <div className="flex flex-wrap items-center gap-3">
+                      <strong className="text-slate-900">{review.name}</strong>
+                      <span className="sample-pill">Temporary sample</span>
+                    </div>
+                    <p className="mt-1 text-sm text-slate-500">
+                      {review.role}
+                      {review.date ? ` · ${review.date}` : ""}
+                    </p>
+                    <p
+                      className="mt-3 text-amber-500"
+                      aria-label={`Rated ${review.rating.toFixed(1)} out of 5`}
+                    >
+                      {review.stars}{" "}
+                      <strong className="text-slate-900">{review.rating.toFixed(1)}</strong>
+                    </p>
+                    {review.title ? (
+                      <h3 className="mt-2 font-bold text-slate-900">{review.title}</h3>
+                    ) : null}
+                    <p className="mt-2 leading-relaxed text-slate-600">{review.text}</p>
+                    <p className="mt-3 text-sm text-slate-400">{review.meta}</p>
+                  </article>
+                ))}
+              </div>
+            </details>
+          </div>
+        )}
       </section>
     </main>
   );

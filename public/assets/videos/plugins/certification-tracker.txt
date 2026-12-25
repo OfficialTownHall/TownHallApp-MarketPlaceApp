@@ -1,0 +1,16 @@
+Certification Tracker — TownHall Marketplace plugin explainer
+Vertical: Trade Associations  •  Price: $199  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Certification Tracker, a TownHall Marketplace plugin for Trade Associations.
+
+Track member certifications and continuing-education credits, send renewal reminders, and issue verified transcripts. Track member name, certification, credits earned, and more, in one place.
+
+Admin settings cover renewal reminder (days before), allow members to submit credits, require approval before issuing transcripts. Set them up once for your whole team.
+
+Staff choose submit ce credits. A sample certification record shows member name Karen Doyle, certification Certified Association Executive. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 199 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Certification Tracker, now in the TownHall Marketplace.
+
+[TownHall logo outro]

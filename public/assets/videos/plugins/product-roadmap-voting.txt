@@ -1,0 +1,16 @@
+Product Roadmap Voting — TownHall Marketplace plugin explainer
+Vertical: Technology  •  Price: $189  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Product Roadmap Voting, a TownHall Marketplace plugin for Technology.
+
+Collect feature requests, let customers vote to prioritize them, and publish which release each planned item ships in. Track request title, category, votes, and more, in one place.
+
+Admin settings cover allow customers to vote on requests, votes per member, show public roadmap by release. Set them up once for your whole team.
+
+Staff choose submit a feature request. A sample feature request shows request title Bulk export to CSV, category Improvement. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 189 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Product Roadmap Voting, now in the TownHall Marketplace.
+
+[TownHall logo outro]

@@ -10,7 +10,7 @@ import {
 // home, product pages, cart/checkout pricing read PUBLISHED products
 // from MySQL, so admin edits show on the storefront immediately.
 // Without a database (or if the database is unreachable/empty) the
-// bundled 54-product sample catalog JSON is used and labelled demo.
+// bundled 72-product sample catalog JSON is used and labelled demo.
 
 export interface CatalogResult {
   products: Product[];
@@ -45,6 +45,12 @@ function mapDbProduct(row: Any): Product {
     updated: updatedLabel(row.lastUpdatedAt),
     badge: row.badge || "",
     img: String(row.featuredImage || "").replace(/^\//, ""),
+    featuredVideo: row.featuredVideo || "",
+    featuredVideoPoster: row.featuredVideoPoster || "",
+    sampleReviews:
+      Array.isArray(row.reviews) &&
+      row.reviews.some((r: Any) => r.status === "APPROVED") &&
+      row.reviews.filter((r: Any) => r.status === "APPROVED").every((r: Any) => r.isSample),
   };
 }
 
@@ -64,6 +70,8 @@ function detailsFor(row: Any, product: Product): ProductDetails {
       ? approved.map((r: Any) => ({
           name: r.reviewerName,
           role: r.reviewerRole || "",
+          title: r.title || "",
+          date: r.createdAt ? new Date(r.createdAt).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "",
           initials: r.reviewerName
             .split(/\s+/)
             .map((part: string) => part[0])
@@ -73,7 +81,11 @@ function detailsFor(row: Any, product: Product): ProductDetails {
           rating: Number(r.rating),
           stars: "★★★★★",
           text: r.body,
-          meta: "Verified purchase",
+          meta: r.isSample
+            ? `Temporary sample review · ${r.createdAt ? new Date(r.createdAt).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : ""} · not a customer review`
+            : "Verified purchase",
+          sample: !!r.isSample,
+          temporary: !!r.isSample,
         }))
       : fallback?.reviews || [],
     related: fallback?.related || [],
@@ -93,7 +105,7 @@ export async function getCatalog(): Promise<CatalogResult> {
         orderBy: [{ category: { sortOrder: "asc" } }, { id: "asc" }],
       });
       if (rows.length) {
-        // Keep the bundled catalog order for the seeded 54 so the
+        // Keep the bundled catalog order for the seeded 72 so the
         // storefront layout is unchanged; new admin products follow.
         const order = new Map(catalogProducts.map((p, i) => [p.slug, i]));
         rows.sort(

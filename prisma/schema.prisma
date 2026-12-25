@@ -132,6 +132,8 @@ model Product {
   type               ProductType
   status             ProductStatus  @default(PUBLISHED)
   featuredImage      String         @db.Text
+  featuredVideo      String?        @db.LongText
+  featuredVideoPoster String?       @db.Text
   priceCents         Int
   listPriceCents     Int?
   discountPercent    Int            @default(0)
@@ -200,8 +202,10 @@ model Review {
   user         User?        @relation(fields: [userId], references: [id])
   reviewerName String
   reviewerRole String       @default("")
+  title        String?      @db.Text
   rating       Decimal      @db.Decimal(2, 1)
   body         String       @db.Text
+  isSample     Boolean      @default(false)
   status       ReviewStatus @default(PENDING)
   createdAt    DateTime     @default(now())
 

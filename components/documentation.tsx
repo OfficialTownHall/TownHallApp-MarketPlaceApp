@@ -1,6 +1,11 @@
 import Breadcrumbs from "@/components/breadcrumbs";
 import { INSTALL_STEPS } from "@/lib/licensing";
 import CopyBlock from "@/components/copy-block";
+import productsData from "@/lib/products.json";
+
+const PLUGIN_VIDEO_INDEX = (productsData as { slug: string; name: string; type: string; vertical_name: string }[]).filter(
+  (product) => product.type === "Plugin",
+);
 
 const VIDEOS = [
   {
@@ -16,6 +21,30 @@ const VIDEOS = [
       "Purchase a template, copy the API key, download the package ZIP, then upload it in your TownHall admin under TEMPLATES, paste the key and Activate.",
   },
   {
+    slug: "marketplace-admin-download",
+    title: "Admin Download: Template & Plugin Packages",
+    blurb:
+      "Download any package ZIP from Marketplace Admin — no purchase, no order and no API key issued or included. Customers still buy through checkout for their key.",
+  },
+  {
+    slug: "marketplace-stripe-sandbox",
+    title: "Stripe Test / Sandbox Mode",
+    blurb:
+      "Test purchases end to end with the Stripe test card: TEST orders and TEST API keys, excluded from revenue, with secrets only in server environment variables.",
+  },
+  {
+    slug: "marketplace-featured-video-upload",
+    title: "Upload a Featured Video",
+    blurb:
+      "In a product editor, upload an MP4/WebM featured video (with optional poster) to replace the default explainer, preview it, replace it, or remove it to restore the default.",
+  },
+  {
+    slug: "marketplace-review-moderation",
+    title: "Write a Review & Moderation",
+    blurb:
+      "Plugin-page reviews are submitted for moderation and wait PENDING in the admin Reviews queue — nothing publishes instantly, and sample reviews stay labelled.",
+  },
+  {
     slug: "marketplace-install-plugin",
     title: "Install a Marketplace Plugin",
     blurb:
@@ -24,6 +53,34 @@ const VIDEOS = [
 ];
 
 const TRANSCRIPTS: Record<string, string[]> = {
+  "marketplace-admin-download": [
+  "In Marketplace Admin, open Templates or Plugins. Every product row \u2014 and every product editor \u2014 has an Admin Download button.",
+  "Admin Download gives you the template or plugin package ZIP on its own, from the Package Download URL when one is set, or generated from the editor.",
+  "No order is created and no API key is issued or included in the ZIP. There is never an API-KEY.txt inside the package.",
+  "Customers buy through checkout to get their API key on screen and in My Downloads, then upload the ZIP in their TownHall admin and Activate.",
+  "Admin Download is never offered on the storefront or product pages. It is for the signed-in Marketplace admin only."
+],
+  "marketplace-stripe-sandbox": [
+  "In Marketplace Admin, open Commerce, then Stripe Configuration. Enable Stripe Checkout and turn on Stripe Test / Sandbox mode.",
+  "Secret and webhook keys live only in server environment variables \u2014 never in the database, browser, ZIP or admin form. The admin shows configured status only.",
+  "Checkout shows a TEST / SANDBOX banner. Pay with the Stripe test card 4242 4242 4242 4242, any future expiry and any CVC.",
+  "The confirmation, order, API key and My Downloads entry are all marked TEST. Test orders are excluded from revenue and do not increment sales.",
+  "Turn sandbox off only when live keys are set on the host. Use Test Connection in Stripe Configuration to verify the server key first."
+],
+  "marketplace-featured-video-upload": [
+  "In Marketplace Admin, open Templates or Plugins and choose Edit. The Featured Video section sits under the featured image.",
+  "Upload an MP4 or WebM up to 100 MB and 10 minutes, or paste a featured video URL. Type, size and duration are checked before saving.",
+  "The featured image is the video poster by default. Upload a separate poster image if you want a different still frame.",
+  "Preview the video in the editor, replace it with a new upload, or remove it to return the product page to the default explainer video.",
+  "Save the product and the uploaded video plays behind the play button on the product page. In demo admin it is saved in that browser only."
+],
+  "marketplace-review-moderation": [
+  "On a plugin page, choose Write a Review. Pick a star rating and add your name, role or organization, a title and your review.",
+  "Submitting sends the review to moderation. It does not appear on the product page right away.",
+  "In Marketplace Admin, open Template Reviews or Plugin Reviews. New submissions wait there with PENDING status.",
+  "Approve a genuine review to publish it, reject it to keep it off the page, or delete it. Sample reviews are labelled TEMPORARY SAMPLE.",
+  "Plugin pages show clearly labelled temporary sample reviews until genuine approved customer reviews replace them."
+],
   "marketplace-how-it-works": [
     "The TownHall Marketplace lives at marketplace.townhall.software. Your TownHall stays on your own domain, and the Marketplace is the central store for premium templates and plugins.",
     "Browse by your vertical, then choose Premium Templates or Premium Plugins. Open View Details to see screenshots, what is included, requirements, reviews, and the price before you buy.",
@@ -161,6 +218,18 @@ export default function DocumentationMain() {
                   labelled TEST — they activate as test activations, with no real
                   charge.
                 </li>
+                <li>
+                  Each plugin product page includes an explainer video: choose the
+                  play button on the plugin&apos;s featured image to watch it with
+                  captions or read its transcript before you buy. In Marketplace
+                  Admin, a product editor can upload a featured video (with an
+                  optional poster; the featured image is the poster by default)
+                  to replace that default explainer, or remove it to restore the
+                  default. Plugin pages also show clearly labelled temporary
+                  sample reviews until genuine customer reviews replace them;
+                  reviews submitted with Write a Review wait in the admin
+                  Reviews queue for moderation.
+                </li>
               </ul>
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
@@ -169,6 +238,59 @@ export default function DocumentationMain() {
             </div>
           </div>
 
+
+          <article
+            id="how-marketplace-works"
+            className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm"
+          >
+            <p className="eyebrow-dark">How Marketplace Works</p>
+            <h2 className="mt-2 text-2xl font-extrabold text-slate-900">
+              Your TownHall stays on your domain — the Marketplace is the store
+            </h2>
+            <p className="mt-3 leading-relaxed text-slate-600">
+              The TownHall Marketplace at marketplace.townhall.software is the
+              central store for premium templates and plugins. Your TownHall
+              itself stays installed on your own domain, with your members,
+              petitions, votes, meetings and content exactly where they are.
+            </p>
+            <ol className="mt-4 list-decimal space-y-3 pl-6 leading-relaxed text-slate-600">
+              <li>
+                <strong>Browse by vertical</strong> — cooperatives, non-profits,
+                credit unions, HOAs, local governments, healthcare, education,
+                technology and trade associations — then open a template or
+                plugin to watch its explainer video, see screenshots, what is
+                included, requirements and the price.
+              </li>
+              <li>
+                <strong>Buy once.</strong> At checkout your personal API key is
+                shown on screen to copy, and you download the package ZIP on
+                its own. The key is never inside the ZIP; My Downloads keeps
+                both ready to copy and re-download.
+              </li>
+              <li>
+                <strong>Install in your own TownHall admin</strong> under
+                TEMPLATES or PLUGINS → Upload: upload the package ZIP, paste
+                in your copied API key and choose Activate. TownHall verifies
+                the key with the Marketplace to confirm the official purchase
+                before turning the package on.
+              </li>
+              <li>
+                <strong>Sell your own work.</strong> Designers and developers
+                can submit templates and plugins and keep 70% of every sale.
+              </li>
+            </ol>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <a className="btn" href="/how-it-works.html">
+                How It Works (public page)
+              </a>
+              <a className="btn ghost" href="/shop">
+                Browse Templates &amp; Plugins
+              </a>
+              <a className="btn ghost" href="#plugin-explainer-videos">
+                Plugin explainer videos
+              </a>
+            </div>
+          </article>
 
           <article id="template-plugin-api" className="min-w-0 max-w-full overflow-hidden rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
             <p className="eyebrow-dark">For Designers &amp; Developers</p>
@@ -316,6 +438,36 @@ export default function DocumentationMain() {
               </details>
             </article>
           ))}
+
+          <article
+            id="plugin-explainer-videos"
+            className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm"
+          >
+            <p className="eyebrow-dark">Plugin Explainer Videos</p>
+            <h2 className="mt-2 text-2xl font-extrabold text-slate-900">
+              All {PLUGIN_VIDEO_INDEX.length} plugin explainer videos
+            </h2>
+            <p className="mt-3 leading-relaxed text-slate-600">
+              Every plugin product page includes an explainer video behind the
+              play button on its featured image, with captions and a
+              transcript. Choose a plugin to open its page and watch.
+            </p>
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {PLUGIN_VIDEO_INDEX.map((plugin) => (
+                <li key={plugin.slug}>
+                  <a
+                    className="block rounded-2xl border border-slate-200 bg-[#f4f8fc] p-4 font-bold text-[#155282] hover:border-[#80b0dc]"
+                    href={`/products/${plugin.slug}`}
+                  >
+                    ▶ {plugin.name}
+                    <span className="mt-1 block text-sm font-semibold text-slate-500">
+                      {plugin.vertical_name} · explainer video
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </article>
         </div>
       </section>
     </main>

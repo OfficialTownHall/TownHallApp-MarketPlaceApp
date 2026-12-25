@@ -1,0 +1,16 @@
+Facility + Room Booking — TownHall Marketplace plugin explainer
+Vertical: Education  •  Price: $169  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Facility + Room Booking, a TownHall Marketplace plugin for Education.
+
+Let staff and community groups request rooms and facilities, reserve equipment with each booking, and approve requests before they are confirmed. Track facility, room, requested by, and more, in one place.
+
+Admin settings cover require approval before confirming bookings, equipment fee, allow booking up to (days ahead). Set them up once for your whole team.
+
+Staff choose request a room. A sample room booking shows facility Main Campus, room Auditorium. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 169 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Facility + Room Booking, now in the TownHall Marketplace.
+
+[TownHall logo outro]

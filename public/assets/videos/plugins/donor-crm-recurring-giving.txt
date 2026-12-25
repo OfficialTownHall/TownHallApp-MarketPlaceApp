@@ -1,0 +1,16 @@
+Donor CRM + Recurring Giving — TownHall Marketplace plugin explainer
+Vertical: Non-Profits  •  Price: $279  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Donor CRM + Recurring Giving, a TownHall Marketplace plugin for Non-Profits.
+
+Manage donor relationships, gifts and recurring giving plans with retention tracking. Track donor name, email, latest gift, and more, in one place.
+
+Admin settings cover suggested monthly gift, send automatic tax receipts, mark lapsed after (months), thank-you target (hours). Set them up once for your whole team.
+
+Staff choose manage donors & giving. A sample donor shows donor name Marta Silva, email marta@example.org. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 279 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Donor CRM + Recurring Giving, now in the TownHall Marketplace.
+
+[TownHall logo outro]

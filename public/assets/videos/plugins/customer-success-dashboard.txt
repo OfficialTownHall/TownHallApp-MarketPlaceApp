@@ -1,0 +1,16 @@
+Customer Success Dashboard — TownHall Marketplace plugin explainer
+Vertical: Technology  •  Price: $239  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Customer Success Dashboard, a TownHall Marketplace plugin for Technology.
+
+Watch account health scores, renewal dates and onboarding progress in one dashboard so at-risk customers get attention early. Track account name, success manager, health score (0-100), and more, in one place.
+
+Admin settings cover flag accounts below health score, renewal alert (days before), show health scores to whole team. Set them up once for your whole team.
+
+Staff choose view customer health. A sample customer account shows account name Northwind Labs, success manager Rachel Kim. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 239 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Customer Success Dashboard, now in the TownHall Marketplace.
+
+[TownHall logo outro]

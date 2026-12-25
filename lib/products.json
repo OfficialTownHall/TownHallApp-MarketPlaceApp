@@ -680,7 +680,7 @@
   "type": "Plugin",
   "price": 249,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Track member shares, patronage equity, retains and equity refunds in one auditable ledger.",
   "features": [
    "Member name",
@@ -697,7 +697,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/member-equity-ledger.jpg"
+  "img": "assets/products/member-equity-ledger.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "patronage-dividend-calculator",
@@ -705,7 +706,7 @@
   "type": "Plugin",
   "price": 179,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Allocate distributable surplus to members in proportion to their qualifying usage and purchases.",
   "features": [
    "Member name",
@@ -722,7 +723,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/patronage-dividend-calculator.jpg"
+  "img": "assets/products/patronage-dividend-calculator.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "board-election-manager",
@@ -730,7 +732,7 @@
   "type": "Plugin",
   "price": 269,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Run board elections end to end: nominations, candidate statements, ballots and certified results.",
   "features": [
    "Election title",
@@ -747,7 +749,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/board-election-manager.jpg"
+  "img": "assets/products/board-election-manager.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "committee-workspace",
@@ -755,7 +758,7 @@
   "type": "Plugin",
   "price": 149,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Give every committee a shared workspace for agendas, minutes, tasks and approvals.",
   "features": [
    "Committee",
@@ -772,7 +775,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/committee-workspace.jpg"
+  "img": "assets/products/committee-workspace.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "member-benefits-portal",
@@ -780,7 +784,7 @@
   "type": "Plugin",
   "price": 159,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Publish member discounts and services with clear eligibility rules and redemption details.",
   "features": [
    "Benefit name",
@@ -797,7 +801,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/member-benefits-portal.jpg"
+  "img": "assets/products/member-benefits-portal.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "donor-crm-recurring-giving",
@@ -805,7 +810,7 @@
   "type": "Plugin",
   "price": 279,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Manage donor relationships, gifts and recurring giving plans with retention tracking.",
   "features": [
    "Donor name",
@@ -822,7 +827,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/donor-crm-recurring-giving.jpg"
+  "img": "assets/products/donor-crm-recurring-giving.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "grant-tracker",
@@ -830,7 +836,7 @@
   "type": "Plugin",
   "price": 199,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Track grant prospects, applications, deadlines, awards and reporting obligations.",
   "features": [
    "Funder",
@@ -847,7 +853,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/grant-tracker.jpg"
+  "img": "assets/products/grant-tracker.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "volunteer-scheduler",
@@ -855,7 +862,7 @@
   "type": "Plugin",
   "price": 169,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Recruit volunteers, schedule shifts, send reminders and log hours served.",
   "features": [
    "Volunteer name",
@@ -872,7 +879,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/volunteer-scheduler.jpg"
+  "img": "assets/products/volunteer-scheduler.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "impact-dashboard",
@@ -880,7 +888,7 @@
   "type": "Plugin",
   "price": 189,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Publish program outcomes and key metrics so supporters can see measurable impact.",
   "features": [
    "Metric name",
@@ -897,7 +905,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/impact-dashboard.jpg"
+  "img": "assets/products/impact-dashboard.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "event-ticketing-auctions",
@@ -905,7 +914,7 @@
   "type": "Plugin",
   "price": 249,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Sell event tickets and run silent auctions with bidding, winners and payment tracking.",
   "features": [
    "Event / item title",
@@ -922,7 +931,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/event-ticketing-auctions.jpg"
+  "img": "assets/products/event-ticketing-auctions.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "member-onboarding",
@@ -930,7 +940,7 @@
   "type": "Plugin",
   "price": 229,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Guide new members through account opening, identity checks, funding and welcome steps.",
   "features": [
    "Member name",
@@ -947,7 +957,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/member-onboarding.jpg"
+  "img": "assets/products/member-onboarding.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "loan-application-portal",
@@ -955,7 +966,7 @@
   "type": "Plugin",
   "price": 299,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Accept and track loan applications with document checklists and status updates for members.",
   "features": [
    "Applicant name",
@@ -972,7 +983,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/loan-application-portal.jpg"
+  "img": "assets/products/loan-application-portal.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "financial-wellness-coach",
@@ -980,7 +992,7 @@
   "type": "Plugin",
   "price": 179,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Help members set savings goals, build budgets and track financial wellness progress.",
   "features": [
    "Member name",
@@ -997,7 +1009,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/financial-wellness-coach.jpg"
+  "img": "assets/products/financial-wellness-coach.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "fraud-alert-center",
@@ -1005,7 +1018,7 @@
   "type": "Plugin",
   "price": 259,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Publish fraud alerts, let members report suspicious activity and track case resolution.",
   "features": [
    "Alert / case title",
@@ -1022,7 +1035,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/fraud-alert-center.jpg"
+  "img": "assets/products/fraud-alert-center.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "branch-appointment-scheduler",
@@ -1030,7 +1044,7 @@
   "type": "Plugin",
   "price": 149,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Let members book branch appointments for accounts, loans and notary services.",
   "features": [
    "Member name",
@@ -1047,7 +1061,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/branch-appointment-scheduler.jpg"
+  "img": "assets/products/branch-appointment-scheduler.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "dues-assessments",
@@ -1055,7 +1070,7 @@
   "type": "Plugin",
   "price": 229,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Invoice HOA dues and special assessments with autopay, late fees and per-home ledgers.",
   "features": [
    "Household",
@@ -1072,7 +1087,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/dues-assessments.jpg"
+  "img": "assets/products/dues-assessments.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "architectural-request-manager",
@@ -1080,7 +1096,7 @@
   "type": "Plugin",
   "price": 199,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Collect architectural submissions and route them through committee reviews and approvals.",
   "features": [
    "Resident",
@@ -1097,7 +1113,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/architectural-request-manager.jpg"
+  "img": "assets/products/architectural-request-manager.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "violation-tracker",
@@ -1105,7 +1122,7 @@
   "type": "Plugin",
   "price": 209,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Track covenant violations with photo evidence, notices, hearings and cure deadlines.",
   "features": [
    "Address",
@@ -1122,7 +1139,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/violation-tracker.jpg"
+  "img": "assets/products/violation-tracker.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "amenity-reservations",
@@ -1130,7 +1148,7 @@
   "type": "Plugin",
   "price": 149,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Reserve clubhouse, pool and courts with guest counts, fees, deposits and payments.",
   "features": [
    "Resident",
@@ -1147,7 +1165,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/amenity-reservations.jpg"
+  "img": "assets/products/amenity-reservations.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "resident-directory-gate-access",
@@ -1155,7 +1174,7 @@
   "type": "Plugin",
   "price": 239,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Opt-in household directory with guest passes, vehicle records and gate access status.",
   "features": [
    "Household",
@@ -1172,7 +1191,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/resident-directory-gate-access.jpg"
+  "img": "assets/products/resident-directory-gate-access.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "permit-portal",
@@ -1180,7 +1200,7 @@
   "type": "Plugin",
   "price": 249,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Accept permit applications, collect fees, schedule inspections and publish application status.",
   "features": [
    "Applicant",
@@ -1197,7 +1217,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/permit-portal.jpg"
+  "img": "assets/products/permit-portal.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "public-records-requests",
@@ -1205,7 +1226,7 @@
   "type": "Plugin",
   "price": 179,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Intake and track public records requests through redaction review to delivery.",
   "features": [
    "Requester",
@@ -1222,7 +1243,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/public-records-requests.jpg"
+  "img": "assets/products/public-records-requests.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "meeting-agenda-minutes",
@@ -1230,7 +1252,7 @@
   "type": "Plugin",
   "price": 189,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Publish meeting packets, agendas, motions, votes, minutes and searchable archives.",
   "features": [
    "Body",
@@ -1247,7 +1269,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/meeting-agenda-minutes.jpg"
+  "img": "assets/products/meeting-agenda-minutes.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "311-service-requests",
@@ -1255,7 +1278,7 @@
   "type": "Plugin",
   "price": 219,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Resident 311 intake for potholes, streetlights and trash, routed to work orders.",
   "features": [
    "Resident",
@@ -1272,7 +1295,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/311-service-requests.jpg"
+  "img": "assets/products/311-service-requests.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "public-notices-alerts",
@@ -1280,7 +1304,7 @@
   "type": "Plugin",
   "price": 159,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Publish public hearing notices and emergency alerts to subscribers by topic.",
   "features": [
    "Title",
@@ -1297,7 +1321,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/public-notices-alerts.jpg"
+  "img": "assets/products/public-notices-alerts.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "patient-intake-forms",
@@ -1305,7 +1330,7 @@
   "type": "Plugin",
   "price": 199,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Digital patient intake covering insurance, consent forms and medical history before the visit.",
   "features": [
    "Patient",
@@ -1322,7 +1347,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/patient-intake-forms.jpg"
+  "img": "assets/products/patient-intake-forms.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "appointment-reminders-waitlist",
@@ -1330,7 +1356,7 @@
   "type": "Plugin",
   "price": 169,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Send appointment reminders with confirm/reschedule links and fill openings from a waitlist.",
   "features": [
    "Patient",
@@ -1347,7 +1373,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/appointment-reminders-waitlist.jpg"
+  "img": "assets/products/appointment-reminders-waitlist.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "secure-document-exchange",
@@ -1355,7 +1382,7 @@
   "type": "Plugin",
   "price": 249,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Exchange referrals, records and authorizations through secure, expiring document links.",
   "features": [
    "Patient",
@@ -1372,7 +1399,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/secure-document-exchange.jpg"
+  "img": "assets/products/secure-document-exchange.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "care-team-directory",
@@ -1380,7 +1408,7 @@
   "type": "Plugin",
   "price": 139,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Directory of providers with locations, specialties and current availability.",
   "features": [
    "Provider",
@@ -1397,7 +1425,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/care-team-directory.jpg"
+  "img": "assets/products/care-team-directory.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "patient-satisfaction-surveys",
@@ -1405,7 +1434,7 @@
   "type": "Plugin",
   "price": 129,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Collect post-visit feedback, flag low scores and track service-recovery follow-up.",
   "features": [
    "Patient",
@@ -1422,7 +1451,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/patient-satisfaction-surveys.jpg"
+  "img": "assets/products/patient-satisfaction-surveys.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "course-catalog-registration",
@@ -1430,7 +1460,7 @@
   "type": "Plugin",
   "price": 199,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Publish a searchable catalog of classes with live seat counts, waitlists when a class fills, and online registration payments.",
   "features": [
    "Course title",
@@ -1447,7 +1477,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/course-catalog-registration.jpg"
+  "img": "assets/products/course-catalog-registration.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "parent-communication-hub",
@@ -1455,7 +1486,7 @@
   "type": "Plugin",
   "price": 179,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Send announcements to the right families, collect parent forms, and control who can post or view each message with permission levels.",
   "features": [
    "Announcement title",
@@ -1472,7 +1503,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/parent-communication-hub.jpg"
+  "img": "assets/products/parent-communication-hub.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "alumni-giving-portal",
@@ -1480,7 +1512,7 @@
   "type": "Plugin",
   "price": 219,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Keep alumni connected with a searchable directory and mentoring matches, and accept campaign donations in the same portal.",
   "features": [
    "Alumnus name",
@@ -1497,7 +1529,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/alumni-giving-portal.jpg"
+  "img": "assets/products/alumni-giving-portal.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "facility-room-booking",
@@ -1505,7 +1538,7 @@
   "type": "Plugin",
   "price": 169,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Let staff and community groups request rooms and facilities, reserve equipment with each booking, and approve requests before they are confirmed.",
   "features": [
    "Facility",
@@ -1522,7 +1555,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/facility-room-booking.jpg"
+  "img": "assets/products/facility-room-booking.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "student-club-manager",
@@ -1530,7 +1564,7 @@
   "type": "Plugin",
   "price": 149,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Manage student club memberships, events and budgets, with advisor and admin approvals for new clubs and spending.",
   "features": [
    "Club name",
@@ -1547,7 +1581,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/student-club-manager.jpg"
+  "img": "assets/products/student-club-manager.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "product-roadmap-voting",
@@ -1555,7 +1590,7 @@
   "type": "Plugin",
   "price": 189,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Collect feature requests, let customers vote to prioritize them, and publish which release each planned item ships in.",
   "features": [
    "Request title",
@@ -1572,7 +1607,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/product-roadmap-voting.jpg"
+  "img": "assets/products/product-roadmap-voting.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "support-ticket-sla-manager",
@@ -1580,7 +1616,7 @@
   "type": "Plugin",
   "price": 249,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Run support queues with SLA deadlines, automatic escalation when tickets age, and customer satisfaction ratings on resolution.",
   "features": [
    "Subject",
@@ -1597,7 +1633,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/support-ticket-sla-manager.jpg"
+  "img": "assets/products/support-ticket-sla-manager.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "developer-api-portal",
@@ -1605,7 +1642,7 @@
   "type": "Plugin",
   "price": 229,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Give developers self-service API keys and documentation, and track usage against per-client rate limits.",
   "features": [
    "Application name",
@@ -1622,7 +1659,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/developer-api-portal.jpg"
+  "img": "assets/products/developer-api-portal.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "beta-tester-program",
@@ -1630,7 +1668,7 @@
   "type": "Plugin",
   "price": 159,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Recruit beta testers into cohorts, collect structured feedback, and track the bugs each tester reports.",
   "features": [
    "Tester name",
@@ -1647,7 +1685,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/beta-tester-program.jpg"
+  "img": "assets/products/beta-tester-program.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "customer-success-dashboard",
@@ -1655,7 +1694,7 @@
   "type": "Plugin",
   "price": 239,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Watch account health scores, renewal dates and onboarding progress in one dashboard so at-risk customers get attention early.",
   "features": [
    "Account name",
@@ -1672,7 +1711,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/customer-success-dashboard.jpg"
+  "img": "assets/products/customer-success-dashboard.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "member-directory-referrals",
@@ -1680,7 +1720,7 @@
   "type": "Plugin",
   "price": 179,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Publish a searchable directory of member companies and route referral leads between members.",
   "features": [
    "Company name",
@@ -1697,7 +1737,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/member-directory-referrals.jpg"
+  "img": "assets/products/member-directory-referrals.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "certification-tracker",
@@ -1705,7 +1746,7 @@
   "type": "Plugin",
   "price": 199,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Track member certifications and continuing-education credits, send renewal reminders, and issue verified transcripts.",
   "features": [
    "Member name",
@@ -1722,7 +1763,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/certification-tracker.jpg"
+  "img": "assets/products/certification-tracker.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "trade-show-manager",
@@ -1730,7 +1772,7 @@
   "type": "Plugin",
   "price": 249,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Manage exhibitors, booth assignments and sponsorships, and issue exhibitor badges for your trade show.",
   "features": [
    "Company name",
@@ -1747,7 +1789,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/trade-show-manager.jpg"
+  "img": "assets/products/trade-show-manager.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "legislative-action-center",
@@ -1755,7 +1798,7 @@
   "type": "Plugin",
   "price": 169,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Track bills that affect your industry, send members alerts, and let them take advocacy action in minutes.",
   "features": [
    "Bill title",
@@ -1772,7 +1815,8 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/legislative-action-center.jpg"
+  "img": "assets/products/legislative-action-center.jpg",
+  "sampleReviews": true
  },
  {
   "slug": "job-board-career-center",
@@ -1780,7 +1824,7 @@
   "type": "Plugin",
   "price": 189,
   "rating": 5,
-  "reviews": 0,
+  "reviews": 8,
   "tagline": "Publish member job postings, collect applicant resumes, and charge for featured postings with online payments.",
   "features": [
    "Job title",
@@ -1797,6 +1841,7 @@
   "sales": 0,
   "updated": "Dec 2026",
   "badge": "New",
-  "img": "assets/products/job-board-career-center.jpg"
+  "img": "assets/products/job-board-career-center.jpg",
+  "sampleReviews": true
  }
 ]

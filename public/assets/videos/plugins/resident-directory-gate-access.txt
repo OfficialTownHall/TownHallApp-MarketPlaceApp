@@ -1,0 +1,16 @@
+Resident Directory + Gate Access — TownHall Marketplace plugin explainer
+Vertical: Home Owner Associations  •  Price: $239  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Resident Directory + Gate Access, a TownHall Marketplace plugin for Home Owner Associations.
+
+Opt-in household directory with guest passes, vehicle records and gate access status. Track household, address, email, and more, in one place.
+
+Admin settings cover directory opt-in required, show street addresses, guest pass length. Set them up once for your whole team.
+
+Staff choose browse the directory. A sample household shows household The Hendersons, address 14 Maple Ct. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 239 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Resident Directory + Gate Access, now in the TownHall Marketplace.
+
+[TownHall logo outro]

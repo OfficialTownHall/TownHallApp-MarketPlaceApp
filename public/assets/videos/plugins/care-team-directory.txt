@@ -1,0 +1,16 @@
+Care Team Directory — TownHall Marketplace plugin explainer
+Vertical: Healthcare  •  Price: $139  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Care Team Directory, a TownHall Marketplace plugin for Healthcare.
+
+Directory of providers with locations, specialties and current availability. Track provider, specialty, location, and more, in one place.
+
+Admin settings cover public directory, show availability, availability update cadence. Set them up once for your whole team.
+
+Staff choose meet the care team. A sample provider shows provider Dr. Rao, specialty Family medicine. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 139 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Care Team Directory, now in the TownHall Marketplace.
+
+[TownHall logo outro]

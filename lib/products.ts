@@ -20,16 +20,26 @@ export interface Product {
   updated: string;
   badge: string;
   img: string;
+  /** Admin-uploaded featured video URL/path; overrides the default explainer. */
+  featuredVideo?: string;
+  /** Optional poster for the featured video; defaults to the featured image. */
+  featuredVideoPoster?: string;
+  /** True when the listed reviews are temporary sample reviews, not customer reviews. */
+  sampleReviews?: boolean;
 }
 
 export interface Review {
   name: string;
   role: string;
   initials: string;
+  title?: string;
+  date?: string;
   rating: number;
   stars: string;
   text: string;
   meta: string;
+  sample?: boolean;
+  temporary?: boolean;
 }
 
 export interface ProductDetails {

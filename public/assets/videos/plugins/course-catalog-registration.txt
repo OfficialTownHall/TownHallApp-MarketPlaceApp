@@ -1,0 +1,16 @@
+Course Catalog + Registration — TownHall Marketplace plugin explainer
+Vertical: Education  •  Price: $199  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Course Catalog + Registration, a TownHall Marketplace plugin for Education.
+
+Publish a searchable catalog of classes with live seat counts, waitlists when a class fills, and online registration payments. Track course title, category, instructor, and more, in one place.
+
+Admin settings cover enable waitlists when classes fill, accept online registration payments, close registration (days before start). Set them up once for your whole team.
+
+Staff choose register for a class. A sample course shows course title Introduction to Robotics, category Career. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 199 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Course Catalog + Registration, now in the TownHall Marketplace.
+
+[TownHall logo outro]

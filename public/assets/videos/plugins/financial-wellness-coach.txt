@@ -1,0 +1,16 @@
+Financial Wellness Coach — TownHall Marketplace plugin explainer
+Vertical: Credit Unions  •  Price: $179  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Financial Wellness Coach, a TownHall Marketplace plugin for Credit Unions.
+
+Help members set savings goals, build budgets and track financial wellness progress. Track member name, financial goal, target amount, and more, in one place.
+
+Admin settings cover monthly coach check-in, emergency fund target (months), show progress bar to member. Set them up once for your whole team.
+
+Staff choose start wellness coaching. A sample wellness plan shows member name Elena Rossi, financial goal Emergency fund. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 179 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Financial Wellness Coach, now in the TownHall Marketplace.
+
+[TownHall logo outro]

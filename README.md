@@ -28,9 +28,17 @@ Requires Node.js 18.18+.
 - `/shop` — full catalog with search / vertical / type filters and sorting;
   selecting a vertical puts its name in the page title
   (e.g. `/shop?vertical=healthcare`, `/shop?q=donor`, `/shop?type=Plugin`)
-- `/products/<slug>` — 72 statically generated product detail pages
-  (3 templates + 3 plugins per vertical) with white breadcrumbs, reviews
-  slider (arrows, dots, auto-scroll), and Related Products
+- `/products/<slug>` — 72 product detail pages (27 templates + the exact
+  45 plugins) with white breadcrumbs and Related Products. Each plugin
+  page has a play button on its featured image opening the explainer
+  video modal (`/assets/videos/plugins/<slug>.mp4` + `.vtt` captions +
+  `.txt` transcript; TownHall dl-head header, Full screen left of Close),
+  a rotating temporary-sample-review carousel at the bottom (3 cards
+  desktop / 1 phone, 3.5s auto-rotate, arrows/dots, pause on
+  hover/focus/touch, reduced-motion respected), and a Write a Review
+  modal whose submissions wait PENDING in the admin Reviews queue.
+  Template pages keep the reviews slider and plain featured image unless
+  an admin uploads a featured video for them.
 - `/cart` — shopping cart (browser-local, `localStorage`);
   discount code `TOWNHALL10` takes 10% off
 - `/checkout` — checkout. Without `DATABASE_URL` it is a labelled **demo
@@ -45,8 +53,10 @@ Requires Node.js 18.18+.
 - `/account/documentation` (also `/documentation`) — purchase/install
   documentation with the How It Works / Install Template / Install Plugin
   tutorial videos (narration, captions, poster, transcript). Linked as
-  **Documentation** from the client panel and **Documentation Admin**
-  (with icon) from the admin navigation.
+  **Documentation** from the client panel and **Documentation**
+  (with icon) from the admin left navigation. It mixes the How
+  Marketplace Works guide, purchase/install + API tutorial videos, and
+  an index of the 45 plugin explainer videos.
 - `/seller` — template & plugin seller sign-up (70% revenue share, how
   selling works, application form; demo — saves in the browser only)
 
@@ -100,7 +110,7 @@ npm run db:seed
 npm run build && npm start
 ```
 
-Admin panel: `/admin` (TownHall-blue sidebar; Overview/Reports with Total Money graph (Statistic/Timeframe/Graph dropdowns), print + XLS, Templates, Plugins, Vertical Categories, Licenses, Orders, Cart Settings, Stripe, Tax, Users/Designers/Developers/Sellers, Listing settings (including Top Picks Count — how many products the client-side Top Picks section lists, in rows of 3)/General settings). Product editor covers title/description/about, featured image upload/URL, vertical, author, price/discount, version/upgrade/last-updated, 30-day guarantee, staff pick, what's-included checkboxes, requirements, gallery, FAQ, installation and documentation, plus an **Admin Download — no purchase / API key** button on every template/plugin row and in each editor (admin-authenticated `/api/admin/download/<slug>`; redirects to the optional Package Download URL, or generates a ZIP package with manifest/README/installation/documentation/license when no package URL is set; never linked from the storefront; `downloadUrl` is stored in MySQL via migration `0003_product_download_url`). Reviews support approval/rejection.
+Admin panel: `/admin` (TownHall-blue sidebar; Overview/Reports with Total Money graph (Statistic/Timeframe/Graph dropdowns), print + XLS, Templates, Plugins, Vertical Categories, Licenses, Orders, Cart Settings, Stripe, Tax, Users/Designers/Developers/Sellers, Listing settings (including Top Picks Count — how many products the client-side Top Picks section lists, in rows of 3)/General settings). Product editor covers title/description/about, featured image upload/URL, featured video upload/URL with optional poster (MP4/WebM, ≤100 MB, ≤10 minutes; preview, replace, remove — an uploaded video overrides the default plugin explainer on the product page, removing it restores the default; files are stored in `MARKETPLACE_UPLOAD_DIR` or `public/uploads/videos` and served with Range support at `/api/uploads/videos/<file>`, URL saved in MySQL via migration `0006_featured_video_sample_reviews`; in demo/static admin the video is saved in that browser only, ≤4 MB), vertical, author, price/discount, version/upgrade/last-updated, 30-day guarantee, staff pick, what's-included checkboxes, requirements, gallery, FAQ, installation and documentation, plus an **Admin Download — no purchase / API key** button on every template/plugin row and in each editor (admin-authenticated `/api/admin/download/<slug>`; redirects to the optional Package Download URL, or generates a ZIP package with manifest/README/installation/documentation/license when no package URL is set; never linked from the storefront; `downloadUrl` is stored in MySQL via migration `0003_product_download_url`). Reviews support approval/rejection; the 45 plugins each carry 8 temporary 5-star sample reviews (360 total, `isSample` in MySQL, flagged sample/temporary in catalog/admin data and labelled "temporary sample reviews" on cards, product pages and admin — never presented as customer reviews) until genuine reviews replace them, and Write-a-Review submissions arrive PENDING in the same queue.
 
 Without `DATABASE_URL`/`ADMIN_PASSWORD`, `/admin` runs in clearly-labelled browser demo mode with the same seeded demo data (changes saved in localStorage). With MySQL configured, admin changes persist via Prisma. Stripe: Admin → Commerce → Stripe Configuration has Enable Stripe Checkout, Test/Live mode, publishable key, server secret/webhook status (values hidden), and a Test Connection button that verifies `STRIPE_SECRET_KEY` against the Stripe Balance API. Secrets stay in server env vars only; checkout sessions are created at `/api/checkout/stripe` when the key is set and Stripe is enabled (mode must match the key), otherwise demo checkout remains.
 

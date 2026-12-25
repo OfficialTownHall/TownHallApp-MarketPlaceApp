@@ -1,0 +1,16 @@
+Developer API Portal — TownHall Marketplace plugin explainer
+Vertical: Technology  •  Price: $229  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Developer API Portal, a TownHall Marketplace plugin for Technology.
+
+Give developers self-service API keys and documentation, and track usage against per-client rate limits. Track application name, developer email, api key (masked), and more, in one place.
+
+Admin settings cover default rate limit (requests/min), require approval before issuing keys, show public api documentation. Set them up once for your whole team.
+
+Staff choose request api access. A sample api client shows application name Inventory Sync, developer email dev@northwind.example. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 229 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Developer API Portal, now in the TownHall Marketplace.
+
+[TownHall logo outro]

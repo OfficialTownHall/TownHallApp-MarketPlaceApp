@@ -1,0 +1,16 @@
+Parent Communication Hub — TownHall Marketplace plugin explainer
+Vertical: Education  •  Price: $179  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Parent Communication Hub, a TownHall Marketplace plugin for Education.
+
+Send announcements to the right families, collect parent forms, and control who can post or view each message with permission levels. Track announcement title, audience, channel, and more, in one place.
+
+Admin settings cover allow parents to submit forms, require admin approval before sending, default permission level. Set them up once for your whole team.
+
+Staff choose submit a parent form. A sample announcement shows announcement title Winter concert details and ticket form, audience All parents. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 179 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Parent Communication Hub, now in the TownHall Marketplace.
+
+[TownHall logo outro]

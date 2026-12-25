@@ -1,0 +1,16 @@
+Member Onboarding — TownHall Marketplace plugin explainer
+Vertical: Credit Unions  •  Price: $229  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Member Onboarding, a TownHall Marketplace plugin for Credit Unions.
+
+Guide new members through account opening, identity checks, funding and welcome steps. Track member name, email, account type, and more, in one place.
+
+Admin settings cover minimum opening deposit, send welcome email series, require id upload, follow-up if incomplete. Set them up once for your whole team.
+
+Staff choose start member onboarding. A sample new member shows member name Elena Rossi, email elena@example.com. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 229 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Member Onboarding, now in the TownHall Marketplace.
+
+[TownHall logo outro]

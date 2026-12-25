@@ -1,0 +1,16 @@
+Dues + Assessments — TownHall Marketplace plugin explainer
+Vertical: Home Owner Associations  •  Price: $229  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Dues + Assessments, a TownHall Marketplace plugin for Home Owner Associations.
+
+Invoice HOA dues and special assessments with autopay, late fees and per-home ledgers. Track household, address, charge type, and more, in one place.
+
+Admin settings cover monthly dues, late fee, offer autopay. Set them up once for your whole team.
+
+Staff choose view my ledger. A sample ledger entry shows household The Hendersons, address 14 Maple Ct. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 229 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Dues + Assessments, now in the TownHall Marketplace.
+
+[TownHall logo outro]

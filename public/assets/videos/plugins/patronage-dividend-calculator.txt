@@ -1,0 +1,16 @@
+Patronage Dividend Calculator — TownHall Marketplace plugin explainer
+Vertical: Cooperatives  •  Price: $179  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Patronage Dividend Calculator, a TownHall Marketplace plugin for Cooperatives.
+
+Allocate distributable surplus to members in proportion to their qualifying usage and purchases. Track member name, member number, qualifying usage / purchases, and more, in one place.
+
+Admin settings cover distributable surplus, cash payout, minimum payout, show dividend on member profile. Set them up once for your whole team.
+
+Staff choose calculate dividends. A sample dividend run shows member name Ada Alvarez, member number C-1042. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 179 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Patronage Dividend Calculator, now in the TownHall Marketplace.
+
+[TownHall logo outro]

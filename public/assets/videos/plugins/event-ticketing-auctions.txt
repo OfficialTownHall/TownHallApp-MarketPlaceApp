@@ -1,0 +1,16 @@
+Event Ticketing + Auctions — TownHall Marketplace plugin explainer
+Vertical: Non-Profits  •  Price: $249  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Event Ticketing + Auctions, a TownHall Marketplace plugin for Non-Profits.
+
+Sell event tickets and run silent auctions with bidding, winners and payment tracking. Track event / item title, type, event date, and more, in one place.
+
+Admin settings cover minimum bid increment, allow guest checkout, email auction winners, early-bird discount. Set them up once for your whole team.
+
+Staff choose tickets & auctions. A sample event / auction item shows event / item title Annual Gala Dinner, type Event ticket. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 249 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Event Ticketing + Auctions, now in the TownHall Marketplace.
+
+[TownHall logo outro]

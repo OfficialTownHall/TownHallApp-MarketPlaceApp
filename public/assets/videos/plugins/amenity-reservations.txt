@@ -1,0 +1,16 @@
+Amenity Reservations — TownHall Marketplace plugin explainer
+Vertical: Home Owner Associations  •  Price: $149  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Amenity Reservations, a TownHall Marketplace plugin for Home Owner Associations.
+
+Reserve clubhouse, pool and courts with guest counts, fees, deposits and payments. Track resident, amenity, date, and more, in one place.
+
+Admin settings cover refundable deposit, max guests, book up to (days ahead). Set them up once for your whole team.
+
+Staff choose reserve an amenity. A sample reservation shows resident The Hendersons, amenity Clubhouse. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 149 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Amenity Reservations, now in the TownHall Marketplace.
+
+[TownHall logo outro]

@@ -1,0 +1,16 @@
+Fraud Alert Center — TownHall Marketplace plugin explainer
+Vertical: Credit Unions  •  Price: $259  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Fraud Alert Center, a TownHall Marketplace plugin for Credit Unions.
+
+Publish fraud alerts, let members report suspicious activity and track case resolution. Track alert / case title, type, severity, and more, in one place.
+
+Admin settings cover email active alerts to all members, allow members to report fraud, show card freeze instructions. Set them up once for your whole team.
+
+Staff choose open fraud alert center. A sample fraud alert / case shows alert / case title Text-message phishing scam, type Phishing. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 259 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Fraud Alert Center, now in the TownHall Marketplace.
+
+[TownHall logo outro]

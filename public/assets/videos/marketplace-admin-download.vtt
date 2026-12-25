@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.500
+Admin Download: Template & Plugin Packages. Download any package from Marketplace Admin — no purchase, no API key.
+
+00:00:03.500 --> 00:00:08.500
+Where it is. In Marketplace Admin, open Templates or Plugins. Every product row — and every product editor — has an Admin Download button.
+
+00:00:08.500 --> 00:00:13.500
+What it downloads. Admin Download gives you the template or plugin package ZIP on its own, from the Package Download URL when one is set, or generated from the editor.
+
+00:00:13.500 --> 00:00:18.500
+No order, no key. No order is created and no API key is issued or included in the ZIP. There is never an API-KEY.txt inside the package.
+
+00:00:18.500 --> 00:00:23.500
+Customers still buy. Customers buy through checkout to get their API key on screen and in My Downloads, then upload the ZIP in their TownHall admin and Activate.
+
+00:00:23.500 --> 00:00:28.500
+Admin only. Admin Download is never offered on the storefront or product pages. It is for the signed-in Marketplace admin only.

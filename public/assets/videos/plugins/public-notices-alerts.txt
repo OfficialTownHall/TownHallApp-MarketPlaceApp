@@ -1,0 +1,16 @@
+Public Notices + Alerts — TownHall Marketplace plugin explainer
+Vertical: Local Governments  •  Price: $159  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Public Notices + Alerts, a TownHall Marketplace plugin for Local Governments.
+
+Publish public hearing notices and emergency alerts to subscribers by topic. Track title, notice type, publish date, and more, in one place.
+
+Admin settings cover emergency alert channel, topic subscriptions, keep notices posted. Set them up once for your whole team.
+
+Staff choose subscribe to alerts. A sample notice shows title Public hearing: 2027 zoning map update, notice type Public hearing. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 159 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Public Notices + Alerts, now in the TownHall Marketplace.
+
+[TownHall logo outro]

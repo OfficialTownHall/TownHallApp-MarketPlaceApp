@@ -1,0 +1,16 @@
+Member Benefits Portal — TownHall Marketplace plugin explainer
+Vertical: Cooperatives  •  Price: $159  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Member Benefits Portal, a TownHall Marketplace plugin for Cooperatives.
+
+Publish member discounts and services with clear eligibility rules and redemption details. Track benefit name, partner / provider, discount / offer, and more, in one place.
+
+Admin settings cover show eligibility check, require membership number to redeem, expiry alert. Set them up once for your whole team.
+
+Staff choose browse member benefits. A sample member benefit shows benefit name Local Hardware Discount, partner / provider Riverside Hardware. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 159 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Member Benefits Portal, now in the TownHall Marketplace.
+
+[TownHall logo outro]

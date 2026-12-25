@@ -1,0 +1,16 @@
+Board Election Manager — TownHall Marketplace plugin explainer
+Vertical: Cooperatives  •  Price: $269  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Board Election Manager, a TownHall Marketplace plugin for Cooperatives.
+
+Run board elections end to end: nominations, candidate statements, ballots and certified results. Track election title, seats open, nomination deadline, and more, in one place.
+
+Admin settings cover quorum, allow proxy votes, require candidate statement, publish certified results. Set them up once for your whole team.
+
+Staff choose manage board election. A sample election shows election title 2027 Board Election, seats open 3. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 269 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Board Election Manager, now in the TownHall Marketplace.
+
+[TownHall logo outro]

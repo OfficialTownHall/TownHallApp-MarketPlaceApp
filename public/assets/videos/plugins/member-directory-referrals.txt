@@ -1,0 +1,16 @@
+Member Directory + Referrals — TownHall Marketplace plugin explainer
+Vertical: Trade Associations  •  Price: $179  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Member Directory + Referrals, a TownHall Marketplace plugin for Trade Associations.
+
+Publish a searchable directory of member companies and route referral leads between members. Track company name, category, contact name, and more, in one place.
+
+Admin settings cover make directory searchable by category and area, allow members to send referrals, verify companies before listing. Set them up once for your whole team.
+
+Staff choose send a referral. A sample member company shows company name Summit Steel Fabrication, category Manufacturing. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 179 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Member Directory + Referrals, now in the TownHall Marketplace.
+
+[TownHall logo outro]

@@ -1,0 +1,16 @@
+Violation Tracker — TownHall Marketplace plugin explainer
+Vertical: Home Owner Associations  •  Price: $209  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Violation Tracker, a TownHall Marketplace plugin for Home Owner Associations.
+
+Track covenant violations with photo evidence, notices, hearings and cure deadlines. Track address, violation type, notice date, and more, in one place.
+
+Admin settings cover standard cure period, fine after cure period, require photo evidence. Set them up once for your whole team.
+
+Staff choose track compliance. A sample violation case shows address 22 Oak Dr, violation type Parking. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 209 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Violation Tracker, now in the TownHall Marketplace.
+
+[TownHall logo outro]

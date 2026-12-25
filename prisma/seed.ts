@@ -23,13 +23,14 @@ async function main(){
    type:p.type==="Template"?ProductType.TEMPLATE:ProductType.PLUGIN,featuredImage:p.img,priceCents:p.price*100,listPriceCents:d.listPrice*100,
    discountPercent:d.savePct,rating:p.rating,reviewCount:p.reviews,sales:p.sales,version:p.version,upgradeVersion:p.version,
    moneyBackGuarantee:true,guaranteeDays:30,staffPick:["Bestseller","Staff Pick"].includes(p.badge),badge:p.badge,
+   featuredVideo:p.featuredVideo||null,featuredVideoPoster:p.featuredVideoPoster||null,
    included:p.features,requirements:"TownHall app (current release) on your own domain. No code changes required.",
    installation:`1. Copy the API key shown on screen at checkout (or copy it again from Marketplace → My Downloads).\n2. Download the ${p.name} package ZIP on its own from My Downloads.\n3. In the TownHall installed on your own domain, open Admin → ${p.type==="Template"?"TEMPLATES":"PLUGINS"} and choose Upload.\n4. Upload the package ZIP, paste in your API key, and choose Activate. TownHall verifies the key with the Marketplace before turning it on.`,
    documentation:`Configure ${p.name} from Admin → Marketplace → ${p.name}. Settings include branding, visibility, permissions and update notifications. Keep a backup before upgrading.`,
    primaryColor:p.primary,accentColor:p.accent,categoryId:cats.get(p.vertical).id,authorId:authors.get(p.author).id}});
   await db.galleryImage.deleteMany({where:{productId:product.id}}); await db.galleryImage.createMany({data:galleryFor(p).map((url,i)=>({productId:product.id,url,alt:`${p.name} screenshot ${i+1}`,sortOrder:i}))});
   await db.faq.deleteMany({where:{productId:product.id}}); await db.faq.createMany({data:faqsFor(p).map((f,i)=>({productId:product.id,...f,sortOrder:i}))});
-  if(await db.review.count({where:{productId:product.id}})===0) await db.review.createMany({data:d.reviews.map((r:any,i:number)=>({productId:product.id,reviewerName:r.name,reviewerRole:r.role,rating:r.rating,body:r.text,status:i===7?ReviewStatus.PENDING:ReviewStatus.APPROVED}))});
+  if(await db.review.count({where:{productId:product.id}})===0) await db.review.createMany({data:d.reviews.map((r:any,i:number)=>({productId:product.id,reviewerName:r.name,reviewerRole:r.role,rating:r.rating,body:r.text,createdAt:r.date?new Date(r.date):undefined,isSample:!!r.sample,status:r.sample?ReviewStatus.APPROVED:i===7?ReviewStatus.PENDING:ReviewStatus.APPROVED}))});
  }
  await db.product.updateMany({where:{slug:{notIn:(products as any[]).map(p=>p.slug)}},data:{status:"ARCHIVED"}});
  const settings:Record<string,any>={

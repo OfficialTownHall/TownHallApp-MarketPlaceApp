@@ -1,0 +1,16 @@
+311 Service Requests — TownHall Marketplace plugin explainer
+Vertical: Local Governments  •  Price: $219  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet 311 Service Requests, a TownHall Marketplace plugin for Local Governments.
+
+Resident 311 intake for potholes, streetlights and trash, routed to work orders. Track resident, category, location, and more, in one place.
+
+Admin settings cover resolution target, photo uploads, public request map. Set them up once for your whole team.
+
+Staff choose report an issue. A sample service request shows resident M. Alvarez, category Pothole. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 219 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. 311 Service Requests, now in the TownHall Marketplace.
+
+[TownHall logo outro]

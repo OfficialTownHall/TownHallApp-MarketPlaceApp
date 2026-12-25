@@ -1,0 +1,16 @@
+Branch Appointment Scheduler — TownHall Marketplace plugin explainer
+Vertical: Credit Unions  •  Price: $149  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Branch Appointment Scheduler, a TownHall Marketplace plugin for Credit Unions.
+
+Let members book branch appointments for accounts, loans and notary services. Track member name, service, branch, and more, in one place.
+
+Admin settings cover appointment length (minutes), reminder before appointment (hours), allow online booking, book up to (days ahead). Set them up once for your whole team.
+
+Staff choose book a branch appointment. A sample appointment shows member name David Kim, service Loan consultation. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 149 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Branch Appointment Scheduler, now in the TownHall Marketplace.
+
+[TownHall logo outro]

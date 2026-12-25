@@ -1,0 +1,16 @@
+Impact Dashboard — TownHall Marketplace plugin explainer
+Vertical: Non-Profits  •  Price: $189  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Impact Dashboard, a TownHall Marketplace plugin for Non-Profits.
+
+Publish program outcomes and key metrics so supporters can see measurable impact. Track metric name, program, current value, and more, in one place.
+
+Admin settings cover show public dashboard, update frequency, show progress toward goal. Set them up once for your whole team.
+
+Staff choose view impact dashboard. A sample impact metric shows metric name Meals served, program Food Pantry. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 189 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Impact Dashboard, now in the TownHall Marketplace.
+
+[TownHall logo outro]

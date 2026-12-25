@@ -1,0 +1,16 @@
+Volunteer Scheduler — TownHall Marketplace plugin explainer
+Vertical: Non-Profits  •  Price: $169  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Volunteer Scheduler, a TownHall Marketplace plugin for Non-Profits.
+
+Recruit volunteers, schedule shifts, send reminders and log hours served. Track volunteer name, role, shift date, and more, in one place.
+
+Admin settings cover reminder before shift (hours), allow public self sign-up, max shifts per volunteer / week, require background check. Set them up once for your whole team.
+
+Staff choose schedule volunteers. A sample volunteer shift shows volunteer name Grace Liu, role Food Pantry Greeter. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 169 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Volunteer Scheduler, now in the TownHall Marketplace.
+
+[TownHall logo outro]

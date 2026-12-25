@@ -1,0 +1,16 @@
+Legislative Action Center — TownHall Marketplace plugin explainer
+Vertical: Trade Associations  •  Price: $169  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Legislative Action Center, a TownHall Marketplace plugin for Trade Associations.
+
+Track bills that affect your industry, send members alerts, and let them take advocacy action in minutes. Track bill title, bill number, association position, and more, in one place.
+
+Admin settings cover email members when a new alert posts, let members message legislators, enable legislator lookup by zip. Set them up once for your whole team.
+
+Staff choose take action. A sample bill alert shows bill title Workforce Training Tax Credit, bill number HB 214. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 169 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Legislative Action Center, now in the TownHall Marketplace.
+
+[TownHall logo outro]

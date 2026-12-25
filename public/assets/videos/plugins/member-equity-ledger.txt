@@ -1,0 +1,16 @@
+Member Equity Ledger — TownHall Marketplace plugin explainer
+Vertical: Cooperatives  •  Price: $249  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Member Equity Ledger, a TownHall Marketplace plugin for Cooperatives.
+
+Track member shares, patronage equity, retains and equity refunds in one auditable ledger. Track member name, member number, shares held, and more, in one place.
+
+Admin settings cover share value, equity refund cycle, members can view own equity, refund notice. Set them up once for your whole team.
+
+Staff choose open equity ledger. A sample equity account shows member name Ada Alvarez, member number C-1042. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 249 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Member Equity Ledger, now in the TownHall Marketplace.
+
+[TownHall logo outro]

@@ -1,0 +1,16 @@
+Appointment Reminders + Waitlist — TownHall Marketplace plugin explainer
+Vertical: Healthcare  •  Price: $169  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Appointment Reminders + Waitlist, a TownHall Marketplace plugin for Healthcare.
+
+Send appointment reminders with confirm/reschedule links and fill openings from a waitlist. Track patient, provider, date, and more, in one place.
+
+Admin settings cover remind (days before), sms reminders, auto-offer openings to waitlist. Set them up once for your whole team.
+
+Staff choose manage reminders. A sample appointment shows patient Patient A-1042, provider Dr. Rao. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 169 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Appointment Reminders + Waitlist, now in the TownHall Marketplace.
+
+[TownHall logo outro]

@@ -1,0 +1,16 @@
+Beta Tester Program — TownHall Marketplace plugin explainer
+Vertical: Technology  •  Price: $159  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Beta Tester Program, a TownHall Marketplace plugin for Technology.
+
+Recruit beta testers into cohorts, collect structured feedback, and track the bugs each tester reports. Track tester name, email, cohort, and more, in one place.
+
+Admin settings cover maximum testers per cohort, require nda before access, enable in-program bug report form. Set them up once for your whole team.
+
+Staff choose apply to join the beta. A sample beta tester shows tester name Alex Morgan, email alex@example.com. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 159 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Beta Tester Program, now in the TownHall Marketplace.
+
+[TownHall logo outro]

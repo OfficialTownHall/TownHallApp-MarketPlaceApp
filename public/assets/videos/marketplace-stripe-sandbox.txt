@@ -1,0 +1,11 @@
+Stripe Test / Sandbox Mode. Test purchases end to end with no real order or charge.
+
+Turn it on. In Marketplace Admin, open Commerce, then Stripe Configuration. Enable Stripe Checkout and turn on Stripe Test / Sandbox mode.
+
+Secrets stay on the server. Secret and webhook keys live only in server environment variables — never in the database, browser, ZIP or admin form. The admin shows configured status only.
+
+Test checkout. Checkout shows a TEST / SANDBOX banner. Pay with the Stripe test card 4242 4242 4242 4242, any future expiry and any CVC.
+
+TEST keys. The confirmation, order, API key and My Downloads entry are all marked TEST. Test orders are excluded from revenue and do not increment sales.
+
+Go live. Turn sandbox off only when live keys are set on the host. Use Test Connection in Stripe Configuration to verify the server key first.

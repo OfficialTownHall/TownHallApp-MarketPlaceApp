@@ -1,0 +1,16 @@
+Patient Intake Forms — TownHall Marketplace plugin explainer
+Vertical: Healthcare  •  Price: $199  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Patient Intake Forms, a TownHall Marketplace plugin for Healthcare.
+
+Digital patient intake covering insurance, consent forms and medical history before the visit. Track patient, email, reason for visit, and more, in one place.
+
+Admin settings cover require insurance card upload, consent required before visit, send intake (days before visit). Set them up once for your whole team.
+
+Staff choose complete intake forms. A sample intake form shows patient Patient A-1042, email a1042@example.org. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 199 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Patient Intake Forms, now in the TownHall Marketplace.
+
+[TownHall logo outro]

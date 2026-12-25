@@ -1,0 +1,16 @@
+Job Board + Career Center — TownHall Marketplace plugin explainer
+Vertical: Trade Associations  •  Price: $189  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Job Board + Career Center, a TownHall Marketplace plugin for Trade Associations.
+
+Publish member job postings, collect applicant resumes, and charge for featured postings with online payments. Track job title, company, location, and more, in one place.
+
+Admin settings cover default posting fee, posting runs for, allow applicants to upload resumes. Set them up once for your whole team.
+
+Staff choose post a job. A sample job posting shows job title Plant Operations Manager, company Summit Steel Fabrication. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 189 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Job Board + Career Center, now in the TownHall Marketplace.
+
+[TownHall logo outro]

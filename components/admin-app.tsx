@@ -1,6 +1,8 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import { downloadProductPackage } from "@/lib/product-download";
+import { demoAdminData } from "@/lib/admin-data";
+import { FEATURED_VIDEO_DEMO_MAX_BYTES, FEATURED_VIDEO_MAX_BYTES, FEATURED_VIDEO_MAX_DURATION_SECONDS, featuredVideoTypeError, formatBytes } from "@/lib/featured-video";
 type Any=any;
 const money=(n:number)=>"$"+Number(n||0).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
 const nav:[string,[string,string][]][]=[
@@ -8,7 +10,7 @@ const nav:[string,[string,string][]][]=[
  ["TEMPLATES",[["templates","All Templates"],["add-template","Add Template"],["template-reviews","Template Reviews"]]],
  ["PLUGINS",[["plugins","All Plugins"],["add-plugin","Add Plugin"],["plugin-reviews","Plugin Reviews"]]],
  ["CATALOG",[["categories","Vertical Categories"],["licenses","Product Licenses"]]],
- ["COMMERCE",[["orders","Orders"],["purchases","Purchases & API Keys"],["customers","Customers"],["coupons","Coupons"],["payouts","Seller Payouts"],["cart-settings","Shopping Cart Settings"],["stripe","Stripe Configuration"],["tax","Tax Options"],["documentation-admin","Documentation Admin"]]],
+ ["COMMERCE",[["orders","Orders"],["purchases","Purchases & API Keys"],["customers","Customers"],["coupons","Coupons"],["payouts","Seller Payouts"],["cart-settings","Shopping Cart Settings"],["stripe","Stripe Configuration"],["tax","Tax Options"],["documentation-admin","Documentation"]]],
  ["PEOPLE",[["users","User Management"],["designers","Designers"],["developers","Developers"],["sellers","Sellers"]]],
  ["SYSTEM",[["listing","Product Listing Settings"],["security-api","Security & API"],["audit-logs","Audit Logs"],["general","General Settings"]]]];
 const icons:Record<string,string[]>={
@@ -41,20 +43,51 @@ export default function AdminApp(){
  const [data,setData]=useState<Any>(null),[view,setView]=useState("overview"),[msg,setMsg]=useState(""),[login,setLogin]=useState(false),[pw,setPw]=useState(""),[editing,setEditing]=useState<Any>(null),[query,setQuery]=useState(""),[collapsed,setCollapsed]=useState(false),[userMenu,setUserMenu]=useState(false);
  useEffect(()=>{setCollapsed(localStorage.getItem("mkt-admin-collapsed")==="1");},[]);
  function toggleCollapsed(){setCollapsed(c=>{localStorage.setItem("mkt-admin-collapsed",c?"0":"1");return !c;});}
- async function load(){const r=await fetch("/api/admin/bootstrap");if(r.status===401){setLogin(true);return;}const d=await r.json();const saved=localStorage.getItem("mkt-admin-demo");const raw=d.mode==="mysql"||!saved?d:JSON.parse(saved);raw.settings={...raw.settings,listing:{productsPerPage:12,topPicksCount:6,relatedCount:3,reviewsPerProduct:8,requireReviewApproval:true,...(raw.settings?.listing||{})}};setData(raw);}
+ async function load(){
+  let d:Any=null;
+  try{const r=await fetch("/api/admin/bootstrap");if(r.status===401){setLogin(true);return;}d=await r.json();if(!d||!Array.isArray(d.products))throw new Error("no admin API");}
+  catch{d={...demoAdminData(),mode:"demo"};setMsg("Static/demo admin — changes save in this browser only. Configure DATABASE_URL and ADMIN_PASSWORD on the Next.js host for MySQL persistence.");}
+  const saved=localStorage.getItem("mkt-admin-demo");
+  const raw=d.mode==="mysql"||!saved?d:JSON.parse(saved);
+  // Reconcile browser-demo data saved before featured videos / temporary
+  // sample reviews existed, without overwriting admin edits.
+  if(raw.mode!=="mysql"){
+   const fresh:any=demoAdminData();
+   const freshBySlug=new Map<string,Any>(fresh.products.map((x:Any)=>[x.slug,x]));
+   raw.products=(raw.products||[]).map((x:Any)=>{const f=freshBySlug.get(x.slug);if(!f)return{featuredVideo:"",featuredVideoPoster:"",sampleReviews:false,...x};
+    return{...x,featuredVideo:x.featuredVideo??"",featuredVideoPoster:x.featuredVideoPoster??"",sampleReviews:x.sampleReviews??f.sampleReviews,reviewCount:x.sampleReviews||f.sampleReviews?(x.reviewCount||f.reviewCount):x.reviewCount,rating:f.sampleReviews&&!x.reviewCount?f.rating:x.rating};});
+   const haveReviews=new Set((raw.reviews||[]).map((r:Any)=>r.productSlug));
+   raw.reviews=[...(raw.reviews||[]),...fresh.reviews.filter((r:Any)=>r.sample&&!haveReviews.has(r.productSlug))];
+   try{const pending=JSON.parse(localStorage.getItem("mkt-pending-reviews")||"[]");
+    const ids=new Set(raw.reviews.map((r:Any)=>String(r.id)));
+    raw.reviews=[...pending.filter((r:Any)=>!ids.has(String(r.id))),...raw.reviews];}catch{}
+  }
+  raw.settings={...raw.settings,listing:{productsPerPage:12,topPicksCount:6,relatedCount:3,reviewsPerProduct:8,requireReviewApproval:true,...(raw.settings?.listing||{})}};
+  setData(raw);
+ }
  useEffect(()=>{load();},[]);
- async function persist(next:Any,action?:Any){setData(next);if(next.mode!=="mysql")localStorage.setItem("mkt-admin-demo",JSON.stringify(next));if(action){const r=await fetch("/api/admin/action",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(action)});const d=await r.json().catch(()=>({}));setMsg(d.note||(r.ok?"Saved.":d.error||"Save failed"));}else setMsg("Saved.");}
+ async function persist(next:Any,action?:Any){
+  setData(next);
+  if(next.mode!=="mysql"){
+   try{localStorage.setItem("mkt-admin-demo",JSON.stringify(next));}
+   catch{setMsg("Browser storage is full — this demo change could not be saved in this browser. Remove a large uploaded featured video or use the MySQL Marketplace.");return;}
+  }
+  if(action){
+   try{const r=await fetch("/api/admin/action",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(action)});const d=await r.json().catch(()=>({}));setMsg(d.note||(r.ok?"Saved.":d.error||"Save failed"));}
+   catch{setMsg("Saved in this browser demo. Configure DATABASE_URL for MySQL persistence.");}
+  }else setMsg("Saved.");
+ }
  if(login)return <main className="admin-login"><form onSubmit={async e=>{e.preventDefault();const r=await fetch("/api/admin/login",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"login",password:String(new FormData(e.currentTarget).get("password")||pw)})});if(r.ok){setLogin(false);load();}else setMsg("Invalid password");}}><img src="/assets/app-logo.svg" alt="TownHall"/><h1>Marketplace Admin</h1><label>Admin password<input name="password" autoComplete="current-password" type="password" value={pw} onChange={e=>setPw(e.target.value)} required/></label><button>Sign in</button><p>{msg}</p></form></main>;
  if(!data)return <main className="admin-shell"><p style={{padding:40}}>Loading Marketplace admin…</p></main>;
  const templates=data.products.filter((p:Any)=>p.type==="Template"),plugins=data.products.filter((p:Any)=>p.type==="Plugin");
  const revenue=data.orders.filter((o:Any)=>(o.mode||"LIVE")==="LIVE"&&["PAID","FULFILLED"].includes(o.status)).reduce((a:number,o:Any)=>a+o.total,0),pending=data.reviews.filter((r:Any)=>r.status==="PENDING").length;
  const title=nav.flatMap(x=>x[1]).find(x=>x[0]===view)?.[1]||"Overview";
- const blank=(type:string)=>({slug:"",title:"",description:"",about:"",type,status:"DRAFT",featuredImage:"assets/marketplace-hero.jpg",price:49,listPrice:79,discountPercent:0,category:data.categories[0].slug,categoryName:data.categories[0].name,author:"TownHall Studio",version:"1.0.0",upgradeVersion:"1.0.0",lastUpdated:new Date().toISOString().slice(0,10),sales:0,rating:5,reviewCount:0,moneyBackGuarantee:true,guaranteeDays:30,staffPick:false,badge:"",license:"Single site",included:[""],requirements:"TownHall app (current release).",installation:"",documentation:"",gallery:["assets/marketplace-hero.jpg"],faqs:[{q:"",a:""}],downloadUrl:""});
+ const blank=(type:string)=>({slug:"",title:"",description:"",about:"",type,status:"DRAFT",featuredImage:"assets/marketplace-hero.jpg",price:49,listPrice:79,discountPercent:0,category:data.categories[0].slug,categoryName:data.categories[0].name,author:"TownHall Studio",version:"1.0.0",upgradeVersion:"1.0.0",lastUpdated:new Date().toISOString().slice(0,10),sales:0,rating:5,reviewCount:0,moneyBackGuarantee:true,guaranteeDays:30,staffPick:false,badge:"",license:"Single site",included:[""],requirements:"TownHall app (current release).",installation:"",documentation:"",gallery:["assets/marketplace-hero.jpg"],faqs:[{q:"",a:""}],downloadUrl:"",featuredVideo:"",featuredVideoPoster:"",sampleReviews:false});
  function openView(v:string){if(v==="documentation-admin"){location.href="/account/documentation";return;}setView(v);setEditing(v==="add-template"?blank("Template"):v==="add-plugin"?blank("Plugin"):null);}
  function saveProduct(p:Any){const slug=p.slug||p.title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");const prod={...p,slug,included:p.included.filter(Boolean),gallery:p.gallery.filter(Boolean),faqs:p.faqs.filter((f:Any)=>f.q)};const exists=data.products.some((x:Any)=>x.slug===slug);const next={...data,products:exists?data.products.map((x:Any)=>x.slug===slug?prod:x):[prod,...data.products]};persist(next,{action:"saveProduct",product:prod});setEditing(null);setView(prod.type==="Template"?"templates":"plugins");}
  function xls(){const rows=[["Metric","Value"],["Total Money",revenue],["Orders",data.orders.length],["Templates",templates.length],["Plugins",plugins.length],["Pending reviews",pending],[],["Order","Customer","Product","Total","Status"],...data.orders.map((o:Any)=>[o.id,o.customer,o.product,o.total,o.status])];const html=`<table>${rows.map(r=>`<tr>${r.map((c:Any)=>`<td>${c??""}</td>`).join("")}</tr>`).join("")}</table>`;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([html],{type:"application/vnd.ms-excel"}));a.download="marketplace-report.xls";a.click();}
- const productList=(list:Any[])=>{const shown=list.filter(p=>(p.title+p.author+p.categoryName).toLowerCase().includes(query.toLowerCase()));return <><div className="admin-toolbar"><input placeholder="Search products…" value={query} onChange={e=>setQuery(e.target.value)}/><button className="admin-btn" onClick={()=>openView(list[0]?.type==="Plugin"?"add-plugin":"add-template")}>+ Add {list[0]?.type||"Product"}</button></div><div className="admin-tablewrap"><table><thead><tr><th>Product</th><th>Vertical</th><th>Author</th><th>Price</th><th>Developer Earns (70%)</th><th>Version</th><th>Rating</th><th>Sales</th><th>Status</th><th></th></tr></thead><tbody>{shown.map(p=><tr key={p.slug}><td><img src={"/"+p.featuredImage.replace(/^\//,"")} alt=""/><strong>{p.title}</strong>{p.staffPick&&<span className="pill">Staff Pick</span>}</td><td>{p.categoryName}</td><td>{p.author}</td><td>{money(p.price)}{p.discountPercent?` (−${p.discountPercent}%)`:""}</td><td>{money(p.price*0.7)}</td><td>{p.version}</td><td><span style={{color:"#f59e0b"}} aria-label={`Rated ${p.rating} out of 5`}>{Number(p.rating)>=5?"★★★★★":"★★★★⯨"}</span> {Number(p.rating).toFixed(1)}{p.reviewCount?` (${p.reviewCount} reviews)`:" sample · no reviews yet"}</td><td>{p.sales}</td><td>{p.status}</td><td><a href={`/api/admin/download/${p.slug}`}>Admin Download — no purchase / API key</a> <button onClick={()=>setEditing(structuredClone(p))}>Edit</button> <button className="danger" onClick={()=>{if(confirm("Remove "+p.title+"?"))persist({...data,products:data.products.filter((x:Any)=>x.slug!==p.slug)},{action:"deleteProduct",slug:p.slug});}}>Remove</button></td></tr>)}</tbody></table></div></>;};
- const reviewList=(type:string)=>{const list=data.reviews.filter((r:Any)=>r.type===type);return <div className="admin-cards">{list.map((r:Any)=><article key={r.id} className="admin-card"><strong>{r.productTitle}</strong><span className="pill">{r.status}</span><p>★ {r.rating} — {r.text}</p><small>{r.name} · {r.role}</small><div className="row"><button onClick={()=>persist({...data,reviews:data.reviews.map((x:Any)=>x.id===r.id?{...x,status:"APPROVED"}:x)},{action:"reviewStatus",id:r.id,status:"APPROVED"})}>Approve</button><button onClick={()=>persist({...data,reviews:data.reviews.map((x:Any)=>x.id===r.id?{...x,status:"REJECTED"}:x)},{action:"reviewStatus",id:r.id,status:"REJECTED"})}>Reject</button><button className="danger" onClick={()=>persist({...data,reviews:data.reviews.filter((x:Any)=>x.id!==r.id)},{action:"deleteReview",id:r.id})}>Delete</button></div></article>)}</div>;};
+ const productList=(list:Any[])=>{const shown=list.filter(p=>(p.title+p.author+p.categoryName).toLowerCase().includes(query.toLowerCase()));return <><div className="admin-toolbar"><input placeholder="Search products…" value={query} onChange={e=>setQuery(e.target.value)}/><button className="admin-btn" onClick={()=>openView(list[0]?.type==="Plugin"?"add-plugin":"add-template")}>+ Add {list[0]?.type||"Product"}</button></div><div className="admin-tablewrap"><table><thead><tr><th>Product</th><th>Vertical</th><th>Author</th><th>Price</th><th>Developer Earns (70%)</th><th>Version</th><th>Rating</th><th>Sales</th><th>Status</th><th></th></tr></thead><tbody>{shown.map(p=><tr key={p.slug}><td><img src={p.featuredImage.startsWith("data:")||p.featuredImage.startsWith("http")?p.featuredImage:"/"+p.featuredImage.replace(/^\//,"")} alt=""/><strong>{p.title}</strong>{p.staffPick&&<span className="pill">Staff Pick</span>}</td><td>{p.categoryName}</td><td>{p.author}</td><td>{money(p.price)}{p.discountPercent?` (−${p.discountPercent}%)`:""}</td><td>{money(p.price*0.7)}</td><td>{p.version}</td><td><span style={{color:"#f59e0b"}} aria-label={`Rated ${p.rating} out of 5`}>{Number(p.rating)>=5?"★★★★★":"★★★★⯨"}</span> {Number(p.rating).toFixed(1)}{p.sampleReviews?` (${p.reviewCount} temporary sample reviews)`:p.reviewCount?` (${p.reviewCount} reviews)`:" no reviews yet"}</td><td>{p.sales}</td><td>{p.status}</td><td><a href={`/api/admin/download/${p.slug}`}>Admin Download — no purchase / API key</a> <button onClick={()=>setEditing(structuredClone(p))}>Edit</button> <button className="danger" onClick={()=>{if(confirm("Remove "+p.title+"?"))persist({...data,products:data.products.filter((x:Any)=>x.slug!==p.slug)},{action:"deleteProduct",slug:p.slug});}}>Remove</button></td></tr>)}</tbody></table></div></>;};
+ const reviewList=(type:string)=>{const list=data.reviews.filter((r:Any)=>r.type===type);return <div className="admin-cards">{list.map((r:Any)=><article key={r.id} className="admin-card"><strong>{r.productTitle}</strong><span className="pill">{r.status}</span>{r.sample&&<span className="pill">TEMPORARY SAMPLE — not a customer review</span>}{r.title&&<p><strong>{r.title}</strong></p>}<p>★ {r.rating} — {r.text}</p><small>{r.name} · {r.role}{r.date?` · ${r.date}`:""}</small><div className="row"><button onClick={()=>persist({...data,reviews:data.reviews.map((x:Any)=>x.id===r.id?{...x,status:"APPROVED"}:x)},{action:"reviewStatus",id:r.id,status:"APPROVED"})}>Approve</button><button onClick={()=>persist({...data,reviews:data.reviews.map((x:Any)=>x.id===r.id?{...x,status:"REJECTED"}:x)},{action:"reviewStatus",id:r.id,status:"REJECTED"})}>Reject</button><button className="danger" onClick={()=>persist({...data,reviews:data.reviews.filter((x:Any)=>x.id!==r.id)},{action:"deleteReview",id:r.id})}>Delete</button></div></article>)}</div>;};
  return <main className={"admin-shell"+(collapsed?" collapsed":"")}>
   <aside className="admin-side"><div className="admin-side-top"><a href="/" className="admin-logo" title="TownHall Marketplace"><img src="/assets/app-logo-footer.svg" alt="TownHall"/></a><button type="button" className="admin-hamburger" onClick={toggleCollapsed} aria-label={collapsed?"Expand admin navigation":"Collapse admin navigation"} aria-expanded={!collapsed} title={collapsed?"Expand navigation":"Collapse navigation"} data-tooltip={collapsed?"Expand navigation":"Collapse navigation"}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button></div><div className="admin-market">MARKETPLACE</div>
   {nav.map(([section,links])=><div key={section}><h3>{section}</h3>{links.map(([id,label])=><button key={id} className={view===id?"active":""} onClick={()=>openView(id)} title={label} data-tooltip={label+(id.includes("reviews")&&pending?` (${pending})`:"")} aria-label={label}><NavIcon id={id}/><span>{label}{id.includes("reviews")&&pending?` (${pending})`:""}</span></button>)}</div>)}
@@ -74,7 +107,7 @@ export default function AdminApp(){
     </div>}
    </div></div></header>
   {msg&&<div className="admin-msg">{msg}</div>}
-  {editing?<ProductEditor p={editing} categories={data.categories} onCancel={()=>setEditing(null)} onSave={saveProduct}/>:
+  {editing?<ProductEditor p={editing} categories={data.categories} mode={data.mode} onCancel={()=>setEditing(null)} onSave={saveProduct}/>:
   view==="overview"||view==="reports"?<Overview data={data} templates={templates} plugins={plugins} revenue={revenue} pending={pending} xls={xls}/>:
   view==="templates"?productList(templates):view==="plugins"?productList(plugins):
   view==="template-reviews"?reviewList("Template"):view==="plugin-reviews"?reviewList("Plugin"):
@@ -138,7 +171,7 @@ function Overview({data,templates,plugins,revenue,pending,xls}:Any){
  <article className="admin-card"><h2>Catalog Mix</h2><div className="doughnut" style={{background:`conic-gradient(#2e7cc0 0 ${templates.length/total*100}%,#f59e0b ${templates.length/total*100}% 100%)`}}><span>{data.products.length}</span></div><p><i className="dot blue"/>Templates {templates.length} &nbsp; <i className="dot amber"/>Plugins {plugins.length}</p></article></div>
  <article className="admin-card"><h2>Top Products</h2>{[...data.products].sort((a:Any,b:Any)=>b.sales-a.sales).slice(0,8).map((p:Any)=><div className="rank" key={p.slug}><span>{p.title}</span><b>{p.sales} sales · {money(p.price*p.sales)}</b></div>)}</article></>;
 }
-function ProductEditor({p:initial,categories,onSave,onCancel}:Any){
+function ProductEditor({p:initial,categories,mode,onSave,onCancel}:Any){
  const [p,setP]=useState(initial);const set=(k:string,v:Any)=>setP({...p,[k]:v});
  const field=(label:string,k:string,type="text")=><label>{label}<input type={type} value={p[k]??""} onChange={e=>set(k,type==="number"?Number(e.target.value):e.target.value)}/></label>;
  const area=(label:string,k:string)=><label className="wide">{label}<textarea rows={4} value={p[k]||""} onChange={e=>set(k,e.target.value)}/></label>;
@@ -161,6 +194,7 @@ function ProductEditor({p:initial,categories,onSave,onCancel}:Any){
   <label>Featured Image URL<input value={p.featuredImage} onChange={e=>set("featuredImage",e.target.value)}/></label>
   <label>Upload Featured Image<input type="file" accept="image/*" onChange={e=>{const f=e.target.files?.[0];if(f){const r=new FileReader();r.onload=()=>set("featuredImage",String(r.result));r.readAsDataURL(f);}}}/><small className="field-note">Recommended thumbnail size: <b>800 × 500 px</b> (8:5 ratio), JPG or PNG. Images with other dimensions will be center-cropped to fit the product thumbnail, so keep important content away from the edges.</small></label>
   {p.featuredImage&&<img className="editor-preview" src={p.featuredImage.startsWith("data:")||p.featuredImage.startsWith("http")?p.featuredImage:"/"+p.featuredImage.replace(/^\//,"")} alt="Featured preview"/>}
+  <FeaturedVideoField p={p} set={set} mode={mode}/>
   {field("Author","author")}{field("Price ($)","price","number")}{field("List Price ($)","listPrice","number")}{field("Discount %","discountPercent","number")}<label>Developer Earnings (70%)<input readOnly value={money(p.price*0.7)}/></label><label>Marketplace Share (30%)<input readOnly value={money(p.price*0.3)}/></label>
   {field("Version","version")}{field("Upgrade Version","upgradeVersion")}{field("Date Last Updated","lastUpdated","date")}
   <label className="wide">Package Download URL<input type="url" placeholder="https://example.com/packages/product.zip" value={p.downloadUrl||""} onChange={e=>set("downloadUrl",e.target.value)}/><small className="field-note">Optional. Link to the actual {p.type.toLowerCase()} ZIP/package file. When set, the Download {p.type} button above downloads this file; leave blank to download the generated package from this editor.</small></label>
@@ -229,7 +263,7 @@ function Purchases({data,persist}:Any){
   persist({...data,licenses:licenses.map((x:Any)=>x.id===license.id?{...x,status}:x)},
    {action:status==="REVOKED"?"licenseRevoke":"licenseRestore",id:license.id});
  }
- return <><p className="admin-note">Every purchase and its API key. Keys are masked by default — the full key is stored only as a hash plus an encrypted copy. <strong>Reveal</strong> shows it to a signed-in admin and writes an audit-log entry. Revoking a key stops it verifying in TownHall; restoring re-enables it. Buyers copy their key and download the package ZIP from My Downloads. See <a href="/account/documentation">Documentation Admin</a> for the purchase/install guide and tutorial videos.</p>
+ return <><p className="admin-note">Every purchase and its API key. Keys are masked by default — the full key is stored only as a hash plus an encrypted copy. <strong>Reveal</strong> shows it to a signed-in admin and writes an audit-log entry. Revoking a key stops it verifying in TownHall; restoring re-enables it. Buyers copy their key and download the package ZIP from My Downloads. See <a href="/account/documentation">Documentation</a> for the purchase/install guide and tutorial videos.</p>
  {msg&&<div className="admin-msg" role="status">{msg}</div>}
  {licenses.length===0?<div className="admin-card"><h2>No purchases yet</h2><p>{data.mode==="mysql"?"Purchases will appear here with their masked API key, mode, status and activations.":"Demo mode: no database is configured, so there are no server purchases or API keys. Configure DATABASE_URL for MySQL persistence."}</p></div>:
  <div className="admin-tablewrap"><table><thead><tr><th>Order</th><th>Buyer</th><th>Product</th><th>API key</th><th>Mode</th><th>Status</th><th>Activations</th><th>Issued</th><th></th></tr></thead><tbody>
@@ -291,4 +325,63 @@ function SecurityApi({data}:Any){
 function AuditLogs({data}:Any){
  const rows=data.auditLogs||[];
  return <><p className="admin-note">License audit trail (issue, reveal, revoke, restore, refund, dispute, activation events). API keys are never written to the log.</p><div className="admin-tablewrap"><table><thead><tr><th>When</th><th>Action</th><th>Product</th><th>Detail</th></tr></thead><tbody>{rows.length?rows.map((r:Any)=><tr key={r.id}><td>{String(r.createdAt).slice(0,19).replace("T"," ")}</td><td>{r.action}</td><td>{r.productSlug||""}</td><td>{r.detail||""}</td></tr>):<tr><td colSpan={4}>No audit events yet.</td></tr>}</tbody></table></div></>;
+}
+
+function FeaturedVideoField({p,set,mode}:Any){
+ const [status,setStatus]=useState(""),[error,setError]=useState(""),[busy,setBusy]=useState(false);
+ const isMysql=mode==="mysql";
+ const maxBytes=isMysql?FEATURED_VIDEO_MAX_BYTES:FEATURED_VIDEO_DEMO_MAX_BYTES;
+ const poster=p.featuredVideoPoster||p.featuredImage||"";
+ const posterSrc=poster.startsWith("data:")||poster.startsWith("http")||poster.startsWith("/")?poster:"/"+poster.replace(/^\//,"");
+ const videoSrc=p.featuredVideo?(p.featuredVideo.startsWith("data:")||p.featuredVideo.startsWith("http")||p.featuredVideo.startsWith("/")?p.featuredVideo:"/"+p.featuredVideo.replace(/^\//,"")):"";
+ function probeDuration(file:File):Promise<number>{
+  return new Promise((resolve,reject)=>{
+   const url=URL.createObjectURL(file);const v=document.createElement("video");
+   v.preload="metadata";
+   v.onloadedmetadata=()=>{const d=v.duration;URL.revokeObjectURL(url);resolve(d);};
+   v.onerror=()=>{URL.revokeObjectURL(url);reject(new Error("That video could not be read. Use an MP4 (H.264) or WebM file."));};
+   v.src=url;
+  });
+ }
+ async function onFile(file:File|undefined){
+  setError("");setStatus("");
+  if(!file)return;
+  const typeError=featuredVideoTypeError(file);
+  if(typeError){setError(typeError);return;}
+  if(file.size===0){setError("That video file is empty.");return;}
+  if(file.size>maxBytes){setError(`Featured video is ${formatBytes(file.size)}; the ${isMysql?"server":"browser-demo"} limit is ${formatBytes(maxBytes)}.${isMysql?"":" Use the MySQL Marketplace for larger videos."}`);return;}
+  setBusy(true);
+  try{
+   const duration=await probeDuration(file);
+   if(!Number.isFinite(duration)||duration<=0)throw new Error("That video has no readable duration.");
+   if(duration>FEATURED_VIDEO_MAX_DURATION_SECONDS)throw new Error(`Featured video is ${Math.round(duration)} seconds; the limit is ${FEATURED_VIDEO_MAX_DURATION_SECONDS} seconds (10 minutes).`);
+   if(isMysql){
+    const form=new FormData();form.set("file",file);form.set("slug",p.slug||p.title||"product");
+    const r=await fetch("/api/admin/upload-video",{method:"POST",body:form});
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(d.error||"Video upload failed.");
+    set("featuredVideo",d.url);
+    setStatus(`Uploaded ${file.name} (${formatBytes(file.size)}, ${Math.round(duration)}s). Save this ${p.type.toLowerCase()} to publish it on the product page — it overrides the default explainer video.`);
+   }else{
+    const dataUrl=await new Promise<string>((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(String(r.result));r.onerror=()=>reject(new Error("That video could not be read."));r.readAsDataURL(file);});
+    set("featuredVideo",dataUrl);
+    setStatus(`Demo: ${file.name} (${formatBytes(file.size)}, ${Math.round(duration)}s) is saved in this browser only when you save this ${p.type.toLowerCase()}. It overrides the default explainer video on the product page in this browser.`);
+   }
+  }catch(e:any){setError(e?.message||"Video upload failed.");}
+  finally{setBusy(false);}
+ }
+ return <fieldset className="wide">
+  <legend>Featured Video</legend>
+  <small className="field-note">Optional. An uploaded featured video replaces the default explainer video behind the play button on this {p.type.toLowerCase()}&apos;s product page. MP4 or WebM, up to {formatBytes(maxBytes)} and 10 minutes{isMysql?" (uploaded to the server; the URL is saved in MySQL)":" in this browser demo (saved in this browser only — use the MySQL Marketplace for server upload)"}. The featured image is the video poster unless you set a poster below. Remove the video to return to the default explainer.</small>
+  <label>Featured Video URL<input value={p.featuredVideo&&p.featuredVideo.startsWith("data:")?"":p.featuredVideo||""} placeholder="https://example.com/videos/product.mp4" onChange={e=>{set("featuredVideo",e.target.value);setStatus("");setError("");}}/>{p.featuredVideo&&p.featuredVideo.startsWith("data:")&&<small className="field-note">An uploaded demo video is stored in this browser (data URL hidden). Replace it below or remove it.</small>}</label>
+  <label>{p.featuredVideo?"Replace Featured Video":"Upload Featured Video"}<input type="file" accept="video/mp4,video/webm,.mp4,.webm" disabled={busy} onChange={e=>{onFile(e.target.files?.[0]);e.target.value="";}}/></label>
+  {busy&&<p className="featured-video-status">Checking video…</p>}
+  {status&&<p className="featured-video-status" role="status">{status}</p>}
+  {error&&<p className="featured-video-error" role="alert">{error}</p>}
+  {videoSrc&&<><video className="editor-video-preview" controls playsInline preload="metadata" poster={posterSrc} src={videoSrc} aria-label={`${p.title||p.type} featured video preview`}/>
+  <div className="row"><button type="button" className="danger" onClick={()=>{set("featuredVideo","");setStatus("Featured video removed. Save to return the product page to the default explainer video.");setError("");}}>Remove Featured Video</button></div></>}
+  <label>Video Poster Image URL (optional)<input value={p.featuredVideoPoster&&p.featuredVideoPoster.startsWith("data:")?"":p.featuredVideoPoster||""} placeholder="Leave blank to use the featured image as the poster" onChange={e=>set("featuredVideoPoster",e.target.value)}/></label>
+  <label>Upload Video Poster Image<input type="file" accept="image/*" onChange={e=>{const f=e.target.files?.[0];if(f){const r=new FileReader();r.onload=()=>set("featuredVideoPoster",String(r.result));r.readAsDataURL(f);}}}/></label>
+  {p.featuredVideoPoster&&<div className="row"><button type="button" onClick={()=>set("featuredVideoPoster","")}>Remove Poster (use featured image)</button></div>}
+ </fieldset>;
 }

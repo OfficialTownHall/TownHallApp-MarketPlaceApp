@@ -1,0 +1,16 @@
+Loan Application Portal — TownHall Marketplace plugin explainer
+Vertical: Credit Unions  •  Price: $299  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Loan Application Portal, a TownHall Marketplace plugin for Credit Unions.
+
+Accept and track loan applications with document checklists and status updates for members. Track applicant name, loan type, amount requested, and more, in one place.
+
+Admin settings cover require income documents, decision target (business days), allow joint applicants, notify member on status change. Set them up once for your whole team.
+
+Staff choose apply for a loan. A sample loan application shows applicant name David Kim, loan type Auto. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 299 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Loan Application Portal, now in the TownHall Marketplace.
+
+[TownHall logo outro]

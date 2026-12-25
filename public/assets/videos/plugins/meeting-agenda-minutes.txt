@@ -1,0 +1,16 @@
+Meeting Agenda + Minutes — TownHall Marketplace plugin explainer
+Vertical: Local Governments  •  Price: $189  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Meeting Agenda + Minutes, a TownHall Marketplace plugin for Local Governments.
+
+Publish meeting packets, agendas, motions, votes, minutes and searchable archives. Track body, meeting date, title, and more, in one place.
+
+Admin settings cover post agenda (days before), archive retention, email subscribers on posting. Set them up once for your whole team.
+
+Staff choose browse agendas & minutes. A sample meeting shows body City Council, title Regular session. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 189 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Meeting Agenda + Minutes, now in the TownHall Marketplace.
+
+[TownHall logo outro]

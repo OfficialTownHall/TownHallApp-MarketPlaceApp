@@ -1,0 +1,16 @@
+Secure Document Exchange — TownHall Marketplace plugin explainer
+Vertical: Healthcare  •  Price: $249  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Secure Document Exchange, a TownHall Marketplace plugin for Healthcare.
+
+Exchange referrals, records and authorizations through secure, expiring document links. Track patient, document type, recipient, and more, in one place.
+
+Admin settings cover secure link expiry, recipient login required, notify on receipt. Set them up once for your whole team.
+
+Staff choose exchange documents securely. A sample document exchange shows patient Patient A-1042, document type Referral. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 249 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Secure Document Exchange, now in the TownHall Marketplace.
+
+[TownHall logo outro]

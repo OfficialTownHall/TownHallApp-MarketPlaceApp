@@ -1,0 +1,16 @@
+Student Club Manager — TownHall Marketplace plugin explainer
+Vertical: Education  •  Price: $149  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Student Club Manager, a TownHall Marketplace plugin for Education.
+
+Manage student club memberships, events and budgets, with advisor and admin approvals for new clubs and spending. Track club name, faculty advisor, members, and more, in one place.
+
+Admin settings cover require advisor approval for new clubs, track event budgets per club, maximum members per club. Set them up once for your whole team.
+
+Staff choose join a club. A sample student club shows club name Robotics Club, faculty advisor Maya Chen. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 149 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Student Club Manager, now in the TownHall Marketplace.
+
+[TownHall logo outro]

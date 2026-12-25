@@ -1,0 +1,16 @@
+Alumni + Giving Portal — TownHall Marketplace plugin explainer
+Vertical: Education  •  Price: $219  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Alumni + Giving Portal, a TownHall Marketplace plugin for Education.
+
+Keep alumni connected with a searchable directory and mentoring matches, and accept campaign donations in the same portal. Track alumnus name, graduation year, mentoring, and more, in one place.
+
+Admin settings cover show alumni directory to members, accept online donations, enable mentor matching. Set them up once for your whole team.
+
+Staff choose join the alumni portal. A sample alumni profile shows alumnus name Sarah Whitfield, graduation year 2008. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 219 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Alumni + Giving Portal, now in the TownHall Marketplace.
+
+[TownHall logo outro]

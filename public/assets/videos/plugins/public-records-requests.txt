@@ -1,0 +1,16 @@
+Public Records Requests — TownHall Marketplace plugin explainer
+Vertical: Local Governments  •  Price: $179  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Public Records Requests, a TownHall Marketplace plugin for Local Governments.
+
+Intake and track public records requests through redaction review to delivery. Track requester, email, records requested, and more, in one place.
+
+Admin settings cover statutory response, copy fee per page, publish request log. Set them up once for your whole team.
+
+Staff choose request public records. A sample records request shows requester J. Whitaker, email jw@example.org. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 179 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Public Records Requests, now in the TownHall Marketplace.
+
+[TownHall logo outro]

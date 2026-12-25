@@ -1,0 +1,16 @@
+Patient Satisfaction Surveys — TownHall Marketplace plugin explainer
+Vertical: Healthcare  •  Price: $129  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Patient Satisfaction Surveys, a TownHall Marketplace plugin for Healthcare.
+
+Collect post-visit feedback, flag low scores and track service-recovery follow-up. Track patient, visit date, overall rating (1-5), and more, in one place.
+
+Admin settings cover send survey (days after visit), allow anonymous responses, alert staff on low scores. Set them up once for your whole team.
+
+Staff choose share your feedback. A sample survey response shows patient Patient A-1042, overall rating (1-5) 5. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 129 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Patient Satisfaction Surveys, now in the TownHall Marketplace.
+
+[TownHall logo outro]

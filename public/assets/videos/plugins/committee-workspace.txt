@@ -1,0 +1,16 @@
+Committee Workspace — TownHall Marketplace plugin explainer
+Vertical: Cooperatives  •  Price: $149  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Committee Workspace, a TownHall Marketplace plugin for Cooperatives.
+
+Give every committee a shared workspace for agendas, minutes, tasks and approvals. Track committee, title, item type, and more, in one place.
+
+Admin settings cover minutes require approval, send task reminders, reminder lead time, members can view approved minutes. Set them up once for your whole team.
+
+Staff choose open committee workspace. A sample committee item shows committee Finance Committee, title Q1 budget review agenda. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 149 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Committee Workspace, now in the TownHall Marketplace.
+
+[TownHall logo outro]

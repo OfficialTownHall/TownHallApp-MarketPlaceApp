@@ -1,0 +1,16 @@
+Permit Portal — TownHall Marketplace plugin explainer
+Vertical: Local Governments  •  Price: $249  •  Sample rating: 5 stars (sample)
+
+[TownHall logo intro]
+
+Meet Permit Portal, a TownHall Marketplace plugin for Local Governments.
+
+Accept permit applications, collect fees, schedule inspections and publish application status. Track applicant, permit type, address, and more, in one place.
+
+Admin settings cover plan review target, online fee payment, public status lookup. Set them up once for your whole team.
+
+Staff choose apply for a permit. A sample permit application shows applicant Reyes Construction, permit type Building. Clear, current, and easy to review.
+
+To install: purchase it in the Marketplace for 249 dollars, copy the API key shown on screen, and download the package ZIP. In your own TownHall admin, open Plugins, Upload, add the ZIP, paste your API key, and Activate. Then open View Settings and make it yours. Permit Portal, now in the TownHall Marketplace.
+
+[TownHall logo outro]
