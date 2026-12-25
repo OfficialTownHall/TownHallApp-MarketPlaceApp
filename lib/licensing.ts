@@ -11,6 +11,7 @@ import {
   type LicenseKindLower,
 } from "@/lib/license-keys";
 import { zipBuffer } from "@/lib/zip";
+import pluginDefinitions from "@/lib/plugin-definitions.json";
 
 // Order creation, idempotent fulfillment (one API key per purchased
 // unit), guest-order claiming, My Downloads data, purchase-gated
@@ -424,6 +425,29 @@ export async function verifyLicense(input: VerifyInput) {
 
   if (!apiKey || !productSlug || (kind !== "template" && kind !== "plugin"))
     return invalid("API key, product and kind are required.");
+  // Temporary admin TEST key (Brian's install testing): only its
+  // SHA-256 hash + expiry live in server env
+  // (MARKETPLACE_ADMIN_TEST_KEY_HASH / _EXPIRES). Works for any
+  // plugin, test-scoped, revocable by removing the env vars. The key
+  // itself is never stored in code, ZIPs or the database.
+  const adminTestHash = (process.env.MARKETPLACE_ADMIN_TEST_KEY_HASH || "").trim().toLowerCase();
+  const adminTestExpires = Date.parse(process.env.MARKETPLACE_ADMIN_TEST_KEY_EXPIRES || "");
+  if (
+    kind === "plugin" &&
+    adminTestHash &&
+    Number.isFinite(adminTestExpires) &&
+    Date.now() < adminTestExpires &&
+    hashApiKey(apiKey) === adminTestHash &&
+    (pluginDefinitions as Any[]).some((d) => d.slug === productSlug)
+  ) {
+    return {
+      valid: true as const,
+      productSlug,
+      kind,
+      test: true,
+      adminTest: true,
+    };
+  }
   if (!hasDatabase())
     return invalid("Marketplace licensing is not configured on this server.");
 
@@ -521,8 +545,43 @@ export function productPackageZip(product: Any): { filename: string; body: Buffe
   const docs =
     product.documentation ||
     `Configure ${title} from your TownHall admin panel after activation. Back up your TownHall database and files before upgrading.`;
+  const definition =
+    kind === "plugin"
+      ? (pluginDefinitions as Any[]).find((d) => d.slug === slug)
+      : null;
   const files = [
     { name: `${slug}/product.json`, text: `${JSON.stringify(manifest, null, 2)}\n` },
+    ...(definition
+      ? [
+          {
+            name: `${slug}/plugin.json`,
+            text: `${JSON.stringify(
+              {
+                apiVersion: "1.0",
+                slug,
+                name: title,
+                vertical: definition.vertical,
+                purpose: definition.purpose,
+                recordLabel: definition.recordLabel,
+                fields: definition.fields,
+                settings: definition.settings,
+                sampleData: definition.sampleData,
+                publicSubmit: definition.publicSubmit,
+                cta: definition.cta,
+                palette: definition.palette,
+                permissions: { admin: "manage_settings", publicRead: true },
+                // Declarative definition only: TownHall renders the
+                // admin settings/records and front-end widget from
+                // this file. No package code is executed.
+                entrypoint: null,
+                hooks: { onActivate: null, onDeactivate: null },
+              },
+              null,
+              2,
+            )}\n`,
+          },
+        ]
+      : []),
     {
       name: `${slug}/README.md`,
       text: `# ${title}\n\n${manifest.description}\n\n- Type: ${manifest.type}\n- Version: ${version}\n- Author: ${manifest.author}\n- Vertical: ${manifest.category}\n- License: ${manifest.license}\n\n## What's Included\n\n${included.map((i) => `- ${i}`).join("\n") || "- See product documentation."}\n\n## Requirements\n\n${manifest.requirements}\n\n## Activate\n\nCopy your API key from Marketplace → My Downloads, upload this package ZIP in your TownHall admin (${kind === "template" ? "TEMPLATES" : "PLUGINS"} → Upload), paste the API key and choose Activate. The API key is not stored in this package.\n`,

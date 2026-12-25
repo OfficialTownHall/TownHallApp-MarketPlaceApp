@@ -1,0 +1,4244 @@
+[
+ {
+  "vertical": "Cooperatives",
+  "slug": "patronage-dividend-calculator",
+  "name": "Patronage Dividend Calculator",
+  "price": 159,
+  "purpose": "Calculate member patronage dividends from purchases and board-approved payout rates.",
+  "recordLabel": "Dividend run",
+  "fields": [
+   {
+    "key": "memberName",
+    "label": "Member name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "memberNumber",
+    "label": "Member number",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "purchases",
+    "label": "Qualifying purchases ($)",
+    "type": "money",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "dividend",
+    "label": "Dividend ($)",
+    "type": "money",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Calculated",
+     "Approved",
+     "Paid"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "payoutRate",
+    "label": "Payout rate (%)",
+    "type": "number",
+    "default": 5
+   },
+   {
+    "key": "minimumPayout",
+    "label": "Minimum payout ($)",
+    "type": "money",
+    "default": 10
+   },
+   {
+    "key": "showOnProfile",
+    "label": "Show dividend on member profile",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "memberName": "Ada Alvarez",
+    "memberNumber": "C-1042",
+    "purchases": 8420,
+    "dividend": 421,
+    "status": "Approved"
+   },
+   {
+    "memberName": "Ben Okafor",
+    "memberNumber": "C-1187",
+    "purchases": 3910,
+    "dividend": 195.5,
+    "status": "Calculated"
+   },
+   {
+    "memberName": "Carla Nguyen",
+    "memberNumber": "C-0921",
+    "purchases": 12740,
+    "dividend": 637,
+    "status": "Paid"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Calculate dividends",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#2e7cc0",
+   "accent": "#f59e0b"
+  }
+ },
+ {
+  "vertical": "Cooperatives",
+  "slug": "member-equity-tracker",
+  "name": "Member Equity Tracker",
+  "price": 249,
+  "purpose": "Track member share capital, equity retains and redemption requests.",
+  "recordLabel": "Equity account",
+  "fields": [
+   {
+    "key": "memberName",
+    "label": "Member name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "shares",
+    "label": "Shares held",
+    "type": "number",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "equityBalance",
+    "label": "Equity balance ($)",
+    "type": "money",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "joined",
+    "label": "Joined",
+    "type": "date",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Active",
+     "Redemption requested",
+     "Redeemed"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "shareValue",
+    "label": "Share value ($)",
+    "type": "money",
+    "default": 25
+   },
+   {
+    "key": "redemptionNoticeDays",
+    "label": "Redemption notice (days)",
+    "type": "number",
+    "default": 90
+   },
+   {
+    "key": "memberCanView",
+    "label": "Members can view own equity",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "memberName": "Ada Alvarez",
+    "shares": 40,
+    "equityBalance": 1000,
+    "joined": "2019-04-12",
+    "status": "Active"
+   },
+   {
+    "memberName": "Ben Okafor",
+    "shares": 12,
+    "equityBalance": 300,
+    "joined": "2022-09-03",
+    "status": "Active"
+   },
+   {
+    "memberName": "Ruth Callahan",
+    "shares": 85,
+    "equityBalance": 2125,
+    "joined": "2011-06-20",
+    "status": "Redemption requested"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "View member equity",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#2e7cc0",
+   "accent": "#f59e0b"
+  }
+ },
+ {
+  "vertical": "Cooperatives",
+  "slug": "annual-meeting-ballot-box",
+  "name": "Annual Meeting Ballot Box",
+  "price": 239,
+  "purpose": "Run annual-meeting ballots with quorum tracking and certified results.",
+  "recordLabel": "Ballot",
+  "fields": [
+   {
+    "key": "title",
+    "label": "Ballot title",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "question",
+    "label": "Question",
+    "type": "textarea",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "opens",
+    "label": "Opens",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "closes",
+    "label": "Closes",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Draft",
+     "Open",
+     "Closed",
+     "Certified"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "quorumPercent",
+    "label": "Quorum (%)",
+    "type": "number",
+    "default": 10
+   },
+   {
+    "key": "allowProxy",
+    "label": "Allow proxy votes",
+    "type": "checkbox",
+    "default": false
+   },
+   {
+    "key": "publishResults",
+    "label": "Publish results to members",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "title": "2027 Board Election",
+    "question": "Elect three directors for three-year terms.",
+    "opens": "2027-03-01",
+    "closes": "2027-03-15",
+    "status": "Draft"
+   },
+   {
+    "title": "Bylaw Amendment 4",
+    "question": "Approve electronic meeting notices.",
+    "opens": "2027-03-01",
+    "closes": "2027-03-15",
+    "status": "Draft"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Open ballot box",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#2e7cc0",
+   "accent": "#f59e0b"
+  }
+ },
+ {
+  "vertical": "Cooperatives",
+  "slug": "coop-store-inventory-orders",
+  "name": "Co-op Store Inventory & Orders",
+  "price": 119,
+  "purpose": "Manage co-op store stock, member pre-orders and pickup windows.",
+  "recordLabel": "Store item",
+  "fields": [
+   {
+    "key": "item",
+    "label": "Item",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "sku",
+    "label": "SKU",
+    "type": "text",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "stock",
+    "label": "Stock on hand",
+    "type": "number",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "price",
+    "label": "Member price ($)",
+    "type": "money",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "In stock",
+     "Low stock",
+     "Out of stock",
+     "Pre-order"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "lowStockThreshold",
+    "label": "Low-stock threshold",
+    "type": "number",
+    "default": 5
+   },
+   {
+    "key": "pickupWindow",
+    "label": "Pickup window",
+    "type": "text",
+    "default": "Sat 9am-1pm"
+   },
+   {
+    "key": "memberPreorders",
+    "label": "Allow member pre-orders",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "item": "Organic rolled oats 25 lb",
+    "sku": "GR-100",
+    "stock": 42,
+    "price": 31.5,
+    "status": "In stock"
+   },
+   {
+    "item": "Local honey 16 oz",
+    "sku": "GR-214",
+    "stock": 4,
+    "price": 12,
+    "status": "Low stock"
+   },
+   {
+    "item": "Heirloom tomato starts",
+    "sku": "GD-031",
+    "stock": 0,
+    "price": 4.5,
+    "status": "Pre-order"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Browse store items",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#2e7cc0",
+   "accent": "#f59e0b"
+  }
+ },
+ {
+  "vertical": "Cooperatives",
+  "slug": "board-election-candidate-portal",
+  "name": "Board Election Candidate Portal",
+  "price": 239,
+  "purpose": "Collect board candidate statements, endorsements and eligibility checks.",
+  "recordLabel": "Candidate",
+  "fields": [
+   {
+    "key": "name",
+    "label": "Candidate name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "district",
+    "label": "District",
+    "type": "text",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "statement",
+    "label": "Candidate statement",
+    "type": "textarea",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "eligible",
+    "label": "Eligibility confirmed",
+    "type": "checkbox",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Submitted",
+     "Under review",
+     "Approved",
+     "Withdrawn"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "seatsOpen",
+    "label": "Seats open",
+    "type": "number",
+    "default": 3
+   },
+   {
+    "key": "statementWordLimit",
+    "label": "Statement word limit",
+    "type": "number",
+    "default": 300
+   },
+   {
+    "key": "publishCandidates",
+    "label": "Publish approved candidates",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "name": "Marta Reyes",
+    "district": "North",
+    "statement": "I will focus on member pricing and transparent board reporting.",
+    "eligible": true,
+    "status": "Approved"
+   },
+   {
+    "name": "Jonah Fields",
+    "district": "South",
+    "statement": "My priority is expanding bulk-buying access for rural members.",
+    "eligible": false,
+    "status": "Under review"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Meet the candidates",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#2e7cc0",
+   "accent": "#f59e0b"
+  }
+ },
+ {
+  "vertical": "Non-Profits",
+  "slug": "donor-giving-suite",
+  "name": "Donor Giving Suite",
+  "price": 199,
+  "purpose": "Recurring giving, donor tiers and thank-you automation for TownHall sites.",
+  "recordLabel": "Donation",
+  "fields": [
+   {
+    "key": "donorName",
+    "label": "Donor name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "email",
+    "label": "Email",
+    "type": "email",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "amount",
+    "label": "Amount ($)",
+    "type": "money",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "frequency",
+    "label": "Frequency",
+    "type": "select",
+    "required": true,
+    "options": [
+     "One-time",
+     "Monthly",
+     "Annual"
+    ]
+   },
+   {
+    "key": "campaign",
+    "label": "Campaign",
+    "type": "text",
+    "required": false,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "suggestedAmounts",
+    "label": "Suggested amounts",
+    "type": "text",
+    "default": "25,50,100,250"
+   },
+   {
+    "key": "thankYouEmail",
+    "label": "Send thank-you email",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "donorTiers",
+    "label": "Show donor tier badges",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "donorName": "Grace Liu",
+    "email": "grace@example.org",
+    "amount": 100,
+    "frequency": "Monthly",
+    "campaign": "Year-end match"
+   },
+   {
+    "donorName": "Tom Becker",
+    "email": "tom@example.org",
+    "amount": 250,
+    "frequency": "One-time",
+    "campaign": "Food pantry"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Give today",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#665c99",
+   "accent": "#8fbc6b"
+  }
+ },
+ {
+  "vertical": "Non-Profits",
+  "slug": "volunteer-hours",
+  "name": "Volunteer Hours Manager",
+  "price": 119,
+  "purpose": "Schedule volunteers, log hours and recognize service milestones.",
+  "recordLabel": "Volunteer shift",
+  "fields": [
+   {
+    "key": "volunteer",
+    "label": "Volunteer",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "program",
+    "label": "Program",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "hours",
+    "label": "Hours",
+    "type": "number",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Scheduled",
+     "Completed",
+     "No-show"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "milestoneHours",
+    "label": "Milestone every (hours)",
+    "type": "number",
+    "default": 50
+   },
+   {
+    "key": "selfSignup",
+    "label": "Volunteers can self-sign-up",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "coordinatorEmail",
+    "label": "Coordinator email",
+    "type": "email",
+    "default": "volunteers@example.org"
+   }
+  ],
+  "sampleData": [
+   {
+    "volunteer": "Priya Shah",
+    "program": "Food pantry",
+    "date": "2027-01-09",
+    "hours": 4,
+    "status": "Completed"
+   },
+   {
+    "volunteer": "Sam Ortiz",
+    "program": "Mentoring",
+    "date": "2027-01-12",
+    "hours": 2,
+    "status": "Scheduled"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Volunteer with us",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#665c99",
+   "accent": "#8fbc6b"
+  }
+ },
+ {
+  "vertical": "Non-Profits",
+  "slug": "grant-deadline-tracker",
+  "name": "Grant Deadline Tracker",
+  "price": 129,
+  "purpose": "Track grant opportunities, deadlines, owners and report due dates.",
+  "recordLabel": "Grant",
+  "fields": [
+   {
+    "key": "funder",
+    "label": "Funder",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "program",
+    "label": "Program",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "amount",
+    "label": "Amount requested ($)",
+    "type": "money",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "deadline",
+    "label": "Deadline",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Researching",
+     "Drafting",
+     "Submitted",
+     "Awarded",
+     "Declined",
+     "Report due"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "reminderDays",
+    "label": "Remind before deadline (days)",
+    "type": "number",
+    "default": 14
+   },
+   {
+    "key": "owner",
+    "label": "Default owner",
+    "type": "text",
+    "default": "Development team"
+   },
+   {
+    "key": "boardVisible",
+    "label": "Visible to board",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "funder": "Community Foundation",
+    "program": "Youth mentoring",
+    "amount": 40000,
+    "deadline": "2027-02-15",
+    "status": "Drafting"
+   },
+   {
+    "funder": "State Arts Council",
+    "program": "Public murals",
+    "amount": 15000,
+    "deadline": "2027-03-01",
+    "status": "Submitted"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Track grants",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#665c99",
+   "accent": "#8fbc6b"
+  }
+ },
+ {
+  "vertical": "Non-Profits",
+  "slug": "donation-receipts-tax-letters",
+  "name": "Donation Receipts & Tax Letters",
+  "price": 179,
+  "purpose": "Issue numbered donation receipts and year-end tax summary letters.",
+  "recordLabel": "Receipt",
+  "fields": [
+   {
+    "key": "donorName",
+    "label": "Donor name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "email",
+    "label": "Email",
+    "type": "email",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "amount",
+    "label": "Amount ($)",
+    "type": "money",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "date",
+    "label": "Gift date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Pending",
+     "Sent",
+     "Reissued"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "ein",
+    "label": "Organization EIN",
+    "type": "text",
+    "default": "00-0000000"
+   },
+   {
+    "key": "letterSigner",
+    "label": "Letter signer",
+    "type": "text",
+    "default": "Executive Director"
+   },
+   {
+    "key": "autoSend",
+    "label": "Send receipts automatically",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "donorName": "Grace Liu",
+    "email": "grace@example.org",
+    "amount": 1200,
+    "date": "2026-12-20",
+    "status": "Sent"
+   },
+   {
+    "donorName": "Tom Becker",
+    "email": "tom@example.org",
+    "amount": 250,
+    "date": "2026-12-22",
+    "status": "Pending"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Issue receipts",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#665c99",
+   "accent": "#8fbc6b"
+  }
+ },
+ {
+  "vertical": "Non-Profits",
+  "slug": "program-impact-dashboard",
+  "name": "Program Impact Dashboard",
+  "price": 109,
+  "purpose": "Publish program outcomes, participants served and progress to goals.",
+  "recordLabel": "Impact metric",
+  "fields": [
+   {
+    "key": "program",
+    "label": "Program",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "metric",
+    "label": "Metric",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "value",
+    "label": "Value",
+    "type": "number",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "goal",
+    "label": "Goal",
+    "type": "number",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "period",
+    "label": "Period",
+    "type": "text",
+    "required": true,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "publicDashboard",
+    "label": "Public dashboard",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "updateCadence",
+    "label": "Update cadence",
+    "type": "select",
+    "default": "Monthly"
+   },
+   {
+    "key": "showGoals",
+    "label": "Show progress to goal",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "program": "Food pantry",
+    "metric": "Households served",
+    "value": 1840,
+    "goal": 2200,
+    "period": "2026"
+   },
+   {
+    "program": "Mentoring",
+    "metric": "Active matches",
+    "value": 96,
+    "goal": 120,
+    "period": "2026"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "See our impact",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#665c99",
+   "accent": "#8fbc6b"
+  }
+ },
+ {
+  "vertical": "Credit Unions",
+  "slug": "loan-application-tracker",
+  "name": "Loan Application Tracker",
+  "price": 189,
+  "purpose": "Track loan applications from intake to funding with member status updates.",
+  "recordLabel": "Loan application",
+  "fields": [
+   {
+    "key": "memberName",
+    "label": "Member name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "loanType",
+    "label": "Loan type",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Auto",
+     "Home",
+     "Personal",
+     "Business",
+     "HELOC"
+    ]
+   },
+   {
+    "key": "amount",
+    "label": "Amount ($)",
+    "type": "money",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Received",
+     "In review",
+     "Approved",
+     "Funded",
+     "Declined"
+    ]
+   },
+   {
+    "key": "officer",
+    "label": "Loan officer",
+    "type": "text",
+    "required": false,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "targetDecisionDays",
+    "label": "Target decision (days)",
+    "type": "number",
+    "default": 3
+   },
+   {
+    "key": "memberStatusPortal",
+    "label": "Member status portal",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "notifyOnChange",
+    "label": "Notify member on status change",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "memberName": "Dana Whitfield",
+    "loanType": "Auto",
+    "amount": 24500,
+    "status": "In review",
+    "officer": "K. Brooks"
+   },
+   {
+    "memberName": "Miguel Santos",
+    "loanType": "HELOC",
+    "amount": 60000,
+    "status": "Approved",
+    "officer": "J. Park"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Track my application",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#114a73",
+   "accent": "#b57e10"
+  }
+ },
+ {
+  "vertical": "Credit Unions",
+  "slug": "financial-literacy-academy",
+  "name": "Financial Literacy Academy",
+  "price": 209,
+  "purpose": "Member financial-education courses with lessons, quizzes and certificates.",
+  "recordLabel": "Course",
+  "fields": [
+   {
+    "key": "title",
+    "label": "Course title",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "audience",
+    "label": "Audience",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Youth",
+     "First-time buyers",
+     "Seniors",
+     "Small business",
+     "All members"
+    ]
+   },
+   {
+    "key": "lessons",
+    "label": "Lessons",
+    "type": "number",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Draft",
+     "Published",
+     "Archived"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "certificates",
+    "label": "Issue certificates",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "passingScore",
+    "label": "Passing score (%)",
+    "type": "number",
+    "default": 80
+   },
+   {
+    "key": "publicCatalog",
+    "label": "Public course catalog",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "title": "Budgeting Basics",
+    "audience": "All members",
+    "lessons": 6,
+    "status": "Published"
+   },
+   {
+    "title": "First Home Buyer Path",
+    "audience": "First-time buyers",
+    "lessons": 8,
+    "status": "Published"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Start learning",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#114a73",
+   "accent": "#b57e10"
+  }
+ },
+ {
+  "vertical": "Credit Unions",
+  "slug": "rate-alert-cd-maturity",
+  "name": "Rate Alert & CD Maturity",
+  "price": 129,
+  "purpose": "Alert members to rate changes and upcoming CD maturities.",
+  "recordLabel": "Rate alert",
+  "fields": [
+   {
+    "key": "memberName",
+    "label": "Member name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "product",
+    "label": "Product",
+    "type": "select",
+    "required": true,
+    "options": [
+     "CD",
+     "Savings",
+     "Auto loan",
+     "Mortgage"
+    ]
+   },
+   {
+    "key": "maturity",
+    "label": "Maturity / review date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "balance",
+    "label": "Balance ($)",
+    "type": "money",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Watching",
+     "Alert sent",
+     "Renewed",
+     "Closed"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "alertDaysBefore",
+    "label": "Alert before maturity (days)",
+    "type": "number",
+    "default": 30
+   },
+   {
+    "key": "rateChangeThreshold",
+    "label": "Rate-change threshold (%)",
+    "type": "number",
+    "default": 0.25
+   },
+   {
+    "key": "emailAlerts",
+    "label": "Email alerts",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "memberName": "Ellen Cho",
+    "product": "CD",
+    "maturity": "2027-02-01",
+    "balance": 25000,
+    "status": "Watching"
+   },
+   {
+    "memberName": "Rob Alvarez",
+    "product": "CD",
+    "maturity": "2027-01-18",
+    "balance": 10000,
+    "status": "Alert sent"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Manage rate alerts",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#114a73",
+   "accent": "#b57e10"
+  }
+ },
+ {
+  "vertical": "Credit Unions",
+  "slug": "branch-appointment-scheduler",
+  "name": "Branch Appointment Scheduler",
+  "price": 219,
+  "purpose": "Book branch appointments for account opening, loans and notary services.",
+  "recordLabel": "Appointment",
+  "fields": [
+   {
+    "key": "memberName",
+    "label": "Member name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "service",
+    "label": "Service",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Account opening",
+     "Loan consultation",
+     "Notary",
+     "Financial review",
+     "Other"
+    ]
+   },
+   {
+    "key": "branch",
+    "label": "Branch",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Requested",
+     "Confirmed",
+     "Completed",
+     "Cancelled"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "slotMinutes",
+    "label": "Appointment length (minutes)",
+    "type": "number",
+    "default": 30
+   },
+   {
+    "key": "reminderEmail",
+    "label": "Send reminder email",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "allowWalkins",
+    "label": "Show walk-in hours",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "memberName": "Nina Patel",
+    "service": "Loan consultation",
+    "branch": "Downtown",
+    "date": "2027-01-08",
+    "status": "Confirmed"
+   },
+   {
+    "memberName": "Chris Doyle",
+    "service": "Notary",
+    "branch": "Westside",
+    "date": "2027-01-09",
+    "status": "Requested"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Book an appointment",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#114a73",
+   "accent": "#b57e10"
+  }
+ },
+ {
+  "vertical": "Credit Unions",
+  "slug": "member-referral-rewards",
+  "name": "Member Referral Rewards",
+  "price": 169,
+  "purpose": "Reward members who refer new members, with payout tracking.",
+  "recordLabel": "Referral",
+  "fields": [
+   {
+    "key": "referrer",
+    "label": "Referring member",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "newMember",
+    "label": "New member",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "reward",
+    "label": "Reward ($)",
+    "type": "money",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Pending",
+     "Qualified",
+     "Paid",
+     "Expired"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "rewardAmount",
+    "label": "Standard reward ($)",
+    "type": "money",
+    "default": 25
+   },
+   {
+    "key": "qualifyingDeposit",
+    "label": "Qualifying deposit ($)",
+    "type": "money",
+    "default": 100
+   },
+   {
+    "key": "referralLink",
+    "label": "Personal referral links",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "referrer": "Ellen Cho",
+    "newMember": "Mark Cho",
+    "reward": 25,
+    "status": "Qualified"
+   },
+   {
+    "referrer": "Rob Alvarez",
+    "newMember": "Ana Ruiz",
+    "reward": 25,
+    "status": "Paid"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Refer a friend",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#114a73",
+   "accent": "#b57e10"
+  }
+ },
+ {
+  "vertical": "Home Owner Associations",
+  "slug": "architectural-request-manager",
+  "name": "Architectural Request Manager",
+  "price": 199,
+  "purpose": "Submit and review architectural change requests with committee decisions.",
+  "recordLabel": "Architectural request",
+  "fields": [
+   {
+    "key": "resident",
+    "label": "Resident",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "address",
+    "label": "Address",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "project",
+    "label": "Project",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Submitted",
+     "Under review",
+     "Approved",
+     "Approved with conditions",
+     "Denied"
+    ]
+   },
+   {
+    "key": "decisionDate",
+    "label": "Decision date",
+    "type": "date",
+    "required": false,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "reviewDays",
+    "label": "Committee review (days)",
+    "type": "number",
+    "default": 30
+   },
+   {
+    "key": "requirePhotos",
+    "label": "Require photos/plans",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "notifyResident",
+    "label": "Notify resident of decision",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "resident": "The Hendersons",
+    "address": "14 Maple Ct",
+    "project": "Backyard fence, cedar 6 ft",
+    "status": "Under review"
+   },
+   {
+    "resident": "L. Tran",
+    "address": "9 Birch Ln",
+    "project": "Roof shingles, architectural gray",
+    "status": "Approved",
+    "decisionDate": "2026-12-18"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Submit a request",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#5c7a3f",
+   "accent": "#c96f3b"
+  }
+ },
+ {
+  "vertical": "Home Owner Associations",
+  "slug": "amenity-reservation",
+  "name": "Amenity Reservation",
+  "price": 149,
+  "purpose": "Reserve clubhouse, pool, courts and guest passes with capacity rules.",
+  "recordLabel": "Reservation",
+  "fields": [
+   {
+    "key": "resident",
+    "label": "Resident",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "amenity",
+    "label": "Amenity",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Clubhouse",
+     "Pool",
+     "Tennis court",
+     "Pickleball court",
+     "Guest passes"
+    ]
+   },
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "guests",
+    "label": "Guests",
+    "type": "number",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Requested",
+     "Confirmed",
+     "Cancelled"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "maxGuests",
+    "label": "Max guests",
+    "type": "number",
+    "default": 20
+   },
+   {
+    "key": "deposit",
+    "label": "Refundable deposit ($)",
+    "type": "money",
+    "default": 100
+   },
+   {
+    "key": "advanceDays",
+    "label": "Book up to (days ahead)",
+    "type": "number",
+    "default": 60
+   }
+  ],
+  "sampleData": [
+   {
+    "resident": "The Hendersons",
+    "amenity": "Clubhouse",
+    "date": "2027-01-16",
+    "guests": 18,
+    "status": "Confirmed"
+   },
+   {
+    "resident": "L. Tran",
+    "amenity": "Pickleball court",
+    "date": "2027-01-10",
+    "guests": 3,
+    "status": "Confirmed"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Reserve an amenity",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#5c7a3f",
+   "accent": "#c96f3b"
+  }
+ },
+ {
+  "vertical": "Home Owner Associations",
+  "slug": "parking-permit-manager",
+  "name": "Parking Permit Manager",
+  "price": 229,
+  "purpose": "Issue resident and guest parking permits with plate lookup for patrols.",
+  "recordLabel": "Parking permit",
+  "fields": [
+   {
+    "key": "resident",
+    "label": "Resident",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "plate",
+    "label": "License plate",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "permitType",
+    "label": "Permit type",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Resident",
+     "Guest",
+     "Temporary",
+     "Commercial"
+    ]
+   },
+   {
+    "key": "expires",
+    "label": "Expires",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Active",
+     "Expired",
+     "Revoked"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "guestPermitDays",
+    "label": "Guest permit length (days)",
+    "type": "number",
+    "default": 7
+   },
+   {
+    "key": "maxPermitsPerHome",
+    "label": "Max permits per home",
+    "type": "number",
+    "default": 3
+   },
+   {
+    "key": "patrolLookup",
+    "label": "Patrol plate lookup",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "resident": "The Hendersons",
+    "plate": "ABC-1234",
+    "permitType": "Resident",
+    "expires": "2027-12-31",
+    "status": "Active"
+   },
+   {
+    "resident": "Guest of 9 Birch Ln",
+    "plate": "XYZ-987",
+    "permitType": "Guest",
+    "expires": "2027-01-05",
+    "status": "Active"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Get a parking permit",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#5c7a3f",
+   "accent": "#c96f3b"
+  }
+ },
+ {
+  "vertical": "Home Owner Associations",
+  "slug": "violation-compliance-tracker",
+  "name": "Violation & Compliance Tracker",
+  "price": 209,
+  "purpose": "Log covenant violations, notices, cure periods and hearing outcomes.",
+  "recordLabel": "Violation case",
+  "fields": [
+   {
+    "key": "address",
+    "label": "Address",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "violation",
+    "label": "Violation",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "noticeDate",
+    "label": "Notice date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "cureBy",
+    "label": "Cure by",
+    "type": "date",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Open",
+     "Notice sent",
+     "Hearing scheduled",
+     "Cured",
+     "Fine assessed",
+     "Closed"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "cureDays",
+    "label": "Standard cure period (days)",
+    "type": "number",
+    "default": 30
+   },
+   {
+    "key": "fineAmount",
+    "label": "Fine after cure period ($)",
+    "type": "money",
+    "default": 25
+   },
+   {
+    "key": "residentPortal",
+    "label": "Resident case portal",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "address": "22 Oak Dr",
+    "violation": "Boat stored in driveway",
+    "noticeDate": "2026-12-15",
+    "cureBy": "2027-01-14",
+    "status": "Notice sent"
+   },
+   {
+    "address": "5 Pine St",
+    "violation": "Unapproved paint color",
+    "noticeDate": "2026-11-20",
+    "status": "Hearing scheduled"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Track compliance",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#5c7a3f",
+   "accent": "#c96f3b"
+  }
+ },
+ {
+  "vertical": "Home Owner Associations",
+  "slug": "resident-directory-privacy",
+  "name": "Resident Directory & Privacy Controls",
+  "price": 229,
+  "purpose": "Opt-in resident directory with per-field privacy controls.",
+  "recordLabel": "Directory listing",
+  "fields": [
+   {
+    "key": "household",
+    "label": "Household",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "address",
+    "label": "Address",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "phone",
+    "label": "Phone",
+    "type": "text",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "email",
+    "label": "Email",
+    "type": "email",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "visibility",
+    "label": "Visibility",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Members only",
+     "Board only",
+     "Hidden"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "optInRequired",
+    "label": "Opt-in required",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "showAddresses",
+    "label": "Show street addresses",
+    "type": "checkbox",
+    "default": false
+   },
+   {
+    "key": "annualConfirm",
+    "label": "Annual re-confirmation",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "household": "The Hendersons",
+    "address": "14 Maple Ct",
+    "phone": "555-0142",
+    "email": "hendersons@example.org",
+    "visibility": "Members only"
+   },
+   {
+    "household": "L. Tran",
+    "address": "9 Birch Ln",
+    "visibility": "Board only"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Browse the directory",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#5c7a3f",
+   "accent": "#c96f3b"
+  }
+ },
+ {
+  "vertical": "Local Governments",
+  "slug": "public-records-request",
+  "name": "Public Records Request",
+  "price": 179,
+  "purpose": "Accept, track and fulfill public records requests within statutory deadlines.",
+  "recordLabel": "Records request",
+  "fields": [
+   {
+    "key": "requester",
+    "label": "Requester",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "email",
+    "label": "Email",
+    "type": "email",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "records",
+    "label": "Records requested",
+    "type": "textarea",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "received",
+    "label": "Received",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Received",
+     "In progress",
+     "Ready",
+     "Released",
+     "Denied",
+     "Appealed"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "responseDays",
+    "label": "Statutory response (days)",
+    "type": "number",
+    "default": 10
+   },
+   {
+    "key": "feePerPage",
+    "label": "Copy fee per page ($)",
+    "type": "money",
+    "default": 0.25
+   },
+   {
+    "key": "publicLog",
+    "label": "Publish request log",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "requester": "J. Whitaker",
+    "email": "jw@example.org",
+    "records": "2026 road resurfacing contracts",
+    "received": "2026-12-28",
+    "status": "In progress"
+   },
+   {
+    "requester": "Local Gazette",
+    "email": "news@example.org",
+    "records": "Council executive-session minutes index",
+    "received": "2026-12-20",
+    "status": "Ready"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Request public records",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#1b5e43",
+   "accent": "#b9975b"
+  }
+ },
+ {
+  "vertical": "Local Governments",
+  "slug": "permit-license-tracker",
+  "name": "Permit & License Tracker",
+  "price": 159,
+  "purpose": "Track building permits and business licenses from application to inspection.",
+  "recordLabel": "Permit",
+  "fields": [
+   {
+    "key": "applicant",
+    "label": "Applicant",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "permitType",
+    "label": "Permit type",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Building",
+     "Electrical",
+     "Plumbing",
+     "Business license",
+     "Sign",
+     "Event"
+    ]
+   },
+   {
+    "key": "address",
+    "label": "Address",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Submitted",
+     "Plan review",
+     "Issued",
+     "Inspection scheduled",
+     "Finaled",
+     "Expired"
+    ]
+   },
+   {
+    "key": "fee",
+    "label": "Fee ($)",
+    "type": "money",
+    "required": false,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "reviewTargetDays",
+    "label": "Plan review target (days)",
+    "type": "number",
+    "default": 15
+   },
+   {
+    "key": "onlinePayments",
+    "label": "Online fee payment",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "publicStatusLookup",
+    "label": "Public status lookup",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "applicant": "Reyes Construction",
+    "permitType": "Building",
+    "address": "400 Main St",
+    "status": "Plan review",
+    "fee": 850
+   },
+   {
+    "applicant": "Blue Door Cafe",
+    "permitType": "Business license",
+    "address": "12 Elm Ave",
+    "status": "Issued",
+    "fee": 150
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Check permit status",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#1b5e43",
+   "accent": "#b9975b"
+  }
+ },
+ {
+  "vertical": "Local Governments",
+  "slug": "agenda-minutes-publisher",
+  "name": "Agenda & Minutes Publisher",
+  "price": 169,
+  "purpose": "Publish meeting agendas, packets, minutes and video timestamps.",
+  "recordLabel": "Meeting document",
+  "fields": [
+   {
+    "key": "body",
+    "label": "Body",
+    "type": "select",
+    "required": true,
+    "options": [
+     "City Council",
+     "Planning Commission",
+     "Zoning Board",
+     "Parks Board",
+     "Library Board"
+    ]
+   },
+   {
+    "key": "meetingDate",
+    "label": "Meeting date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "title",
+    "label": "Title",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Draft",
+     "Agenda posted",
+     "Minutes draft",
+     "Minutes approved"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "agendaLeadDays",
+    "label": "Post agenda (days before)",
+    "type": "number",
+    "default": 3
+   },
+   {
+    "key": "videoTimestamps",
+    "label": "Video timestamp index",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "subscribeAlerts",
+    "label": "Email subscribers on posting",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "body": "City Council",
+    "meetingDate": "2027-01-12",
+    "title": "Regular session",
+    "status": "Agenda posted"
+   },
+   {
+    "body": "Planning Commission",
+    "meetingDate": "2027-01-07",
+    "title": "Rezoning hearing, 400 Main St",
+    "status": "Minutes draft"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Browse agendas & minutes",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#1b5e43",
+   "accent": "#b9975b"
+  }
+ },
+ {
+  "vertical": "Local Governments",
+  "slug": "service-request-311-tracker",
+  "name": "311 Service Request Tracker",
+  "price": 149,
+  "purpose": "Resident 311 requests for potholes, streetlights, trash and code issues.",
+  "recordLabel": "Service request",
+  "fields": [
+   {
+    "key": "resident",
+    "label": "Resident",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "category",
+    "label": "Category",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Pothole",
+     "Streetlight",
+     "Trash/recycling",
+     "Code enforcement",
+     "Water/sewer",
+     "Parks",
+     "Other"
+    ]
+   },
+   {
+    "key": "location",
+    "label": "Location",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "description",
+    "label": "Description",
+    "type": "textarea",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "New",
+     "Assigned",
+     "In progress",
+     "Resolved",
+     "Closed"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "targetDays",
+    "label": "Resolution target (days)",
+    "type": "number",
+    "default": 5
+   },
+   {
+    "key": "photoUploads",
+    "label": "Photo uploads",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "publicMap",
+    "label": "Public request map",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "resident": "M. Alvarez",
+    "category": "Pothole",
+    "location": "5th & Main",
+    "description": "Deep pothole in eastbound lane.",
+    "status": "Assigned"
+   },
+   {
+    "resident": "S. Kim",
+    "category": "Streetlight",
+    "location": "Elm Ave pole 44",
+    "description": "Light out for three nights.",
+    "status": "In progress"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Report an issue",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#1b5e43",
+   "accent": "#b9975b"
+  }
+ },
+ {
+  "vertical": "Local Governments",
+  "slug": "public-meeting-comment-portal",
+  "name": "Public Meeting Comment Portal",
+  "price": 119,
+  "purpose": "Collect written public comments tied to agenda items before meetings.",
+  "recordLabel": "Public comment",
+  "fields": [
+   {
+    "key": "name",
+    "label": "Name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "meeting",
+    "label": "Meeting",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "agendaItem",
+    "label": "Agenda item",
+    "type": "text",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "comment",
+    "label": "Comment",
+    "type": "textarea",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Received",
+     "Published",
+     "Read into record",
+     "Withheld"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "closeHoursBefore",
+    "label": "Comments close (hours before)",
+    "type": "number",
+    "default": 2
+   },
+   {
+    "key": "publishComments",
+    "label": "Publish received comments",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "wordLimit",
+    "label": "Word limit",
+    "type": "number",
+    "default": 500
+   }
+  ],
+  "sampleData": [
+   {
+    "name": "D. Osei",
+    "meeting": "City Council 2027-01-12",
+    "agendaItem": "Item 7, rezoning",
+    "comment": "Please require a traffic study before approval.",
+    "status": "Published"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Submit a public comment",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#1b5e43",
+   "accent": "#b9975b"
+  }
+ },
+ {
+  "vertical": "Healthcare",
+  "slug": "appointment-reminders",
+  "name": "Appointment Reminders",
+  "price": 109,
+  "purpose": "Reduce no-shows with appointment reminders and confirm/reschedule links.",
+  "recordLabel": "Appointment",
+  "fields": [
+   {
+    "key": "patient",
+    "label": "Patient",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "provider",
+    "label": "Provider",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "type",
+    "label": "Visit type",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Checkup",
+     "Follow-up",
+     "Lab",
+     "Imaging",
+     "Telehealth"
+    ]
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Scheduled",
+     "Confirmed",
+     "Reschedule requested",
+     "Completed",
+     "No-show"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "reminderDaysBefore",
+    "label": "Remind (days before)",
+    "type": "number",
+    "default": 2
+   },
+   {
+    "key": "smsReminders",
+    "label": "SMS reminders",
+    "type": "checkbox",
+    "default": false
+   },
+   {
+    "key": "confirmLink",
+    "label": "Confirm/reschedule link",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "patient": "Patient A-1042",
+    "provider": "Dr. Rao",
+    "date": "2027-01-09",
+    "type": "Follow-up",
+    "status": "Confirmed"
+   },
+   {
+    "patient": "Patient B-2210",
+    "provider": "Dr. Ellis",
+    "date": "2027-01-10",
+    "type": "Lab",
+    "status": "Scheduled"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Manage reminders",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#0f7a94",
+   "accent": "#e4572e"
+  }
+ },
+ {
+  "vertical": "Healthcare",
+  "slug": "wellness-challenge",
+  "name": "Wellness Challenge",
+  "price": 229,
+  "purpose": "Team step, hydration and mindfulness challenges with leaderboards.",
+  "recordLabel": "Challenge entry",
+  "fields": [
+   {
+    "key": "participant",
+    "label": "Participant",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "team",
+    "label": "Team",
+    "type": "text",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "metric",
+    "label": "Metric",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Steps",
+     "Active minutes",
+     "Water (oz)",
+     "Mindfulness minutes"
+    ]
+   },
+   {
+    "key": "value",
+    "label": "Value",
+    "type": "number",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "date",
+    "required": true,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "challengeName",
+    "label": "Challenge name",
+    "type": "text",
+    "default": "January Move More"
+   },
+   {
+    "key": "leaderboard",
+    "label": "Public leaderboard",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "teamMode",
+    "label": "Team mode",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "participant": "Alex Morgan",
+    "team": "Clinic A",
+    "metric": "Steps",
+    "value": 12400,
+    "date": "2027-01-03"
+   },
+   {
+    "participant": "Jamie Lee",
+    "team": "Clinic B",
+    "metric": "Steps",
+    "value": 11850,
+    "date": "2027-01-03"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Join the challenge",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#0f7a94",
+   "accent": "#e4572e"
+  }
+ },
+ {
+  "vertical": "Healthcare",
+  "slug": "patient-education-library",
+  "name": "Patient Education Library",
+  "price": 139,
+  "purpose": "Curated patient-education articles and videos by condition and language.",
+  "recordLabel": "Education resource",
+  "fields": [
+   {
+    "key": "title",
+    "label": "Title",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "condition",
+    "label": "Condition / topic",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "language",
+    "label": "Language",
+    "type": "select",
+    "required": true,
+    "options": [
+     "English",
+     "Spanish",
+     "Other"
+    ]
+   },
+   {
+    "key": "format",
+    "label": "Format",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Article",
+     "Video",
+     "Handout"
+    ]
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Draft",
+     "Published",
+     "Archived"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "clinicianReview",
+    "label": "Clinician review required",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "readingLevel",
+    "label": "Target reading level",
+    "type": "text",
+    "default": "6th grade"
+   },
+   {
+    "key": "publicLibrary",
+    "label": "Public library",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "title": "Managing Blood Pressure at Home",
+    "condition": "Hypertension",
+    "language": "English",
+    "format": "Article",
+    "status": "Published"
+   },
+   {
+    "title": "Control de la diabetes",
+    "condition": "Diabetes",
+    "language": "Spanish",
+    "format": "Video",
+    "status": "Published"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Browse patient education",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#0f7a94",
+   "accent": "#e4572e"
+  }
+ },
+ {
+  "vertical": "Healthcare",
+  "slug": "clinic-shift-oncall-scheduler",
+  "name": "Clinic Shift & On-Call Scheduler",
+  "price": 239,
+  "purpose": "Staff shift schedules, on-call rotations and swap requests.",
+  "recordLabel": "Shift",
+  "fields": [
+   {
+    "key": "staff",
+    "label": "Staff member",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "role",
+    "label": "Role",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Physician",
+     "Nurse",
+     "MA",
+     "Front desk",
+     "On-call"
+    ]
+   },
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "shift",
+    "label": "Shift",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Day",
+     "Evening",
+     "Night",
+     "On-call"
+    ]
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Scheduled",
+     "Swap requested",
+     "Confirmed",
+     "Called out"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "swapApproval",
+    "label": "Manager approves swaps",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "publishWeeksAhead",
+    "label": "Publish (weeks ahead)",
+    "type": "number",
+    "default": 4
+   },
+   {
+    "key": "onCallAlerts",
+    "label": "On-call alerts",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "staff": "Dr. Rao",
+    "role": "On-call",
+    "date": "2027-01-10",
+    "shift": "On-call",
+    "status": "Confirmed"
+   },
+   {
+    "staff": "Nurse Ellis",
+    "role": "Nurse",
+    "date": "2027-01-10",
+    "shift": "Day",
+    "status": "Swap requested"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "View schedule",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#0f7a94",
+   "accent": "#e4572e"
+  }
+ },
+ {
+  "vertical": "Healthcare",
+  "slug": "health-screening-registration",
+  "name": "Health Screening Registration",
+  "price": 149,
+  "purpose": "Register residents for blood-pressure, diabetes and vaccination clinics.",
+  "recordLabel": "Screening registration",
+  "fields": [
+   {
+    "key": "name",
+    "label": "Name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "screening",
+    "label": "Screening",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Blood pressure",
+     "Diabetes A1C",
+     "Flu vaccination",
+     "Cholesterol",
+     "Vision"
+    ]
+   },
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Registered",
+     "Checked in",
+     "Completed",
+     "Waitlist"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "capacityPerClinic",
+    "label": "Capacity per clinic",
+    "type": "number",
+    "default": 60
+   },
+   {
+    "key": "walkIns",
+    "label": "Allow walk-ins",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "reminderEmail",
+    "label": "Reminder email",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "name": "R. Thompson",
+    "screening": "Blood pressure",
+    "date": "2027-01-17",
+    "status": "Registered"
+   },
+   {
+    "name": "L. Garcia",
+    "screening": "Flu vaccination",
+    "date": "2027-01-17",
+    "status": "Checked in"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Register for a screening",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#0f7a94",
+   "accent": "#e4572e"
+  }
+ },
+ {
+  "vertical": "Education",
+  "slug": "course-catalog-enrollment",
+  "name": "Course Catalog & Enrollment",
+  "price": 109,
+  "purpose": "Publish courses with seats, waitlists and enrollment confirmations.",
+  "recordLabel": "Course",
+  "fields": [
+   {
+    "key": "title",
+    "label": "Course title",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "instructor",
+    "label": "Instructor",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "seats",
+    "label": "Seats",
+    "type": "number",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "starts",
+    "label": "Starts",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Draft",
+     "Open",
+     "Full",
+     "Closed",
+     "Completed"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "waitlist",
+    "label": "Enable waitlists",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "tuition",
+    "label": "Default tuition ($)",
+    "type": "money",
+    "default": 0
+   },
+   {
+    "key": "certificates",
+    "label": "Completion certificates",
+    "type": "checkbox",
+    "default": false
+   }
+  ],
+  "sampleData": [
+   {
+    "title": "Algebra I",
+    "instructor": "Ms. Carter",
+    "seats": 28,
+    "starts": "2027-01-20",
+    "status": "Open"
+   },
+   {
+    "title": "Intro to Robotics",
+    "instructor": "Mr. Singh",
+    "seats": 20,
+    "starts": "2027-01-22",
+    "status": "Full"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Browse courses",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#2f4da1",
+   "accent": "#f2b705"
+  }
+ },
+ {
+  "vertical": "Education",
+  "slug": "parent-teacher-conferences",
+  "name": "Parent-Teacher Conference Scheduler",
+  "price": 229,
+  "purpose": "Families book conference slots; teachers manage rosters and notes.",
+  "recordLabel": "Conference booking",
+  "fields": [
+   {
+    "key": "student",
+    "label": "Student",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "teacher",
+    "label": "Teacher",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "slot",
+    "label": "Time slot",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Booked",
+     "Confirmed",
+     "Completed",
+     "Cancelled"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "slotMinutes",
+    "label": "Slot length (minutes)",
+    "type": "number",
+    "default": 15
+   },
+   {
+    "key": "virtualOption",
+    "label": "Virtual meeting option",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "reminderEmail",
+    "label": "Reminder email",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "student": "Emma R.",
+    "teacher": "Ms. Carter",
+    "date": "2027-02-11",
+    "slot": "4:15 PM",
+    "status": "Confirmed"
+   },
+   {
+    "student": "Liam T.",
+    "teacher": "Mr. Singh",
+    "date": "2027-02-11",
+    "slot": "4:30 PM",
+    "status": "Booked"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Book a conference",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#2f4da1",
+   "accent": "#f2b705"
+  }
+ },
+ {
+  "vertical": "Education",
+  "slug": "bus-route-pickup-alerts",
+  "name": "Bus Route & Pickup Alerts",
+  "price": 129,
+  "purpose": "Bus routes, stop times and delay alerts for families.",
+  "recordLabel": "Bus route",
+  "fields": [
+   {
+    "key": "route",
+    "label": "Route",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "driver",
+    "label": "Driver",
+    "type": "text",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "firstStop",
+    "label": "First stop",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "On time",
+     "Delayed",
+     "Cancelled",
+     "Substitute driver"
+    ]
+   },
+   {
+    "key": "note",
+    "label": "Note",
+    "type": "text",
+    "required": false,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "alertSubscribers",
+    "label": "Family alert subscribers",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "delayThreshold",
+    "label": "Alert after delay (minutes)",
+    "type": "number",
+    "default": 10
+   },
+   {
+    "key": "publicRoutes",
+    "label": "Public route list",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "route": "Route 4, Northside",
+    "driver": "J. Brooks",
+    "firstStop": "Oak & 5th, 6:52 AM",
+    "status": "On time"
+   },
+   {
+    "route": "Route 9, Riverside",
+    "driver": "T. Nguyen",
+    "firstStop": "River Rd & Mill, 7:05 AM",
+    "status": "Delayed",
+    "note": "Detour on Mill St, about 12 minutes."
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Check bus routes",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#2f4da1",
+   "accent": "#f2b705"
+  }
+ },
+ {
+  "vertical": "Education",
+  "slug": "student-club-activity-signup",
+  "name": "Student Club & Activity Signup",
+  "price": 139,
+  "purpose": "Club catalog, signups, rosters and advisor approvals.",
+  "recordLabel": "Club",
+  "fields": [
+   {
+    "key": "name",
+    "label": "Club name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "advisor",
+    "label": "Advisor",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "meets",
+    "label": "Meets",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "capacity",
+    "label": "Capacity",
+    "type": "number",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Open",
+     "Full",
+     "Closed"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "advisorApproval",
+    "label": "Advisor approves members",
+    "type": "checkbox",
+    "default": false
+   },
+   {
+    "key": "parentConsent",
+    "label": "Parent consent required",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "publicCatalog",
+    "label": "Public club catalog",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "name": "Robotics Club",
+    "advisor": "Mr. Singh",
+    "meets": "Tue/Thu 3:30 PM, Lab 2",
+    "capacity": 24,
+    "status": "Open"
+   },
+   {
+    "name": "Drama Society",
+    "advisor": "Ms. Alvarez",
+    "meets": "Mon/Wed 4 PM, Auditorium",
+    "capacity": 40,
+    "status": "Open"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Join a club",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#2f4da1",
+   "accent": "#f2b705"
+  }
+ },
+ {
+  "vertical": "Education",
+  "slug": "alumni-mentoring-directory",
+  "name": "Alumni Mentoring Directory",
+  "price": 129,
+  "purpose": "Alumni mentors by career field with student match requests.",
+  "recordLabel": "Mentor",
+  "fields": [
+   {
+    "key": "name",
+    "label": "Mentor name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "classYear",
+    "label": "Class year",
+    "type": "number",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "field",
+    "label": "Career field",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "employer",
+    "label": "Employer",
+    "type": "text",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Available",
+     "Matched",
+     "Inactive"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "studentRequests",
+    "label": "Students can request matches",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "maxMentees",
+    "label": "Max mentees per mentor",
+    "type": "number",
+    "default": 3
+   },
+   {
+    "key": "publicDirectory",
+    "label": "Public directory",
+    "type": "checkbox",
+    "default": false
+   }
+  ],
+  "sampleData": [
+   {
+    "name": "Sarah Kim",
+    "classYear": 2012,
+    "field": "Software engineering",
+    "employer": "Northwind",
+    "status": "Available"
+   },
+   {
+    "name": "David Osei",
+    "classYear": 2008,
+    "field": "Medicine",
+    "employer": "City Clinic",
+    "status": "Matched"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Find a mentor",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#2f4da1",
+   "accent": "#f2b705"
+  }
+ },
+ {
+  "vertical": "Technology",
+  "slug": "release-notes-changelog",
+  "name": "Release Notes & Changelog",
+  "price": 249,
+  "purpose": "Publish versioned release notes with subscribe-to-updates.",
+  "recordLabel": "Release",
+  "fields": [
+   {
+    "key": "version",
+    "label": "Version",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "title",
+    "label": "Title",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "highlights",
+    "label": "Highlights",
+    "type": "textarea",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Draft",
+     "Published"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "subscribe",
+    "label": "Email subscribers",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "rssFeed",
+    "label": "RSS feed",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "showBreaking",
+    "label": "Flag breaking changes",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "version": "2.4.0",
+    "title": "Faster search and saved views",
+    "date": "2026-12-18",
+    "highlights": "Search is 3x faster. Saved views sync across devices.",
+    "status": "Published"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Read release notes",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#5b5bd6",
+   "accent": "#22b8cf"
+  }
+ },
+ {
+  "vertical": "Technology",
+  "slug": "developer-api-keys",
+  "name": "Developer API Keys",
+  "price": 139,
+  "purpose": "Issue and revoke developer API keys with scopes and usage limits.",
+  "recordLabel": "API key record",
+  "fields": [
+   {
+    "key": "name",
+    "label": "Key name",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "owner",
+    "label": "Owner",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "scope",
+    "label": "Scope",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Read only",
+     "Read/write",
+     "Admin"
+    ]
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Active",
+     "Revoked",
+     "Expired"
+    ]
+   },
+   {
+    "key": "expires",
+    "label": "Expires",
+    "type": "date",
+    "required": false,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "defaultExpiryDays",
+    "label": "Default expiry (days)",
+    "type": "number",
+    "default": 365
+   },
+   {
+    "key": "rateLimitPerMinute",
+    "label": "Rate limit (requests/min)",
+    "type": "number",
+    "default": 600
+   },
+   {
+    "key": "requireApproval",
+    "label": "Admin approval for new keys",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "name": "Mobile app, production",
+    "owner": "Platform team",
+    "scope": "Read/write",
+    "status": "Active",
+    "expires": "2027-12-01"
+   },
+   {
+    "name": "Partner integration",
+    "owner": "Integrations",
+    "scope": "Read only",
+    "status": "Active"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Manage API keys",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#5b5bd6",
+   "accent": "#22b8cf"
+  }
+ },
+ {
+  "vertical": "Technology",
+  "slug": "status-page-incident-alerts",
+  "name": "Status Page & Incident Alerts",
+  "price": 109,
+  "purpose": "Public status page with incidents, maintenance windows and subscribers.",
+  "recordLabel": "Incident",
+  "fields": [
+   {
+    "key": "title",
+    "label": "Incident title",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "service",
+    "label": "Service",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "severity",
+    "label": "Severity",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Minor",
+     "Major",
+     "Critical",
+     "Maintenance"
+    ]
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Investigating",
+     "Identified",
+     "Monitoring",
+     "Resolved"
+    ]
+   },
+   {
+    "key": "started",
+    "label": "Started",
+    "type": "date",
+    "required": true,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "subscribers",
+    "label": "Status subscribers",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "uptimeHistory",
+    "label": "Show 90-day uptime",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "maintenanceNoticeDays",
+    "label": "Maintenance notice (days)",
+    "type": "number",
+    "default": 7
+   }
+  ],
+  "sampleData": [
+   {
+    "title": "Elevated API latency",
+    "service": "API",
+    "severity": "Minor",
+    "status": "Monitoring",
+    "started": "2026-12-30"
+   },
+   {
+    "title": "Scheduled database upgrade",
+    "service": "Database",
+    "severity": "Maintenance",
+    "status": "Resolved",
+    "started": "2026-12-20"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "View system status",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#5b5bd6",
+   "accent": "#22b8cf"
+  }
+ },
+ {
+  "vertical": "Technology",
+  "slug": "feature-request-roadmap-voting",
+  "name": "Feature Request & Roadmap Voting",
+  "price": 229,
+  "purpose": "Collect feature requests, votes and a public roadmap by status.",
+  "recordLabel": "Feature request",
+  "fields": [
+   {
+    "key": "title",
+    "label": "Request",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "description",
+    "label": "Description",
+    "type": "textarea",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "votes",
+    "label": "Votes",
+    "type": "number",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Under review",
+     "Planned",
+     "In progress",
+     "Shipped",
+     "Declined"
+    ]
+   },
+   {
+    "key": "requester",
+    "label": "Requester",
+    "type": "text",
+    "required": false,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "publicRoadmap",
+    "label": "Public roadmap",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "voting",
+    "label": "Member voting",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "notifyVoters",
+    "label": "Notify voters on status change",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "title": "Dark mode for admin",
+    "description": "A dark theme for evening work.",
+    "votes": 214,
+    "status": "Planned"
+   },
+   {
+    "title": "Bulk member import",
+    "description": "CSV import with duplicate detection.",
+    "votes": 168,
+    "status": "In progress"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Vote on features",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#5b5bd6",
+   "accent": "#22b8cf"
+  }
+ },
+ {
+  "vertical": "Technology",
+  "slug": "customer-support-ticket-portal",
+  "name": "Customer Support Ticket Portal",
+  "price": 139,
+  "purpose": "Customer support tickets with priorities, SLAs and satisfaction surveys.",
+  "recordLabel": "Support ticket",
+  "fields": [
+   {
+    "key": "customer",
+    "label": "Customer",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "subject",
+    "label": "Subject",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "priority",
+    "label": "Priority",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Low",
+     "Normal",
+     "High",
+     "Urgent"
+    ]
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "New",
+     "Open",
+     "Waiting on customer",
+     "Resolved",
+     "Closed"
+    ]
+   },
+   {
+    "key": "assignee",
+    "label": "Assignee",
+    "type": "text",
+    "required": false,
+    "options": []
+   }
+  ],
+  "settings": [
+   {
+    "key": "slaHours",
+    "label": "First-response SLA (hours)",
+    "type": "number",
+    "default": 8
+   },
+   {
+    "key": "satisfactionSurvey",
+    "label": "Satisfaction survey",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "publicKbLinks",
+    "label": "Suggest knowledge-base articles",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "customer": "Acme Co-op",
+    "subject": "Cannot export member list",
+    "priority": "High",
+    "status": "Open",
+    "assignee": "Support, Tier 2"
+   },
+   {
+    "customer": "Riverton HOA",
+    "subject": "Password reset loop",
+    "priority": "Normal",
+    "status": "Resolved"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Open a support ticket",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#5b5bd6",
+   "accent": "#22b8cf"
+  }
+ },
+ {
+  "vertical": "Trade Associations",
+  "slug": "certification-ce-credits",
+  "name": "Certification & CE Credits",
+  "price": 169,
+  "purpose": "Track certifications, continuing-education credits and renewals.",
+  "recordLabel": "Certification record",
+  "fields": [
+   {
+    "key": "member",
+    "label": "Member",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "credential",
+    "label": "Credential",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "credits",
+    "label": "CE credits",
+    "type": "number",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "expires",
+    "label": "Expires",
+    "type": "date",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Active",
+     "Renewal due",
+     "Expired",
+     "Revoked"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "creditsRequired",
+    "label": "Credits required per cycle",
+    "type": "number",
+    "default": 30
+   },
+   {
+    "key": "renewalReminderDays",
+    "label": "Renewal reminder (days)",
+    "type": "number",
+    "default": 60
+   },
+   {
+    "key": "publicRegistry",
+    "label": "Public credential registry",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "member": "Karen Doyle",
+    "credential": "Certified Association Executive",
+    "credits": 24,
+    "expires": "2027-06-30",
+    "status": "Active"
+   },
+   {
+    "member": "Paul Nguyen",
+    "credential": "Certified Trade Specialist",
+    "credits": 30,
+    "expires": "2027-02-15",
+    "status": "Renewal due"
+   }
+  ],
+  "publicSubmit": false,
+  "cta": "Track certifications",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#8a3b2e",
+   "accent": "#d6b25e"
+  }
+ },
+ {
+  "vertical": "Trade Associations",
+  "slug": "job-board-career-center",
+  "name": "Job Board & Career Center",
+  "price": 169,
+  "purpose": "Member job postings, applications and career resources.",
+  "recordLabel": "Job posting",
+  "fields": [
+   {
+    "key": "title",
+    "label": "Job title",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "employer",
+    "label": "Employer",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "location",
+    "label": "Location",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "type",
+    "label": "Type",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Full-time",
+     "Part-time",
+     "Contract",
+     "Internship"
+    ]
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Draft",
+     "Published",
+     "Filled",
+     "Expired"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "postingDays",
+    "label": "Posting length (days)",
+    "type": "number",
+    "default": 30
+   },
+   {
+    "key": "memberDiscount",
+    "label": "Member posting discount (%)",
+    "type": "number",
+    "default": 50
+   },
+   {
+    "key": "resumeBank",
+    "label": "Resume bank",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "title": "Operations Manager",
+    "employer": "Summit Manufacturing",
+    "location": "Hybrid, Columbus",
+    "type": "Full-time",
+    "status": "Published"
+   },
+   {
+    "title": "Membership Coordinator",
+    "employer": "State Builders Association",
+    "location": "Remote",
+    "type": "Full-time",
+    "status": "Published"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Browse jobs",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#8a3b2e",
+   "accent": "#d6b25e"
+  }
+ },
+ {
+  "vertical": "Trade Associations",
+  "slug": "expo-booth-manager",
+  "name": "Expo Booth Manager",
+  "price": 129,
+  "purpose": "Sell and assign expo booths with floor-plan tiers and exhibitor listings.",
+  "recordLabel": "Booth",
+  "fields": [
+   {
+    "key": "exhibitor",
+    "label": "Exhibitor",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "booth",
+    "label": "Booth",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "tier",
+    "label": "Tier",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Premium",
+     "Standard",
+     "Startup",
+     "Nonprofit"
+    ]
+   },
+   {
+    "key": "price",
+    "label": "Price ($)",
+    "type": "money",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Available",
+     "Reserved",
+     "Paid",
+     "Waitlist"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "earlyBirdDiscount",
+    "label": "Early-bird discount (%)",
+    "type": "number",
+    "default": 15
+   },
+   {
+    "key": "publicExhibitorList",
+    "label": "Public exhibitor list",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "floorPlan",
+    "label": "Interactive floor plan",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "exhibitor": "Summit Manufacturing",
+    "booth": "A-101",
+    "tier": "Premium",
+    "price": 4500,
+    "status": "Paid"
+   },
+   {
+    "exhibitor": "Bright Tools Inc.",
+    "booth": "B-214",
+    "tier": "Standard",
+    "price": 2200,
+    "status": "Reserved"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Reserve a booth",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#8a3b2e",
+   "accent": "#d6b25e"
+  }
+ },
+ {
+  "vertical": "Trade Associations",
+  "slug": "member-directory-company-profiles",
+  "name": "Member Directory & Company Profiles",
+  "price": 139,
+  "purpose": "Searchable member-company directory with categories and logos.",
+  "recordLabel": "Company profile",
+  "fields": [
+   {
+    "key": "company",
+    "label": "Company",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "category",
+    "label": "Category",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "type": "text",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "website",
+    "label": "Website",
+    "type": "url",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Active",
+     "Pending review",
+     "Inactive"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "publicDirectory",
+    "label": "Public directory",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "featuredListings",
+    "label": "Featured listings",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "selfEdit",
+    "label": "Members edit own profile",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "company": "Summit Manufacturing",
+    "category": "Manufacturing",
+    "city": "Columbus",
+    "website": "https://example.org",
+    "status": "Active"
+   },
+   {
+    "company": "Bright Tools Inc.",
+    "category": "Equipment",
+    "city": "Dayton",
+    "status": "Active"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Search the directory",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#8a3b2e",
+   "accent": "#d6b25e"
+  }
+ },
+ {
+  "vertical": "Trade Associations",
+  "slug": "advocacy-action-center",
+  "name": "Advocacy Action Center",
+  "price": 149,
+  "purpose": "Legislative alerts with member emails to representatives and campaign tracking.",
+  "recordLabel": "Advocacy campaign",
+  "fields": [
+   {
+    "key": "title",
+    "label": "Campaign",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "issue",
+    "label": "Issue",
+    "type": "textarea",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "target",
+    "label": "Target officials",
+    "type": "text",
+    "required": true,
+    "options": []
+   },
+   {
+    "key": "actions",
+    "label": "Member actions",
+    "type": "number",
+    "required": false,
+    "options": []
+   },
+   {
+    "key": "status",
+    "label": "Status",
+    "type": "select",
+    "required": true,
+    "options": [
+     "Draft",
+     "Active",
+     "Closed"
+    ]
+   }
+  ],
+  "settings": [
+   {
+    "key": "emailTool",
+    "label": "Email-your-representative tool",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "talkingPoints",
+    "label": "Include talking points",
+    "type": "checkbox",
+    "default": true
+   },
+   {
+    "key": "publicCampaigns",
+    "label": "Public campaign pages",
+    "type": "checkbox",
+    "default": true
+   }
+  ],
+  "sampleData": [
+   {
+    "title": "Support HB 214, workforce training credits",
+    "issue": "HB 214 expands employer training tax credits.",
+    "target": "State House Commerce Committee",
+    "actions": 342,
+    "status": "Active"
+   }
+  ],
+  "publicSubmit": true,
+  "cta": "Take action",
+  "version": "1.0.0",
+  "palette": {
+   "primary": "#8a3b2e",
+   "accent": "#d6b25e"
+  }
+ }
+]

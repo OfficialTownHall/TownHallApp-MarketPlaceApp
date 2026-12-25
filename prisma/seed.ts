@@ -17,7 +17,7 @@ async function main(){
  await db.user.upsert({where:{email:"admin@townhall.software"},update:{},create:{name:"Marketplace Admin",email:"admin@townhall.software",username:"admin",role:UserRole.ADMIN} as any});
  for(const p of products as any[]){
   const d=(details as any)[p.slug];
-  const product=await db.product.upsert({where:{slug:p.slug},update:{},create:{
+  const product=await db.product.upsert({where:{slug:p.slug},update:{title:p.name,description:p.tagline,featuredImage:p.img,priceCents:p.price*100,listPriceCents:d.listPrice*100,discountPercent:d.savePct,rating:p.rating,reviewCount:p.reviews,sales:p.sales,version:p.version,badge:p.badge,included:p.features},create:{
    slug:p.slug,title:p.name,description:p.tagline,about:`${p.tagline} Built specifically for ${p.vertical_name.toLowerCase()} running TownHall.`,
    type:p.type==="Template"?ProductType.TEMPLATE:ProductType.PLUGIN,featuredImage:p.img,priceCents:p.price*100,listPriceCents:d.listPrice*100,
    discountPercent:d.savePct,rating:p.rating,reviewCount:p.reviews,sales:p.sales,version:p.version,upgradeVersion:p.version,

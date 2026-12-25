@@ -15,14 +15,15 @@ const token=adminToken;
 const authed=(r:NextRequest)=>isAdminRequest(r);
 async function bootstrap(){
  if(!hasDatabase())return demoAdminData();
- const [products,categories,reviews,users,orders,settings,taxRates,licenses]=await Promise.all([
+ const [products,categories,reviews,users,orders,settings,taxRates,licenses,auditLogs]=await Promise.all([
   db.product.findMany({include:{category:true,author:true,gallery:{orderBy:{sortOrder:"asc"}},faqs:{orderBy:{sortOrder:"asc"}}},orderBy:{title:"asc"}}),
   db.category.findMany({orderBy:{sortOrder:"asc"}}),
   db.review.findMany({include:{product:true},orderBy:{createdAt:"desc"}}),
   db.user.findMany({orderBy:{name:"asc"}}),
   db.order.findMany({include:{items:{include:{product:true,licenses:true}}},orderBy:{createdAt:"desc"}}),
   db.setting.findMany(),db.taxRate.findMany(),
-  (db as any).license.findMany({include:{product:true,activations:true,orderItem:{include:{order:true}}},orderBy:{issuedAt:"desc"}}).catch(()=>[])]);
+  (db as any).license.findMany({include:{product:true,activations:true,orderItem:{include:{order:true}}},orderBy:{issuedAt:"desc"}}).catch(()=>[]),
+  (db as any).licenseAuditLog.findMany({orderBy:{createdAt:"desc"},take:200,include:{license:{select:{productSlug:true}}}}).catch(()=>[])]);
  const s:Object=Object.fromEntries(settings.map(x=>[x.key,x.value]));
  return {mode:"mysql",products:products.map(p=>({id:p.id,slug:p.slug,title:p.title,description:p.description,about:p.about||"",type:p.type==="TEMPLATE"?"Template":"Plugin",status:p.status,featuredImage:p.featuredImage,price:p.priceCents/100,listPrice:(p.listPriceCents||p.priceCents)/100,discountPercent:p.discountPercent,category:p.category.slug,categoryName:p.category.name,author:p.author?.name||"",version:p.version,upgradeVersion:p.upgradeVersion||p.version,lastUpdated:p.lastUpdatedAt.toISOString().slice(0,10),sales:p.sales,rating:Number(p.rating),reviewCount:p.reviewCount,moneyBackGuarantee:p.moneyBackGuarantee,guaranteeDays:p.guaranteeDays,staffPick:p.staffPick,badge:p.badge,license:p.license,included:p.included as string[],requirements:p.requirements||"",installation:p.installation||"",documentation:p.documentation||"",gallery:p.gallery.map(g=>g.url),faqs:p.faqs.map(f=>({q:f.question,a:f.answer})),downloadUrl:(p as {downloadUrl?:string|null}).downloadUrl||""})),
  categories:categories.map(c=>({slug:c.slug,name:c.name,primary:c.primaryColor,accent:c.accentColor})),
@@ -30,10 +31,10 @@ async function bootstrap(){
  users:users.map(u=>({id:u.id,name:u.name,email:u.email,role:u.role,storeName:u.storeName||"",active:u.active,permissions:u.permissions||{}})),
  orders:orders.map(o=>({id:o.number,customer:o.customerName,email:o.customerEmail,product:o.items.map(i=>i.product.title).join(", "),items:o.items.map(i=>({title:i.product.title,slug:i.product.slug,type:i.product.type==="TEMPLATE"?"Template":"Plugin",quantity:(i as any).quantity||1,price:i.priceCents/100})),licenses:o.items.flatMap(i=>((i as any).licenses||[]).map((l:any)=>({maskedApiKey:maskApiKey(l.kind==="TEMPLATE"?"template":"plugin",l.mode==="TEST",l.keyLast4),status:l.status,mode:l.mode}))),subtotal:o.subtotalCents/100,discount:o.discountCents/100,total:o.totalCents/100,status:o.status,mode:(o as any).mode||"LIVE",date:o.createdAt.toISOString().slice(0,10),createdAt:o.createdAt.toISOString()})),
  licenses:(licenses||[]).map((l:any)=>({id:l.id,orderNumber:l.orderItem.order.number,customerEmail:l.customerEmail,productTitle:l.product.title,productSlug:l.productSlug,kind:l.kind==="TEMPLATE"?"template":"plugin",type:l.kind==="TEMPLATE"?"Template":"Plugin",mode:l.mode,status:l.status,maskedApiKey:maskApiKey(l.kind==="TEMPLATE"?"template":"plugin",l.mode==="TEST",l.keyLast4),issuedAt:l.issuedAt.toISOString().slice(0,10),activations:l.activations.map((a:any)=>({siteHost:a.siteHost,siteUrl:a.siteUrl,version:a.version,lastVerifiedAt:a.lastVerifiedAt.toISOString().slice(0,10)}))})),
- settings:{...demoAdminData().settings,...s},taxRates:taxRates.map(t=>({id:t.id,name:t.name,region:t.region,ratePercent:Number(t.ratePercent),enabled:t.enabled}))};
+ auditLogs:(auditLogs||[]).map((r:any)=>({id:r.id,action:r.action,detail:r.detail,createdAt:r.createdAt.toISOString(),productSlug:r.license?.productSlug||""})),settings:{...demoAdminData().settings,...s},taxRates:taxRates.map(t=>({id:t.id,name:t.name,region:t.region,ratePercent:Number(t.ratePercent),enabled:t.enabled}))};
 }
 const stripeStatus=(settings?:any)=>stripeStatusFor(normalizeStripeSettings(settings));
-export async function GET(r:NextRequest){if(!authed(r))return NextResponse.json({error:"login-required",demo:!process.env.ADMIN_PASSWORD},{status:401});try{const d:any=await bootstrap();const st=stripeStatus(d.settings?.stripe);d.stripeStatus=st;if(d.settings?.stripe){d.settings.stripe={...normalizeStripeSettings(d.settings.stripe),...st};delete d.settings.stripe.secretKey;delete d.settings.stripe.webhookSecret;}return NextResponse.json(d);}catch(e){const demo:any=demoAdminData();return NextResponse.json({...demo,mode:"demo-fallback",stripeStatus:stripeStatus(demo.settings?.stripe),warning:String(e)});}}
+export async function GET(r:NextRequest){if(!authed(r))return NextResponse.json({error:"login-required",demo:!process.env.ADMIN_PASSWORD},{status:401});try{const d:any=await bootstrap();const st=stripeStatus(d.settings?.stripe);d.stripeStatus=st;if(d.settings?.stripe){d.settings.stripe={...normalizeStripeSettings(d.settings.stripe),...st};delete d.settings.stripe.secretKey;delete d.settings.stripe.webhookSecret;}return NextResponse.json(d);}catch(e){const demo:any=demoAdminData();return NextResponse.json({...demo,mode:"demo-fallback",auditLogs:[],stripeStatus:stripeStatus(demo.settings?.stripe),warning:String(e)});}}
 export async function POST(r:NextRequest){
  if(!sameOrigin(r))return NextResponse.json({error:"Cross-origin request rejected."},{status:403});
  const body=await r.json().catch(()=>({}));

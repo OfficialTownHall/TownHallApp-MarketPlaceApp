@@ -28,7 +28,7 @@ Requires Node.js 18.18+.
 - `/shop` — full catalog with search / vertical / type filters and sorting;
   selecting a vertical puts its name in the page title
   (e.g. `/shop?vertical=healthcare`, `/shop?q=donor`, `/shop?type=Plugin`)
-- `/products/<slug>` — 54 statically generated product detail pages
+- `/products/<slug>` — 72 statically generated product detail pages
   (3 templates + 3 plugins per vertical) with white breadcrumbs, reviews
   slider (arrows, dots, auto-scroll), and Related Products
 - `/cart` — shopping cart (browser-local, `localStorage`);
@@ -69,7 +69,7 @@ data to replace with real listings.
 - `components/marketplace-client.tsx` — all interactive behavior (cart,
   checkout validation, shop filters, dropdown/tabs, modals, review slider,
   lazy-image fade-in), re-initialized on every route change
-- `lib/products.json` — the 54-product catalog; `lib/product-details.json` —
+- `lib/products.json` — the 72-product catalog; `lib/product-details.json` —
   per-product list price, 8 reviews and related products;
   `lib/products.ts` — typed accessors. Product pages are generated from
   this data (`generateStaticParams`), with Open Graph/Twitter metadata on every page
@@ -90,7 +90,7 @@ Next.js app (reverse proxy to the Node process).
 
 ## MySQL database & admin panel
 
-The marketplace includes a Prisma/MySQL database (`prisma/schema.prisma`) seeded with all demo content: 54 templates/plugins, 9 vertical categories, authors/designers/developers, gallery images, FAQs, installation/documentation, 432 reviews, demo orders, cart/listing/Stripe/tax/seller settings.
+The marketplace includes a Prisma/MySQL database (`prisma/schema.prisma`) seeded with all demo content: 72 templates/plugins, 9 vertical categories, authors/designers/developers, gallery images, FAQs, installation/documentation, 432 reviews, demo orders, cart/listing/Stripe/tax/seller settings.
 
 ```bash
 cp .env.example .env   # set DATABASE_URL, ADMIN_PASSWORD, Stripe keys
@@ -154,7 +154,7 @@ Fulfillment is idempotent (webhook + success-page retrieval).
 
 Storefront sync: with `DATABASE_URL` configured, home/shop/product
 pages and cart/checkout pricing read **published** products from MySQL
-(admin edits show immediately); without it the bundled 54-product
+(admin edits show immediately); without it the bundled 72-product
 sample catalog is used and labelled demo. Tests:
 `npx tsx scripts/test-licensing.ts` (DB integration when
 `TEST_DATABASE_URL` points at a migrated+seeded MySQL).

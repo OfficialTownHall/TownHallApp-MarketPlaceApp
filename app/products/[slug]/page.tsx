@@ -124,8 +124,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 <span className="text-amber-500 tracking-tight" aria-label={`Rated ${p.rating} out of 5`}>
                   ★★★★⯨
                 </span>
-                <strong>{p.rating}</strong>
-                <span className="text-slate-400">({p.reviews} reviews)</span>
+                {p.reviews > 0 ? (<><strong>{p.rating}</strong>
+                <span className="text-slate-400">({p.reviews} reviews)</span></>) : (
+                <span className="text-slate-400">New — no reviews yet</span>)}
               </div>
               <button className="btn mt-6 w-full justify-center !py-3.5" data-add-to-cart={p.slug}>
                 Add to Cart
