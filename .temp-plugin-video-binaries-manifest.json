@@ -1,0 +1,594 @@
+{
+ "files": [
+  {
+   "path": "public/assets/videos/marketplace-admin-download.jpg",
+   "bytes": 108669,
+   "md5": "0c72df77de0ae5b2134b7009876033b5",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/marketplace-admin-download.mp4",
+   "bytes": 1285117,
+   "md5": "5052f3ef67f97ff0274f994f4520a07c",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/marketplace-featured-video-upload.jpg",
+   "bytes": 93228,
+   "md5": "1e61b9daada23e2d71162f24e6699518",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/marketplace-featured-video-upload.mp4",
+   "bytes": 1239741,
+   "md5": "4e23247d60859639ff4101201245904c",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/marketplace-review-moderation.jpg",
+   "bytes": 94479,
+   "md5": "b8589faf25061b8291921ef2e39309f0",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/marketplace-review-moderation.mp4",
+   "bytes": 1233861,
+   "md5": "3e9446567435aafa2eb61ba790ea9e5f",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/marketplace-stripe-sandbox.jpg",
+   "bytes": 90910,
+   "md5": "b8763abc764fa90c1e5681a8128ab083",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/marketplace-stripe-sandbox.mp4",
+   "bytes": 1262873,
+   "md5": "84e57eff49f78f8a91896d2583940e63",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/311-service-requests.jpg",
+   "bytes": 155314,
+   "md5": "a99b456f40a5ae0470eea0a07e26d0d2",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/311-service-requests.mp4",
+   "bytes": 7230356,
+   "md5": "42a2cdc3d4061b92c9fa8c6f2b34678f",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/alumni-giving-portal.jpg",
+   "bytes": 149185,
+   "md5": "f2e6380a5147bafabcde8b177a5bf8bb",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/alumni-giving-portal.mp4",
+   "bytes": 8345766,
+   "md5": "9af7142b9405c35d9f7ca25783092947",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/amenity-reservations.jpg",
+   "bytes": 242003,
+   "md5": "c9da1266df097a65d692dc569fe07fd8",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/amenity-reservations.mp4",
+   "bytes": 7517713,
+   "md5": "823dc9655d0dea07841fd82f4e8bcc92",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/appointment-reminders-waitlist.jpg",
+   "bytes": 128574,
+   "md5": "bdd7fdc98978be37eabbd79cc17aeb5f",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/appointment-reminders-waitlist.mp4",
+   "bytes": 7503216,
+   "md5": "95a2f9676b4c952b948f55f697f5bdd7",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/architectural-request-manager.jpg",
+   "bytes": 138712,
+   "md5": "e7f7d64ec943c9353e66dbba1e47a6f1",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/architectural-request-manager.mp4",
+   "bytes": 7414812,
+   "md5": "6de2fac61ad0f157ccccbc18a4053cc7",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/beta-tester-program.jpg",
+   "bytes": 129540,
+   "md5": "f556732aae7e67ba6c09e9f4cc941d84",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/beta-tester-program.mp4",
+   "bytes": 7667300,
+   "md5": "8a026aa486d11dd91010297a3b739b81",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/board-election-manager.jpg",
+   "bytes": 125737,
+   "md5": "f7cc69b9c2de841554f48e9bb339e17a",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/board-election-manager.mp4",
+   "bytes": 7963736,
+   "md5": "590759889c1e7cd86cee5a34e8b33a7c",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/branch-appointment-scheduler.jpg",
+   "bytes": 128500,
+   "md5": "3cab7cc1ef169f7c38eaa92d02f58c07",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/branch-appointment-scheduler.mp4",
+   "bytes": 7997864,
+   "md5": "bffdad1aa26bbfda24d5e22eb1063609",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/care-team-directory.jpg",
+   "bytes": 130490,
+   "md5": "dd5ca395d59ceea67d3f57df79902721",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/care-team-directory.mp4",
+   "bytes": 6982615,
+   "md5": "0a041a96ca50a0792fa23bbcf3fbdf36",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/certification-tracker.jpg",
+   "bytes": 137643,
+   "md5": "aef2c714225fbd3eaf771528fbb69a0f",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/certification-tracker.mp4",
+   "bytes": 7555902,
+   "md5": "696bb6ff19dfb86204129fe7c11e1252",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/committee-workspace.jpg",
+   "bytes": 122257,
+   "md5": "f20e94565390e1ea67f2d85da92a2ff1",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/committee-workspace.mp4",
+   "bytes": 7881816,
+   "md5": "6a6ad6bc99e94b781ee914047d86f766",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/course-catalog-registration.jpg",
+   "bytes": 199168,
+   "md5": "f19f9a253568ba17fedbacec2f769187",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/course-catalog-registration.mp4",
+   "bytes": 8221166,
+   "md5": "761384d663d8c87ef2b3503e56371007",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/customer-success-dashboard.jpg",
+   "bytes": 150087,
+   "md5": "4839c68ab71ced436c5c3e60314c1f1e",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/customer-success-dashboard.mp4",
+   "bytes": 7415376,
+   "md5": "b09082e7385dcae00f99cae801b3b7f8",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/developer-api-portal.jpg",
+   "bytes": 125939,
+   "md5": "998b5e1a50467d31b4762e9cb37510c6",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/developer-api-portal.mp4",
+   "bytes": 7452781,
+   "md5": "04bef0c017468d004230df2ab6eedcd5",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/donor-crm-recurring-giving.jpg",
+   "bytes": 129649,
+   "md5": "a13ddec98e3ff79c705c1e23e2e0506d",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/donor-crm-recurring-giving.mp4",
+   "bytes": 7849021,
+   "md5": "cfdc4286eb227f804deabc0b8182065d",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/dues-assessments.jpg",
+   "bytes": 124429,
+   "md5": "69f18ee2ed207e4551c291070a6f262d",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/dues-assessments.mp4",
+   "bytes": 6583136,
+   "md5": "5c74ef3ed71727dc2dcf13cd5768228b",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/event-ticketing-auctions.jpg",
+   "bytes": 159632,
+   "md5": "cc3f8884461ed828eb92382557de9fd9",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/event-ticketing-auctions.mp4",
+   "bytes": 7874781,
+   "md5": "232d297ce407af1db5d98e313574e187",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/facility-room-booking.jpg",
+   "bytes": 162791,
+   "md5": "58a7f2756185743979ba36dc22403f23",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/facility-room-booking.mp4",
+   "bytes": 8387449,
+   "md5": "5169be9dab6882e39326d4e08f188066",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/financial-wellness-coach.jpg",
+   "bytes": 129937,
+   "md5": "a0c279a18132dcdbbf672c0a3798d6e4",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/financial-wellness-coach.mp4",
+   "bytes": 7587673,
+   "md5": "5e7d7a924d558a144b3d7749e08c05ab",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/fraud-alert-center.jpg",
+   "bytes": 169416,
+   "md5": "5dc428ea3e3fc22d381fb2e4296f9c22",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/fraud-alert-center.mp4",
+   "bytes": 7994233,
+   "md5": "a69f3be247462fbba3d5da253e29898e",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/grant-tracker.jpg",
+   "bytes": 103214,
+   "md5": "6de69a480b2249181e28c434e146bd78",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/grant-tracker.mp4",
+   "bytes": 6700426,
+   "md5": "9250fa630c1c9748ad0caaa187f4499e",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/impact-dashboard.jpg",
+   "bytes": 106703,
+   "md5": "a276a3434250e4ac59f6df55b6d7034d",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/impact-dashboard.mp4",
+   "bytes": 6645904,
+   "md5": "3f18ca67ecf6f82f5520a891f631799b",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/job-board-career-center.jpg",
+   "bytes": 140611,
+   "md5": "25dd329b7b4a7a1aaaccd19bc3487fa6",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/job-board-career-center.mp4",
+   "bytes": 8183649,
+   "md5": "d4b10d6e0972f8443393b316c8afbf27",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/legislative-action-center.jpg",
+   "bytes": 177082,
+   "md5": "38a7c8d61c403223cd3367ed248b283b",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/legislative-action-center.mp4",
+   "bytes": 8419942,
+   "md5": "ae0625bf03e4301d3d365acfefc50aa8",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/loan-application-portal.jpg",
+   "bytes": 122150,
+   "md5": "a8a2232aa8103f0aacfff1d7ff17adfb",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/loan-application-portal.mp4",
+   "bytes": 7780573,
+   "md5": "6592b526c708c1418d5650a9999f68fd",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/meeting-agenda-minutes.jpg",
+   "bytes": 132680,
+   "md5": "26ada47cdf7c7ba75fae1c4ad4fcda2b",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/meeting-agenda-minutes.mp4",
+   "bytes": 7281802,
+   "md5": "32e040ab0feeee834fa141605e6e2983",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/member-benefits-portal.jpg",
+   "bytes": 141334,
+   "md5": "ebfaa1e6a38e50784a00a4288e8b97b8",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/member-benefits-portal.mp4",
+   "bytes": 8325291,
+   "md5": "c75467fddcda2bb8d8813d047598ba37",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/member-directory-referrals.jpg",
+   "bytes": 143750,
+   "md5": "4697a8dc96a2e7b53144cc6625bfd97a",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/member-directory-referrals.mp4",
+   "bytes": 8226501,
+   "md5": "b2897fadd392b7d5271eb5459056a206",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/member-equity-ledger.jpg",
+   "bytes": 130150,
+   "md5": "ec9cbc73990c98da13eed8b7286b231c",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/member-equity-ledger.mp4",
+   "bytes": 7708004,
+   "md5": "203f400b4ddf93529d40a2610e714e52",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/member-onboarding.jpg",
+   "bytes": 133198,
+   "md5": "845ea631e589a4f9ec2ffcf7f9bfd5e6",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/member-onboarding.mp4",
+   "bytes": 7703901,
+   "md5": "511d7bbfc4abcbb7a3e3346cec5cbbee",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/parent-communication-hub.jpg",
+   "bytes": 129017,
+   "md5": "a999e95e66bc645553c80c43af38e47f",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/parent-communication-hub.mp4",
+   "bytes": 8429917,
+   "md5": "b8c9cd5a2cb62254e2d78b5c13198218",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/patient-intake-forms.jpg",
+   "bytes": 137710,
+   "md5": "39d640fc31a64460872b766bba697c04",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/patient-intake-forms.mp4",
+   "bytes": 7897591,
+   "md5": "67a29c99206ffc60961cdc1d55a4da18",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/patient-satisfaction-surveys.jpg",
+   "bytes": 109883,
+   "md5": "6e4b1c94f718a1bde9dcaca63930b6ea",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/patient-satisfaction-surveys.mp4",
+   "bytes": 7720680,
+   "md5": "3c820f5156fcbcd647001cfad9759dab",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/patronage-dividend-calculator.jpg",
+   "bytes": 126709,
+   "md5": "8b4341a267b6752a86aad784e1ffbba2",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/patronage-dividend-calculator.mp4",
+   "bytes": 8238062,
+   "md5": "5d893c589f185870ae04809e215ef199",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/permit-portal.jpg",
+   "bytes": 116776,
+   "md5": "ed2029a5dbb2d9d0bafda349acd50173",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/permit-portal.mp4",
+   "bytes": 6672504,
+   "md5": "9442eb4bfb570972962f12c3143f0b5e",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/product-roadmap-voting.jpg",
+   "bytes": 117956,
+   "md5": "8b489884007dad951e7165a197692260",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/product-roadmap-voting.mp4",
+   "bytes": 7593166,
+   "md5": "9b61c92fa73388ec9ad5d9e9252bb85e",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/public-notices-alerts.jpg",
+   "bytes": 206354,
+   "md5": "ea0cf8d069a36eea39e47c50b1131f79",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/public-notices-alerts.mp4",
+   "bytes": 7937572,
+   "md5": "dcc938c1240f7c6b92d6748ab8c5174f",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/public-records-requests.jpg",
+   "bytes": 133395,
+   "md5": "f0755fd37f9cebcd00f9969efe57e0bd",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/public-records-requests.mp4",
+   "bytes": 7334358,
+   "md5": "90ed817438bfcaad8f05a66ac6ea74f8",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/resident-directory-gate-access.jpg",
+   "bytes": 183988,
+   "md5": "42ce6e777a0722bc448a32bb1a11b277",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/resident-directory-gate-access.mp4",
+   "bytes": 7899061,
+   "md5": "468d61d66f6f061a302dec61cc2ffcfa",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/secure-document-exchange.jpg",
+   "bytes": 110321,
+   "md5": "d3ed098fe13409c544542638bfa28327",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/secure-document-exchange.mp4",
+   "bytes": 7348657,
+   "md5": "65e219c3a7b49189235bec54053ed2da",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/student-club-manager.jpg",
+   "bytes": 153513,
+   "md5": "a639bed493dd575365b1523b96431e5b",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/student-club-manager.mp4",
+   "bytes": 8107932,
+   "md5": "11ee5e220839205011610a3818799619",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/support-ticket-sla-manager.jpg",
+   "bytes": 125162,
+   "md5": "9fa144ac0afa3289812b0ec842861509",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/support-ticket-sla-manager.mp4",
+   "bytes": 7325961,
+   "md5": "537af5c3bc35f80f650882b8cd7e8164",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/trade-show-manager.jpg",
+   "bytes": 193903,
+   "md5": "7602f578118516a23bde833ee584c6c4",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/trade-show-manager.mp4",
+   "bytes": 8134722,
+   "md5": "7bcb49c7e1149d1d02cdbbe28c34cfe1",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/violation-tracker.jpg",
+   "bytes": 112931,
+   "md5": "6fccaf308d0478655e72a2fd9cec130a",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/violation-tracker.mp4",
+   "bytes": 6930331,
+   "md5": "6c9e6c9c76f155c2041b3df57d1e3cc8",
+   "chunks": 3
+  },
+  {
+   "path": "public/assets/videos/plugins/volunteer-scheduler.jpg",
+   "bytes": 115984,
+   "md5": "04f09d62c06581cd5fcdbf0cea6e3635",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/videos/plugins/volunteer-scheduler.mp4",
+   "bytes": 7364914,
+   "md5": "d96f5a6deccb17588aa8697d05aa5ddd",
+   "chunks": 3
+  }
+ ],
+ "total_b64_bytes": 476120800,
+ "total_chunks": 188
+}
