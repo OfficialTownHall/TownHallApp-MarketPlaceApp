@@ -51,6 +51,8 @@ export async function GET(r: NextRequest) {
           order.customerEmail.toLowerCase();
       if (!belongs)
         return NextResponse.json({ error: "This checkout session does not belong to that order." }, { status: 403 });
+      if (session.livemode !== (mode === "live") || (typeof session.amount_total === "number" && session.amount_total !== order.totalCents))
+        return NextResponse.json({ error: "This checkout session does not match the order total or mode." }, { status: 403 });
       if (session.payment_status !== "paid")
         return NextResponse.json(
           { error: "Payment has not completed yet. If you just paid, wait a moment and refresh.", pending: true },

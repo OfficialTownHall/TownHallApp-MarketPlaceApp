@@ -109,7 +109,7 @@ export async function POST(r: NextRequest) {
     }
   }
 
-  if (!settings.enabled && mode === "live")
+  if (!settings.enabled)
     return NextResponse.json(
       { error: "Stripe is disabled in Admin → Commerce → Stripe Configuration." },
       { status: 503 },
@@ -167,7 +167,7 @@ export async function POST(r: NextRequest) {
         mode,
       },
       success_url: `${origin}/checkout/confirmation?session_id={CHECKOUT_SESSION_ID}`,
-      cancel_url: `${origin}/cart`,
+      cancel_url: `${origin}/cart?checkout=cancelled`,
       discounts,
       line_items: priced.map((item) => ({
         quantity: item.quantity,
@@ -181,7 +181,7 @@ export async function POST(r: NextRequest) {
           },
         },
       })),
-    });
+    }, { idempotencyKey: `marketplace-order-${order.id}` });
     await (db as any).order.update({
       where: { id: order.id },
       data: { stripeSessionId: session.id },

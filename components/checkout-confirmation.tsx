@@ -21,7 +21,7 @@ export default function CheckoutConfirmation() {
     fetch(`/api/checkout/confirmation?${query}`)
       .then(async (r) => ({ status: r.status, body: await r.json().catch(() => ({})) }))
       .then(({ body }) => {
-        if (body.confirmation) setData(body.confirmation);
+        if (body.confirmation) { setData(body.confirmation); localStorage.removeItem("th-market-cart"); localStorage.removeItem("th-market-discount"); }
         else setError(body.error || "Your order confirmation could not be loaded.");
       })
       .catch(() => setError("Your order confirmation could not be loaded. Please refresh."));

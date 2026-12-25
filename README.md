@@ -158,3 +158,47 @@ pages and cart/checkout pricing read **published** products from MySQL
 sample catalog is used and labelled demo. Tests:
 `npx tsx scripts/test-licensing.ts` (DB integration when
 `TEST_DATABASE_URL` points at a migrated+seeded MySQL).
+
+### Stripe go-live checklist (exact host entries)
+
+No Stripe credential is stored in this repo, database, browser, ZIP or
+admin form. Brian/host operator enters values only in the Marketplace
+host environment, then restarts/redeploys:
+
+```env
+DATABASE_URL="mysql://USER:PASSWORD@HOST:3306/DATABASE"
+ADMIN_PASSWORD="choose-a-strong-admin-password"
+ADMIN_SESSION_SECRET="generate-a-long-random-secret"
+LICENSE_ENCRYPTION_KEY="64-hex-characters-from-openssl-rand-hex-32"
+MARKETPLACE_URL="https://marketplace.townhall.software"
+STRIPE_TEST_SECRET_KEY="sk_test_... (Stripe Dashboard test mode)"
+STRIPE_TEST_PUBLISHABLE_KEY="pk_test_..."
+STRIPE_TEST_WEBHOOK_SECRET="whsec_... (test webhook endpoint)"
+STRIPE_LIVE_SECRET_KEY="sk_live_... (only when ready for live)"
+STRIPE_LIVE_PUBLISHABLE_KEY="pk_live_..."
+STRIPE_LIVE_WEBHOOK_SECRET="whsec_... (live webhook endpoint)"
+```
+
+1. Run migrations and seed on the host MySQL database.
+2. In Stripe Dashboard test mode, create webhook endpoint
+   `https://marketplace.townhall.software/api/stripe/webhook` with
+   `checkout.session.completed`,
+   `checkout.session.async_payment_succeeded`, `charge.refunded`,
+   `charge.dispute.created`, `charge.dispute.closed`; copy its signing
+   secret to `STRIPE_TEST_WEBHOOK_SECRET`.
+3. Marketplace Admin → Commerce → Stripe Configuration: Enable Stripe
+   Checkout ON, Stripe Test / Sandbox mode ON, publishable key
+   `pk_test_…` (or leave blank if env publishable is set), Save, then
+   Test Connection.
+4. Sandbox purchase: cart → checkout → Continue to Stripe Test
+   Checkout → Stripe test card `4242 4242 4242 4242`, any future
+   expiry/CVC → success confirmation shows TEST API key; package ZIP
+   and key are also in My Downloads. Cancel returns to cart unchanged.
+   With no test secret key, Sandbox mode instead simulates locally and
+   makes zero payment-network requests.
+5. Live: add live secret/publishable/webhook env values above, create
+   the same webhook in Stripe live mode, Admin Mode=Live, Sandbox OFF,
+   Enable ON, Save, Test Connection. Live checkout is gated: it refuses
+   to create a session unless enabled + live secret + live webhook
+   secret are present. Webhook fulfillment is signed/idempotent and
+   issues order/API keys; success-page retrieval is only a fallback.

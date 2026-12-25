@@ -4,7 +4,7 @@ import { demoAdminData } from "@/lib/admin-data";
 import Stripe from "stripe";
 import { isAdminRequest, adminToken } from "@/lib/admin-auth";
 import { decryptApiKey, maskApiKey } from "@/lib/license-keys";
-import { effectiveStripeMode, normalizeStripeSettings, stripeSecretKey, stripeStatus as stripeStatusFor, stripeWebhookSecret } from "@/lib/stripe-config";
+import { effectiveStripeMode, normalizeStripeSettings, stripeSecretKey, stripeStatus as stripeStatusFor, stripeWebhookSecret, publishableKeyError } from "@/lib/stripe-config";
 import { rateLimited } from "@/lib/auth";
 import crypto from "crypto";
 function sameOrigin(r:NextRequest){const origin=r.headers.get("origin");if(!origin)return true;try{return new URL(origin).host===r.headers.get("host");}catch{return false;}}
@@ -58,7 +58,7 @@ export async function POST(r:NextRequest){
   else if(body.action==="deleteReview")await db.review.delete({where:{id:Number(body.id)}});
   else if(body.action==="saveUser"){const u=body.user;await db.user.upsert({where:{email:u.email},update:{name:u.name,role:u.role,storeName:u.storeName,active:u.active,permissions:u.permissions||{}},create:{name:u.name,email:u.email,role:u.role,storeName:u.storeName,active:u.active,permissions:u.permissions||{}}});}
   else if(body.action==="deleteUser")await db.user.delete({where:{id:Number(body.id)}});
-  else if(body.action==="saveSettings"){for(const [key,value] of Object.entries(body.settings)){const v:any={...(value as any)};if(key==="stripe"){const clean=normalizeStripeSettings(v);Object.assign(v,clean);delete v.secretKey;delete v.webhookSecret;delete v.secretKeyConfigured;delete v.webhookConfigured;}await db.setting.upsert({where:{key},update:{value:v},create:{key,value:v}});}}
+  else if(body.action==="saveSettings"){for(const [key,value] of Object.entries(body.settings)){const v:any={...(value as any)};if(key==="stripe"){const clean=normalizeStripeSettings(v);const pubErr=publishableKeyError(effectiveStripeMode(clean),clean);if(pubErr)throw new Error(pubErr);Object.assign(v,clean);delete v.secretKey;delete v.webhookSecret;delete v.secretKeyConfigured;delete v.webhookConfigured;}await db.setting.upsert({where:{key},update:{value:v},create:{key,value:v}});}}
   else if(body.action==="saveTax"){for(const t of body.taxRates){if(t.id&&Number(t.id)>0)await db.taxRate.update({where:{id:Number(t.id)},data:{name:t.name,region:t.region,ratePercent:t.ratePercent,enabled:t.enabled}});else await db.taxRate.create({data:{name:t.name,region:t.region,ratePercent:t.ratePercent,enabled:t.enabled}});}}
   else if(body.action==="orderStatus"){const order=await db.order.update({where:{number:body.id},data:{status:body.status},include:{items:{include:{licenses:true}}}} as any);if(body.status==="REFUNDED"){const ids=(order as any).items.flatMap((i:any)=>i.licenses.map((l:any)=>l.id));if(ids.length)await (db as any).license.updateMany({where:{id:{in:ids}},data:{status:"REFUNDED"}});}}
   else if(body.action==="licenseRevoke"||body.action==="licenseRestore"){const status=body.action==="licenseRevoke"?"REVOKED":"ACTIVE";await (db as any).license.update({where:{id:Number(body.id)},data:{status,revokedAt:status==="REVOKED"?new Date():null}});await (db as any).licenseAuditLog.create({data:{licenseId:Number(body.id),action:status==="REVOKED"?"revoke":"restore",actor:"admin"}});}

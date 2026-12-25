@@ -6,7 +6,7 @@ export default function CartMain() {
 <main><section className="subhero"><div className="wrap"><p className="eyebrow">Marketplace</p><h1 className="text-4xl font-extrabold md:text-5xl">Shopping Cart</h1></div></section>
 <Breadcrumbs items={[{label:"Marketplace",href:"/"},{label:"Shopping Cart"}]} />
 <section className="bg-[#f4f8fc] py-12"><div className="wrap grid gap-10 lg:grid-cols-[1.6fr_1fr]">
-<div id="cart-items" className="space-y-4"></div>
+<p id="cart-cancel-note" className="hidden mb-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm font-semibold text-amber-900">Stripe checkout was cancelled. No payment was taken and your cart is unchanged.</p><div id="cart-items" className="space-y-4"></div>
 <aside><div className="sticky top-32 rounded-3xl border border-slate-200 bg-white p-7 shadow-lg"><h2 className="text-2xl font-extrabold text-slate-900">Order Summary</h2>
 <div id="cart-summary" className="mt-5"></div>
 <label className="mt-5 block text-sm font-semibold text-slate-700">Discount code<input id="discount" className="filter-input" placeholder="Try TOWNHALL10" /></label>

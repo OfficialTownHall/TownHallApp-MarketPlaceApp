@@ -187,7 +187,7 @@ if(grid){var q=document.getElementById("f-q"),fv=document.getElementById("f-vert
  [q,fv,ft,fs].forEach(function(el){el.addEventListener("input",apply);el.addEventListener("change",apply)});
  var clear=document.getElementById("f-clear");if(clear)clear.addEventListener("click",function(){q.value=fv.value=ft.value="";fs.value="featured";apply()});
  apply();setTimeout(apply,350)}
-badge();renderCart();renderCheckout();
+badge();renderCart();renderCheckout();if(new URLSearchParams(location.search).get("checkout")==="cancelled"){toast("Stripe checkout cancelled — your cart is unchanged.");var cn=document.getElementById("cart-cancel-note");if(cn)cn.classList.remove("hidden")}
 /* Storefront sync: refresh cart/checkout names+prices from the server
    catalog (MySQL published products when configured). */
 fetch("/api/catalog").then(function(r){return r.json()}).then(function(d){
