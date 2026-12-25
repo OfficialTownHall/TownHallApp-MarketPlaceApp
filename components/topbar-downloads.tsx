@@ -3,10 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 
 /**
- * Top-bar My Downloads dropdown — only for signed-in users.
- * Hidden entirely when logged out (the /account/downloads route itself
- * stays auth-gated). Session sources: MySQL session via /api/auth/me,
- * or the browser-demo session saved by the auth pages.
+ * Top-bar Marketplace dropdown — only for signed-in users, with
+ * MarketPlace Home and My Downloads. No dropdown at all when logged
+ * out (the plain MarketPlace link in the top bar goes home, and the
+ * /account/downloads route itself stays auth-gated). Session sources:
+ * MySQL session via /api/auth/me, or the browser-demo session saved
+ * by the auth pages.
  */
 export default function TopbarDownloads() {
   const [signedIn, setSignedIn] = useState(false);
@@ -100,14 +102,11 @@ export default function TopbarDownloads() {
         </button>
         {open && (
           <span className="topbar-downloads-menu" role="menu">
+            <a role="menuitem" href="/">
+              MarketPlace Home
+            </a>
             <a role="menuitem" href="/account/downloads">
               My Downloads
-            </a>
-            <a role="menuitem" href="/account/downloads">
-              Purchases &amp; API Keys
-            </a>
-            <a role="menuitem" href="/account/documentation">
-              Documentation
             </a>
           </span>
         )}
