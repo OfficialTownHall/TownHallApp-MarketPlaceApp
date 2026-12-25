@@ -11,7 +11,12 @@ export function ogImage(slug: string, alt: string) {
   };
 }
 
-export const homeOgImage = ogImage("home", "TownHall Marketplace — Premium Templates & Plugins");
+// Cache-busted designed home featured image (2026-12-25), matching the
+// static/demo-match index OG image so Facebook/X fetch the new artwork.
+export const homeOgImage = ogImage(
+  "featured-home-x-share-20261225b",
+  "TownHall Marketplace — Premium Templates & Plugins",
+);
 export const shopOgImage = (vertical?: string) =>
   vertical
     ? ogImage(`shop-${vertical}`, `TownHall Marketplace — ${vertical} templates and plugins`)
