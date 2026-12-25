@@ -2,9 +2,10 @@ import { PrismaClient, ProductType, ReviewStatus, UserRole } from "@prisma/clien
 import products from "../lib/products.json";
 import details from "../lib/product-details.json";
 const db = new PrismaClient();
-const galleryFor=(p:any)=>[p.img,...products.filter((x:any)=>x.vertical===p.vertical&&x.slug!==p.slug).slice(0,3).map((x:any)=>x.img),"assets/marketplace-hero.jpg"];
+const galleryFor=(p:any)=>p.type==="Plugin"?[p.img,`assets/products/${p.slug}-admin.jpg`,`assets/products/${p.slug}-front.jpg`]:[p.img,...products.filter((x:any)=>x.vertical===p.vertical&&x.slug!==p.slug).slice(0,3).map((x:any)=>x.img),"assets/marketplace-hero.jpg"];
 const faqsFor=(p:any)=>[
  {question:`Does ${p.name} work with my existing TownHall site?`,answer:`Yes. ${p.name} installs into the current TownHall app without replacing your members, petitions, votes, meetings or content.`},
+ {question:"How do I activate it after purchase?",answer:`Copy the API key shown at checkout (or copy it again from Marketplace → My Downloads), download the package ZIP on its own, upload it in your TownHall admin under ${p.type==="Template"?"TEMPLATES":"PLUGINS"} → Upload, paste the API key and choose Activate. The API key is never inside the ZIP.`},
  {question:"How do I receive updates?",answer:`Updates are included for one year. Version ${p.version} is current, and newer releases appear in Admin → Marketplace → Updates.`},
  {question:"Can I get a refund?",answer:"Yes — eligible purchases are covered by the 30-day money-back guarantee shown on the product page."},
  {question:"Who provides support?",answer:`Support is provided by ${p.author} through the TownHall ticket system.`}];
@@ -17,7 +18,7 @@ async function main(){
  await db.user.upsert({where:{email:"admin@townhall.software"},update:{},create:{name:"Marketplace Admin",email:"admin@townhall.software",username:"admin",role:UserRole.ADMIN} as any});
  for(const p of products as any[]){
   const d=(details as any)[p.slug];
-  const product=await db.product.upsert({where:{slug:p.slug},update:{title:p.name,description:p.tagline,featuredImage:p.img,priceCents:p.price*100,listPriceCents:d.listPrice*100,discountPercent:d.savePct,rating:p.rating,reviewCount:p.reviews,sales:p.sales,version:p.version,badge:p.badge,included:p.features},create:{
+  const product=await db.product.upsert({where:{slug:p.slug},update:{title:p.name,description:p.tagline,about:`${p.tagline} Built specifically for ${p.vertical_name.toLowerCase()} running TownHall.`,type:p.type==="Template"?ProductType.TEMPLATE:ProductType.PLUGIN,status:"PUBLISHED",featuredImage:p.img,priceCents:p.price*100,listPriceCents:d.listPrice*100,discountPercent:d.savePct,rating:p.rating,reviewCount:p.reviews,sales:p.sales,version:p.version,upgradeVersion:p.version,badge:p.badge,included:p.features,primaryColor:p.primary,accentColor:p.accent,categoryId:cats.get(p.vertical).id,authorId:authors.get(p.author).id,installation:`1. Copy the API key shown on screen at checkout (or copy it again from Marketplace → My Downloads).\n2. Download the ${p.name} package ZIP on its own from My Downloads.\n3. In the TownHall installed on your own domain, open Admin → ${p.type==="Template"?"TEMPLATES":"PLUGINS"} and choose Upload.\n4. Upload the package ZIP, paste in your API key, and choose Activate. TownHall verifies the key with the Marketplace before turning it on.`,documentation:`Configure ${p.name} from your TownHall admin panel after activation. Keep a backup before upgrading.`},create:{
    slug:p.slug,title:p.name,description:p.tagline,about:`${p.tagline} Built specifically for ${p.vertical_name.toLowerCase()} running TownHall.`,
    type:p.type==="Template"?ProductType.TEMPLATE:ProductType.PLUGIN,featuredImage:p.img,priceCents:p.price*100,listPriceCents:d.listPrice*100,
    discountPercent:d.savePct,rating:p.rating,reviewCount:p.reviews,sales:p.sales,version:p.version,upgradeVersion:p.version,
@@ -26,10 +27,11 @@ async function main(){
    installation:`1. Copy the API key shown on screen at checkout (or copy it again from Marketplace → My Downloads).\n2. Download the ${p.name} package ZIP on its own from My Downloads.\n3. In the TownHall installed on your own domain, open Admin → ${p.type==="Template"?"TEMPLATES":"PLUGINS"} and choose Upload.\n4. Upload the package ZIP, paste in your API key, and choose Activate. TownHall verifies the key with the Marketplace before turning it on.`,
    documentation:`Configure ${p.name} from Admin → Marketplace → ${p.name}. Settings include branding, visibility, permissions and update notifications. Keep a backup before upgrading.`,
    primaryColor:p.primary,accentColor:p.accent,categoryId:cats.get(p.vertical).id,authorId:authors.get(p.author).id}});
-  if(await db.galleryImage.count({where:{productId:product.id}})===0) await db.galleryImage.createMany({data:galleryFor(p).map((url,i)=>({productId:product.id,url,alt:`${p.name} screenshot ${i+1}`,sortOrder:i}))});
-  if(await db.faq.count({where:{productId:product.id}})===0) await db.faq.createMany({data:faqsFor(p).map((f,i)=>({productId:product.id,...f,sortOrder:i}))});
+  await db.galleryImage.deleteMany({where:{productId:product.id}}); await db.galleryImage.createMany({data:galleryFor(p).map((url,i)=>({productId:product.id,url,alt:`${p.name} screenshot ${i+1}`,sortOrder:i}))});
+  await db.faq.deleteMany({where:{productId:product.id}}); await db.faq.createMany({data:faqsFor(p).map((f,i)=>({productId:product.id,...f,sortOrder:i}))});
   if(await db.review.count({where:{productId:product.id}})===0) await db.review.createMany({data:d.reviews.map((r:any,i:number)=>({productId:product.id,reviewerName:r.name,reviewerRole:r.role,rating:r.rating,body:r.text,status:i===7?ReviewStatus.PENDING:ReviewStatus.APPROVED}))});
  }
+ await db.product.updateMany({where:{slug:{notIn:(products as any[]).map(p=>p.slug)}},data:{status:"ARCHIVED"}});
  const settings:Record<string,any>={
   cart:{discountCode:"TOWNHALL10",discountPercent:10,allowGuestCheckout:true,moneyBackDays:30},
   listing:{productsPerPage:12,topPicksCount:6,relatedCount:3,reviewsPerProduct:8,requireReviewApproval:true},

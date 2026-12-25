@@ -24,7 +24,7 @@ export default function SellerMain() {
 
 
 <div className="seller-how">
-<div className="seller-how-media"><img loading="lazy" src="/assets/products/harbor-federal-member-portal.jpg" alt="Premium TownHall template listing" /><img loading="lazy" src="/assets/products/donor-giving-suite.jpg" alt="Premium TownHall plugin listing" /></div>
+<div className="seller-how-media"><img loading="lazy" src="/assets/products/harbor-federal-member-portal.jpg" alt="Premium TownHall template listing" /><img loading="lazy" src="/assets/products/donor-crm-recurring-giving.jpg" alt="Premium TownHall plugin listing" /></div>
 <div><p className="eyebrow-dark">How selling works</p><h2 className="text-3xl font-extrabold text-slate-900">From signup to first sale</h2>
 <ol className="seller-steps">
 <li><strong>1. Sign up</strong><span>Complete the form below and tell us what you build.</span></li>

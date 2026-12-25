@@ -1,227 +1,272 @@
 {
+ "member-equity-ledger": {
+  "name": "Member Equity Ledger",
+  "source_page": "https://aurora-group.ae/one-service/",
+  "media_url": "https://aurora-group.ae/wp-content/uploads/2026/02/Accounting.jpg",
+  "subject": "Open ledger book with handwritten entries, pen and calculator"
+ },
  "patronage-dividend-calculator": {
-  "pexelsPhotoId": "8475204",
-  "source": "https://www.pexels.com/photo/8475204/",
-  "license": "Pexels License (free to use)"
+  "name": "Patronage Dividend Calculator",
+  "source_page": "https://www.concordp2c.com/how-to-make-your-finances-work-with-the-life-you-want-to-build/",
+  "media_url": "https://www.concordp2c.com/wp-content/uploads/2026/08/pexels-olia-danilevich-5466812-scaled.jpg",
+  "subject": "Hands using calculator and notebook beside cash to calculate payout"
  },
- "member-equity-tracker": {
-  "pexelsPhotoId": "12944639",
-  "source": "https://www.pexels.com/photo/12944639/",
-  "license": "Pexels License (free to use)"
+ "board-election-manager": {
+  "name": "Board Election Manager",
+  "source_page": "https://www.calculatedmoves.com/blog/page/40",
+  "media_url": "https://www.calculatedmoves.com/blog/cast-your-ballot/cover.jpg",
+  "subject": "Person inserting paper ballot into clear ballot box"
  },
- "donor-giving-suite": {
-  "pexelsPhotoId": "6995106",
-  "source": "https://www.pexels.com/photo/6995106/",
-  "license": "Pexels License (free to use)"
+ "committee-workspace": {
+  "name": "Committee Workspace",
+  "source_page": "https://bbrown.com/ca/property-casualty/executive-liability/",
+  "media_url": "https://bbrown.com/wp-content/uploads/2021/12/pexels-vlada-karpovich-7433824-scaled.jpg",
+  "subject": "Four committee members meeting around conference table with documents"
  },
- "volunteer-hours": {
-  "pexelsPhotoId": "6646952",
-  "source": "https://www.pexels.com/photo/6646952/",
-  "license": "Pexels License (free to use)"
+ "member-benefits-portal": {
+  "name": "Member Benefits Portal",
+  "source_page": "https://customerscience.com.au/case-studies/",
+  "media_url": "https://customerscience.com.au/assets/img/case-studies/member-organisation-experience-strategy.webp",
+  "subject": "Member handing membership card to staff at service desk"
  },
- "loan-application-tracker": {
-  "pexelsPhotoId": "4386431",
-  "source": "https://www.pexels.com/photo/4386431/",
-  "license": "Pexels License (free to use)"
+ "donor-crm-recurring-giving": {
+  "name": "Donor CRM + Recurring Giving",
+  "source_page": "https://digitaledition.pmmag.com/may-2021/guest-column-ripley/",
+  "media_url": "https://cdn.vev.design/private/IqGkwFVXaRWSHWDx6T19nuP1QPF2/images/BuF60b6u9q/2100.jpg",
+  "subject": "Hands typing on laptop showing charity donation interface"
  },
- "financial-literacy-academy": {
-  "pexelsPhotoId": "7691676",
-  "source": "https://www.pexels.com/photo/7691676/",
-  "license": "Pexels License (free to use)"
+ "grant-tracker": {
+  "name": "Grant Tracker",
+  "source_page": "https://tuguiahoy.com/2026-community-grants-deadlines/",
+  "media_url": "https://tuguiahoy.com/wp-content/uploads/2026/03/grant-deadline-calendar-highlight.webp",
+  "subject": "Hand marking grant application deadline on calendar with sticky notes"
  },
- "architectural-request-manager": {
-  "pexelsPhotoId": "2255938",
-  "source": "https://www.pexels.com/photo/2255938/",
-  "license": "Pexels License (free to use)"
+ "volunteer-scheduler": {
+  "name": "Volunteer Scheduler",
+  "source_page": "https://www.pexels.com/fi-fi/kuva/36713462/",
+  "media_url": "https://images.pexels.com/photos/36713462/pexels-photo-36713462.jpeg?w=1260&h=750&dpr=1",
+  "subject": "Volunteer marking clipboard volunteer schedule with shift times"
  },
- "amenity-reservation": {
-  "pexelsPhotoId": "1642125",
-  "source": "https://www.pexels.com/photo/1642125/",
-  "license": "Pexels License (free to use)"
+ "impact-dashboard": {
+  "name": "Impact Dashboard",
+  "source_page": "https://sagemailer.com/blog/amazon-seller-metrics-and-kpis-you-should-be-on-the-lookout-for-as-a-vendor/",
+  "media_url": "https://sagemailer.com/blog/wp-content/uploads/2021/08/pexels-rodnae-productions-7947999-scaled.jpg",
+  "subject": "Person reviewing data analytics dashboard charts on laptop"
  },
- "public-records-request": {
-  "pexelsPhotoId": "12181527",
-  "source": "https://www.pexels.com/photo/12181527/",
-  "license": "Pexels License (free to use)"
+ "event-ticketing-auctions": {
+  "name": "Event Ticketing + Auctions",
+  "source_page": "https://redwhiteandsnow.org/event/gala-auction/",
+  "media_url": "https://redwhiteandsnow.org/wp-content/uploads/2025/10/20260307-NAC_RWS-GALA-iZZi_176-1-scaled.jpg",
+  "subject": "Gala attendees raising numbered auction bidding paddles"
  },
- "permit-license-tracker": {
-  "pexelsPhotoId": "32442914",
-  "source": "https://www.pexels.com/photo/32442914/",
-  "license": "Pexels License (free to use)"
+ "member-onboarding": {
+  "name": "Member Onboarding",
+  "source_page": "https://www.hanseaticbank.de/klarmacher/sparen/tagesgeldkonto-eroeffnen-so-geht-s-schritt-fuer-schritt",
+  "media_url": "https://www.hanseaticbank.de/var/site/storage/images/_aliases/rte-image/2/2/9/9/79922-1-eng-GB/10a8b95e9ca5-filialbank.jpg",
+  "subject": "Bank advisor explaining account-opening paperwork to new customer"
  },
- "appointment-reminders": {
-  "pexelsPhotoId": "8413203",
-  "source": "https://www.pexels.com/photo/8413203/",
-  "license": "Pexels License (free to use)"
+ "loan-application-portal": {
+  "name": "Loan Application Portal",
+  "source_page": "https://toutemamaison.fr/2026/04/10/comment-obtenir-un-pret-aide-pour-lachat-dun-terrain/",
+  "media_url": "https://toutemamaison.fr/wp-content/uploads/2026/04/comment-obtenir-un-pret-aide-pour-lachat-dun-terrain-pexels-b5052d421606.jpg.webp",
+  "subject": "Hands signing multi-page credit/loan application form"
  },
- "wellness-challenge": {
-  "pexelsPhotoId": "8413204",
-  "source": "https://www.pexels.com/photo/8413204/",
-  "license": "Pexels License (free to use)"
+ "financial-wellness-coach": {
+  "name": "Financial Wellness Coach",
+  "source_page": "https://www.growfinancial.org/resources/education/savings/what-is-a-certificate-of-deposit-or-share-certificate/",
+  "media_url": "https://www.growfinancial.org/wp-content/uploads/2025/12/Certificate_of_Deposit_Thumbnail_1311x873.jpg",
+  "subject": "Financial coach holding calculator while advising client"
  },
- "course-catalog-enrollment": {
-  "pexelsPhotoId": "8617765",
-  "source": "https://www.pexels.com/photo/8617765/",
-  "license": "Pexels License (free to use)"
- },
- "parent-teacher-conferences": {
-  "pexelsPhotoId": "8617994",
-  "source": "https://www.pexels.com/photo/8617994/",
-  "license": "Pexels License (free to use)"
- },
- "release-notes-changelog": {
-  "pexelsPhotoId": "7988079",
-  "source": "https://www.pexels.com/photo/7988079/",
-  "license": "Pexels License (free to use)"
- },
- "developer-api-keys": {
-  "pexelsPhotoId": "6804068",
-  "source": "https://www.pexels.com/photo/6804068/",
-  "license": "Pexels License (free to use)"
- },
- "certification-ce-credits": {
-  "pexelsPhotoId": "8761682",
-  "source": "https://www.pexels.com/photo/8761682/",
-  "license": "Pexels License (free to use)"
- },
- "job-board-career-center": {
-  "pexelsPhotoId": "8761634",
-  "source": "https://www.pexels.com/photo/8761634/",
-  "license": "Pexels License (free to use)"
- },
- "annual-meeting-ballot-box": {
-  "pexelsPhotoId": "30893239",
-  "source": "https://www.pexels.com/photo/30893239/",
-  "license": "Pexels License (free to use)"
- },
- "grant-deadline-tracker": {
-  "pexelsPhotoId": "6995212",
-  "source": "https://www.pexels.com/photo/6995212/",
-  "license": "Pexels License (free to use)"
- },
- "rate-alert-cd-maturity": {
-  "pexelsPhotoId": "30515366",
-  "source": "https://www.pexels.com/photo/30515366/",
-  "license": "Pexels License (free to use)"
- },
- "parking-permit-manager": {
-  "pexelsPhotoId": "1486777",
-  "source": "https://www.pexels.com/photo/1486777/",
-  "license": "Pexels License (free to use)"
- },
- "agenda-minutes-publisher": {
-  "pexelsPhotoId": "11816724",
-  "source": "https://www.pexels.com/photo/11816724/",
-  "license": "Pexels License (free to use)"
- },
- "patient-education-library": {
-  "pexelsPhotoId": "4266936",
-  "source": "https://www.pexels.com/photo/4266936/",
-  "license": "Pexels License (free to use)"
- },
- "bus-route-pickup-alerts": {
-  "pexelsPhotoId": "8423385",
-  "source": "https://www.pexels.com/photo/8423385/",
-  "license": "Pexels License (free to use)"
- },
- "status-page-incident-alerts": {
-  "pexelsPhotoId": "6803543",
-  "source": "https://www.pexels.com/photo/6803543/",
-  "license": "Pexels License (free to use)"
- },
- "expo-booth-manager": {
-  "pexelsPhotoId": "8349427",
-  "source": "https://www.pexels.com/photo/8349427/",
-  "license": "Pexels License (free to use)"
- },
- "coop-store-inventory-orders": {
-  "pexelsPhotoId": "8540981",
-  "source": "https://www.pexels.com/photo/8540981/",
-  "license": "Pexels License (free to use)"
- },
- "board-election-candidate-portal": {
-  "pexelsPhotoId": "29192805",
-  "source": "https://www.pexels.com/photo/29192805/",
-  "license": "Pexels License (free to use)"
- },
- "donation-receipts-tax-letters": {
-  "pexelsPhotoId": "6590926",
-  "source": "https://www.pexels.com/photo/6590926/",
-  "license": "Pexels License (free to use)"
- },
- "program-impact-dashboard": {
-  "pexelsPhotoId": "6646923",
-  "source": "https://www.pexels.com/photo/6646923/",
-  "license": "Pexels License (free to use)"
+ "fraud-alert-center": {
+  "name": "Fraud Alert Center",
+  "source_page": "https://gocredit.money/news/sideloaded-apps-draining-upi-3-ways-to-stay-safe-20261119",
+  "media_url": "https://images.pexels.com/photos/7821750/pexels-photo-7821750.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+  "subject": "Smartphone fraud-alert message about blocked credit card"
  },
  "branch-appointment-scheduler": {
-  "pexelsPhotoId": "7654190",
-  "source": "https://www.pexels.com/photo/7654190/",
-  "license": "Pexels License (free to use)"
+  "name": "Branch Appointment Scheduler",
+  "source_page": "https://www.actubanque.fr/demande-de-credit-bancaire-comment-passer-du-dossier-a-l-obtention-des-fonds-sans-mauvaise-surprise/",
+  "media_url": "https://www.actubanque.fr/wp-content/uploads/2026/12/demande-credit-bancaire-remise-dossier-conseiller-1320x680.webp",
+  "subject": "Customer meeting bank advisor across desk inside branch office"
  },
- "member-referral-rewards": {
-  "pexelsPhotoId": "5816300",
-  "source": "https://www.pexels.com/photo/5816300/",
-  "license": "Pexels License (free to use)"
+ "dues-assessments": {
+  "name": "Dues + Assessments",
+  "source_page": "https://appvoices.org/2019/01/31/in-tennessee-electric-bill-fees-hurt-customers/?offset=24&show=&blogger=interns",
+  "media_url": "https://appvoices.org/wp-content/uploads/2019/01/bills-calculator-from-pexels-1253591-1024x683.jpg",
+  "subject": "Close-up of hands using a calculator beside an invoice and paperwork, representing HOA dues/assessment payment"
  },
- "violation-compliance-tracker": {
-  "pexelsPhotoId": "9203772",
-  "source": "https://www.pexels.com/photo/9203772/",
-  "license": "Pexels License (free to use)"
+ "architectural-request-manager": {
+  "name": "Architectural Request Manager",
+  "source_page": "https://1804realty.com/",
+  "media_url": "https://1804realty.com/wp-content/uploads/2024/01/architect-showing-miniature-projects-2048x1367-1.jpg",
+  "subject": "Person drawing on home floor plans beside a model house, representing an architectural/renovation request review"
  },
- "resident-directory-privacy": {
-  "pexelsPhotoId": "6319128",
-  "source": "https://www.pexels.com/photo/6319128/",
-  "license": "Pexels License (free to use)"
+ "violation-tracker": {
+  "name": "Violation Tracker",
+  "source_page": "https://www.bigblogofgardening.com/11-things-real-estate-agents-say-sell-homes-fast/?share=mastodon%2F",
+  "media_url": "https://www.bigblogofgardening.com/wp-content/uploads/2025/05/pexels-rdne-8293664-scaled-e1746735800125.jpg",
+  "subject": "Property inspector in hard hat and safety vest holding a clipboard at a home's front door"
  },
- "service-request-311-tracker": {
-  "pexelsPhotoId": "35073252",
-  "source": "https://www.pexels.com/photo/35073252/",
-  "license": "Pexels License (free to use)"
+ "amenity-reservations": {
+  "name": "Amenity Reservations",
+  "source_page": "https://www.highvistahoa.com/",
+  "media_url": "https://images.clubexpress.com/420384/graphics/Carousel_1_2124769290.jpg",
+  "subject": "Aerial view of a homeowners association clubhouse and community swimming pool"
  },
- "public-meeting-comment-portal": {
-  "pexelsPhotoId": "18723145",
-  "source": "https://www.pexels.com/photo/18723145/",
-  "license": "Pexels License (free to use)"
+ "resident-directory-gate-access": {
+  "name": "Resident Directory + Gate Access",
+  "source_page": "https://fenceprosdirect.com/resources/4/",
+  "media_url": "https://fenceprosdirect.com/wp-content/uploads/2026/07/gated-community-gate-options-Rhoe-Island.jpg",
+  "subject": "Gated residential community entrance with closed vehicle gate and houses behind it"
  },
- "clinic-shift-oncall-scheduler": {
-  "pexelsPhotoId": "39192335",
-  "source": "https://www.pexels.com/photo/39192335/",
-  "license": "Pexels License (free to use)"
+ "permit-portal": {
+  "name": "Permit Portal",
+  "source_page": "https://www.hrgreen.com/navigating-changing-energy-driven-building-codes/",
+  "media_url": "https://www.hrgreen.com/wp-content/uploads/2017/04/building-inspector-iStock-1094032390-1024x683.jpg",
+  "subject": "Building inspector in hard hat and safety vest writing on a clipboard inside a building under construction"
  },
- "health-screening-registration": {
-  "pexelsPhotoId": "8413217",
-  "source": "https://www.pexels.com/photo/8413217/",
-  "license": "Pexels License (free to use)"
+ "public-records-requests": {
+  "name": "Public Records Requests",
+  "source_page": "https://3a.com.vn/bai-viet/cloudflare-ai-search-tinh-phi-uoc-tinh-kho-tai-lieu",
+  "media_url": "https://images.pexels.com/photos/8872343/pexels-photo-8872343.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "subject": "Man standing between tall archive shelves filled with records boxes/files"
  },
- "student-club-activity-signup": {
-  "pexelsPhotoId": "5211446",
-  "source": "https://www.pexels.com/photo/5211446/",
-  "license": "Pexels License (free to use)"
+ "meeting-agenda-minutes": {
+  "name": "Meeting Agenda + Minutes",
+  "source_page": "https://mayet.law/who-can-attend-a-board-or-shareholder-meeting-in-south-africa-understanding-alternate-directors-board-observers-and-shareholder-proxies/",
+  "media_url": "https://mayet.law/wp-content/uploads/2025/08/pexels-vlada-karpovich-7433822-2048x1365.jpg",
+  "subject": "Meeting participants around a table reviewing printed agenda/documents while a standing member holds a clipboard"
  },
- "alumni-mentoring-directory": {
-  "pexelsPhotoId": "8617731",
-  "source": "https://www.pexels.com/photo/8617731/",
-  "license": "Pexels License (free to use)"
+ "311-service-requests": {
+  "name": "311 Service Requests",
+  "source_page": "https://pexels.com/search/construction",
+  "media_url": "https://images.pexels.com/photos/33484883/pexels-photo-33484883/free-photo-of-road-construction-worker-with-jackhammer.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "subject": "City road-service worker in orange hi-vis using a jackhammer beside a traffic cone and work truck"
  },
- "feature-request-roadmap-voting": {
-  "pexelsPhotoId": "3861972",
-  "source": "https://www.pexels.com/photo/3861972/",
-  "license": "Pexels License (free to use)"
+ "public-notices-alerts": {
+  "name": "Public Notices + Alerts",
+  "source_page": "https://kadimadigital.com/9-local-seo-tacticts-to-increase-visibility/",
+  "media_url": "https://kadimadigital.com/wp-content/uploads/2024/10/StockCake-Wall-of-notices_1729490385.jpg",
+  "subject": "Outdoor public notice board covered with pinned community notices and flyers"
  },
- "customer-support-ticket-portal": {
-  "pexelsPhotoId": "17489150",
-  "source": "https://www.pexels.com/photo/17489150/",
-  "license": "Pexels License (free to use)"
+ "patient-intake-forms": {
+  "name": "Patient Intake Forms",
+  "source_page": "https://happy-quinoa.com/addiction-measure/",
+  "media_url": "https://happy-quinoa.com/wp-content/uploads/2023/04/pexels-timur-weber-8560217-e1681714761888-1536x1008.jpg",
+  "subject": "Close-up of a patient filling in a medical intake form on a clipboard"
  },
- "member-directory-company-profiles": {
-  "pexelsPhotoId": "8761308",
-  "source": "https://www.pexels.com/photo/8761308/",
-  "license": "Pexels License (free to use)"
+ "appointment-reminders-waitlist": {
+  "name": "Appointment Reminders + Waitlist",
+  "source_page": "https://www3.gobiernodecanarias.org/medusa/edublog/iesagustindebetancourt/7703-2/",
+  "media_url": "https://www3.gobiernodecanarias.org/medusa/edublog/iesagustindebetancourt/wp-content/uploads/sites/314/2023/04/pexels-photo-6170653.jpeg",
+  "subject": "Hand writing appointments into a large monthly calendar planner"
  },
- "advocacy-action-center": {
-  "pexelsPhotoId": "7648057",
-  "source": "https://www.pexels.com/photo/7648057/",
-  "license": "Pexels License (free to use)"
+ "secure-document-exchange": {
+  "name": "Secure Document Exchange",
+  "source_page": "https://anthem.joinsoca.com/sydney-download-1",
+  "media_url": "https://anthem.joinsoca.com/hs-fs/hubfs/close-up-doctor-giving-prescription-paper-patient-checkup-appointment-physician-handing-out-document-treatment-medicine-against-disease-people-meeting-consultation.jpg?width=2000&name=close-up-doctor-giving-prescription-paper-patient-checkup-appointment-physician-handing-out-document-treatment-medicine-against-disease-people-meeting-consultation.jpg",
+  "subject": "Doctor handing a medical document directly to a patient across a desk with a laptop"
+ },
+ "care-team-directory": {
+  "name": "Care Team Directory",
+  "source_page": "https://pollackpeacebuilding.com/de-escalation-training-workshop/healthcare/",
+  "media_url": "https://pollackpeacebuilding.com/wp-content/uploads/2021/08/pexels-rodnae-productions-6129507-scaled.jpg",
+  "subject": "Group portrait of a hospital care team of doctors and nurses in scrubs and white coats"
+ },
+ "patient-satisfaction-surveys": {
+  "name": "Patient Satisfaction Surveys",
+  "source_page": "https://medicaljustice.com/services/online-reputation-management-for-doctors/",
+  "media_url": "https://medicaljustice.com/wp-content/uploads/2024/07/medical-justice-survey-patients.jpg.webp",
+  "subject": "Clinician holding a tablet survey form while speaking with a patient"
+ },
+ "course-catalog-registration": {
+  "name": "Course Catalog + Registration",
+  "source_page": "https://impact.wisc.edu/affordability-focus",
+  "media_url": "https://impact.wisc.edu/content/uploads/2024/08/SOAR-2024-07-31AD-8728.jpg",
+  "subject": "Students registering for classes on laptops showing class schedule grids"
+ },
+ "parent-communication-hub": {
+  "name": "Parent Communication Hub",
+  "source_page": "https://starr.org/category/articles/",
+  "media_url": "https://starr.org/wp-content/uploads/teacher-student-parent-conference-1080x720.jpg",
+  "subject": "Parent and child meeting with teacher at table in classroom"
+ },
+ "alumni-giving-portal": {
+  "name": "Alumni + Giving Portal",
+  "source_page": "https://www.murraypark.derby.sch.uk/careers/resources-2/university/",
+  "media_url": "https://cdn.realsmart.co.uk/murraypark/uploads/2020/11/22192709/pexels-pixabay-267885-Alumni-scaled.jpg",
+  "subject": "Graduates throwing mortarboard caps into blue sky"
+ },
+ "facility-room-booking": {
+  "name": "Facility + Room Booking",
+  "source_page": "https://en.lanatime.com/news/uae-education-ministry-disputes-student-video-2026-11-25/",
+  "media_url": "https://en.lanatime.com/wp-content/uploads/sites/2/2026/11/pexels-12168815.webp",
+  "subject": "Empty modern classroom with rows of desks and chairs available to book"
+ },
+ "student-club-manager": {
+  "name": "Student Club Manager",
+  "source_page": "https://griet.ac.in/clubs/robotics",
+  "media_url": "https://griet.ac.in/images/students/robotics-club-build.webp",
+  "subject": "Students in robotics club working with small wheeled robots at table"
+ },
+ "product-roadmap-voting": {
+  "name": "Product Roadmap Voting",
+  "source_page": "https://towardsdatascience.com/how-to-work-with...",
+  "media_url": "https://towardsdatascience.com/wp-content/uploads/2022/04/0_a7rW4R2_SDgOlbl-scaled.jpg",
+  "subject": "Team organizing product roadmap sticky notes by quarter on glass wall"
+ },
+ "support-ticket-sla-manager": {
+  "name": "Support Ticket + SLA Manager",
+  "source_page": "https://elizabethstreet.com/category/entrepreneurship/page/5/",
+  "media_url": "https://elizabethstreet.com/wp-content/uploads/2024/10/pexels-mikhail-nilov-7682340.jpg",
+  "subject": "Customer support agents with headsets working at laptops"
+ },
+ "developer-api-portal": {
+  "name": "Developer API Portal",
+  "source_page": "https://www.techbaekgwa.co.kr/swagger-usage-2/",
+  "media_url": "https://www.techbaekgwa.co.kr/wp-content/uploads/2026/11/swagger-guide-12-3.png",
+  "subject": "Developer at laptop showing code and Swagger API documentation"
+ },
+ "beta-tester-program": {
+  "name": "Beta Tester Program",
+  "source_page": "https://wivro.testcamp.uk/app-redesign-how-to-transform-an-underperforming-mobile-app-into-one-users-love/",
+  "media_url": "https://stakk.co.uk/wp-content/uploads/2026/09/Mobile-app-redesign-user-testing-session-1024x683.png",
+  "subject": "User testing session: tester holding smartphone while observer takes notes"
+ },
+ "customer-success-dashboard": {
+  "name": "Customer Success Dashboard",
+  "source_page": "http://project.itis.de/berichtswesen-im-personalmangement",
+  "media_url": "https://project.itis.de/web/image/15670-715274fd/financial-data-analysis-dashboard-display-laptop-screen-habiliment.jpg",
+  "subject": "Team in meeting reviewing analytics dashboard with charts on laptop and tablet"
+ },
+ "member-directory-referrals": {
+  "name": "Member Directory + Referrals",
+  "source_page": "https://www.ef.com.es/blog/language/la-importancia-de-una-red-de-contactos-internacional/",
+  "media_url": "https://images.pexels.com/photos/3184649/pexels-photo-3184649.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+  "subject": "Professionals shaking hands at business networking meeting"
+ },
+ "certification-tracker": {
+  "name": "Certification Tracker",
+  "source_page": "https://www.speakup.it/explore?_page=15",
+  "media_url": "https://content.speakup.it/medio/2024/01/09/certificate_f9ceef81_1275839114_240109144607_1280x720.jpg",
+  "subject": "Professional presenting a certificate across office table"
+ },
+ "trade-show-manager": {
+  "name": "Trade Show Manager",
+  "source_page": "https://halalexpo.com/blog/halal-trade-shows-2026-calendar",
+  "media_url": "https://images.pexels.com/photos/860227/pexels-photo-860227.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+  "subject": "Attendees browsing exhibitor stalls at indoor trade show"
+ },
+ "legislative-action-center": {
+  "name": "Legislative Action Center",
+  "source_page": "https://www.washington.edu/pso/2026/03/13/2026-legislative-session-wrap-up/",
+  "media_url": "https://cdn.uw.edu/wp-content/uploads/sites/118/2026/03/13193529/WA-State-Legilature-Building.jpeg",
+  "subject": "Washington State Legislative Building capitol dome"
+ },
+ "job-board-career-center": {
+  "name": "Job Board + Career Center",
+  "source_page": "https://mathematics.colostate.edu/wp-content/uploads/2017/03/?C=N;O=D",
+  "media_url": "https://mathematics.colostate.edu/wp-content/uploads/2017/03/20056_00154-1024x682.jpg",
+  "subject": "Job seeker handing resume to recruiter at career fair"
  }
 }

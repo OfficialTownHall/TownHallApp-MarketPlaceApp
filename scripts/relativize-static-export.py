@@ -11,7 +11,7 @@ from pathlib import Path
 
 root = Path(sys.argv[1]).resolve()
 ROUTES = {"shop","cart","checkout","seller","login","register","forgot-password",
-          "reset-password","admin","404"}
+          "reset-password","admin","404","documentation","account/documentation","account/downloads","checkout/confirmation"}
 
 def map_path(path, prefix):
     """Root-relative path -> depth-relative file path."""

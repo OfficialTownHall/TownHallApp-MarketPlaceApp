@@ -122,11 +122,11 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               </div>
               <div className="mt-3 flex items-center gap-2">
                 <span className="text-amber-500 tracking-tight" aria-label={`Rated ${p.rating} out of 5`}>
-                  ★★★★⯨
+                  {p.rating >= 5 ? "★★★★★" : "★★★★⯨"}
                 </span>
                 {p.reviews > 0 ? (<><strong>{p.rating}</strong>
                 <span className="text-slate-400">({p.reviews} reviews)</span></>) : (
-                <span className="text-slate-400">New — no reviews yet</span>)}
+                <><span className="font-bold text-slate-800">{p.rating.toFixed(1)}</span><span className="text-slate-400">sample rating · no reviews yet</span></>)}
               </div>
               <button className="btn mt-6 w-full justify-center !py-3.5" data-add-to-cart={p.slug}>
                 Add to Cart
@@ -187,7 +187,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <h2 className="text-3xl font-extrabold text-slate-900">Reviews for {p.name}</h2>
             <p style={{ margin: "0", color: "#475569" }}>
               <strong style={{ color: "#0f172a", fontSize: "24px" }}>{p.rating}</strong>{" "}
-              <span style={{ color: "#f59e0b" }}>★★★★★</span> from {p.reviews} reviews · {p.sales} sales
+              <span style={{ color: "#f59e0b" }}>★★★★★</span> {p.reviews > 0 ? `from ${p.reviews} reviews` : "sample rating · no reviews yet"} · {p.sales} sales
             </p>
           </div>
           <div className="review-slider" data-review-slider>

@@ -10,13 +10,13 @@ import { clampTopPicksCount, DEFAULT_LISTING_SETTINGS } from "@/lib/listing";
 // from each vertical. Within a vertical the original hand-picked product
 // stays first, then the next highest-rated products fill in.
 const PREFERRED = [
-  "donor-giving-suite",
+  "donor-crm-recurring-giving",
   "patronage-dividend-calculator",
-  "certification-ce-credits",
+  "certification-tracker",
   "riverbend-school-district",
   "harbor-federal-member-portal",
   "city-of-riverton-civic",
-  "appointment-reminders",
+  "appointment-reminders-waitlist",
   "maple-grove-community",
 ];
 function topPicksPool(products: Product[]): Product[] {

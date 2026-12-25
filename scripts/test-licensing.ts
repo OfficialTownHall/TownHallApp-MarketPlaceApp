@@ -30,11 +30,11 @@ function check(name: string, fn: () => void) {
 }
 
 async function main() {
-  // Catalog shape: 54 = 27 templates + 27 plugins, 9 verticals.
-  check("catalog is 54 = 27 + 27 across 9 verticals", () => {
-    assert.equal(products.length, 54);
+  // Catalog shape: 72 = 27 templates + 45 plugins, 9 verticals.
+  check("catalog is 72 = 27 + 45 across 9 verticals", () => {
+    assert.equal(products.length, 72);
     assert.equal(products.filter((p: any) => p.type === "Template").length, 27);
-    assert.equal(products.filter((p: any) => p.type === "Plugin").length, 27);
+    assert.equal(products.filter((p: any) => p.type === "Plugin").length, 45);
     assert.equal(new Set(products.map((p: any) => p.vertical)).size, 9);
   });
 
@@ -74,7 +74,7 @@ async function main() {
 
   check("package ZIP alone: manifest kind/slug/version, no API key inside", () => {
     const { filename, body } = productPackageZip({
-      slug: "donor-giving-suite",
+      slug: "donor-crm-recurring-giving",
       title: "Donor Giving Suite",
       type: "PLUGIN",
       version: "1.2.3",
@@ -84,9 +84,9 @@ async function main() {
       category: { name: "Non-Profits" },
       license: "Single site",
     });
-    assert.equal(filename, "donor-giving-suite-1.2.3.zip");
+    assert.equal(filename, "donor-crm-recurring-giving-1.2.3.zip");
     const text = body.toString("latin1");
-    assert.ok(text.includes("donor-giving-suite/product.json"));
+    assert.ok(text.includes("donor-crm-recurring-giving/product.json"));
     assert.ok(text.includes('"kind": "plugin"'));
     assert.ok(text.includes('"version": "1.2.3"'));
     assert.ok(!/TH-(TPL|PLG)-/.test(text), "package must not contain an API key");
@@ -146,14 +146,14 @@ async function main() {
     const prisma = db as any;
 
     const catalog = await (await import("../lib/catalog")).getCatalog();
-    check("DB catalog sync: 54 published from MySQL", () => {
+    check("DB catalog sync: 72 published from MySQL", () => {
       assert.equal(catalog.source, "mysql");
-      assert.equal(catalog.products.length, 54);
+      assert.equal(catalog.products.length, 72);
     });
 
     const email = `buyer-${Date.now()}@example.com`;
     const priced = await licensing.priceCart([
-      { slug: "donor-giving-suite", quantity: 2 },
+      { slug: "donor-crm-recurring-giving", quantity: 2 },
       { slug: "mission-impact", quantity: 1 },
     ]);
     const order = await licensing.createPendingOrder({
@@ -182,7 +182,7 @@ async function main() {
 
     const wrongKind = await licensing.verifyLicense({
       apiKey: pluginKey,
-      productSlug: "donor-giving-suite",
+      productSlug: "donor-crm-recurring-giving",
       kind: "template",
       siteUrl: "https://members.example.org",
     });
@@ -198,7 +198,7 @@ async function main() {
 
     const ok = await licensing.verifyLicense({
       apiKey: pluginKey,
-      productSlug: "donor-giving-suite",
+      productSlug: "donor-crm-recurring-giving",
       kind: "plugin",
       version: "1.0.0",
       siteUrl: "https://members.example.org",
@@ -210,7 +210,7 @@ async function main() {
 
     const again = await licensing.verifyLicense({
       apiKey: pluginKey,
-      productSlug: "donor-giving-suite",
+      productSlug: "donor-crm-recurring-giving",
       kind: "plugin",
       version: "1.0.1",
       siteUrl: "https://members.example.org/admin",
@@ -219,7 +219,7 @@ async function main() {
 
     const otherSite = await licensing.verifyLicense({
       apiKey: pluginKey,
-      productSlug: "donor-giving-suite",
+      productSlug: "donor-crm-recurring-giving",
       kind: "plugin",
       siteUrl: "https://other.example.org",
     });

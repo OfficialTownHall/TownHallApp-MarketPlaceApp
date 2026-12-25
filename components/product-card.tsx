@@ -49,12 +49,12 @@ export default function ProductCard({
         <p className="mt-1 text-sm text-slate-500">by {p.author}</p>
         <div className="mt-2 flex items-center gap-2 text-sm">
           <span className="text-amber-500 tracking-tight" aria-label={`Rated ${p.rating} out of 5`}>
-            ★★★★⯨
+            {p.rating >= 5 ? "★★★★★" : "★★★★⯨"}
           </span>
           {p.reviews > 0 ? (<>
           <span className="font-bold text-slate-800">{p.rating}</span>
           <span className="text-slate-400">({p.reviews} reviews)</span></>) : (
-          <span className="text-slate-400">New — no reviews yet</span>)}
+          <><span className="font-bold text-slate-800">{p.rating.toFixed(1)}</span><span className="text-slate-400">sample rating · no reviews yet</span></>)}
         </div>
         <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{p.tagline}</p>
         <div className="mt-4 flex items-center justify-between gap-3">

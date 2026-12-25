@@ -80,8 +80,8 @@
    "patronage-dividend-calculator",
    "harvest-commons-cooperative",
    "rural-electric-coop",
-   "member-equity-tracker",
-   "annual-meeting-ballot-box"
+   "member-equity-ledger",
+   "board-election-manager"
   ]
  },
  "rural-electric-coop": {
@@ -165,32 +165,8 @@
    "patronage-dividend-calculator",
    "member-owned-cooperative-pro",
    "harvest-commons-cooperative",
-   "member-equity-tracker",
-   "annual-meeting-ballot-box"
-  ]
- },
- "patronage-dividend-calculator": {
-  "listPrice": 215,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "member-owned-cooperative-pro",
-   "harvest-commons-cooperative",
-   "rural-electric-coop",
-   "member-equity-tracker",
-   "annual-meeting-ballot-box"
-  ]
- },
- "member-equity-tracker": {
-  "listPrice": 336,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "patronage-dividend-calculator",
-   "member-owned-cooperative-pro",
-   "harvest-commons-cooperative",
-   "rural-electric-coop",
-   "annual-meeting-ballot-box"
+   "member-equity-ledger",
+   "board-election-manager"
   ]
  },
  "mission-impact": {
@@ -271,11 +247,11 @@
    }
   ],
   "related": [
-   "donor-giving-suite",
    "community-action-network",
    "charity-gala-fundraising",
-   "grant-deadline-tracker",
-   "volunteer-hours"
+   "donor-crm-recurring-giving",
+   "grant-tracker",
+   "volunteer-scheduler"
   ]
  },
  "charity-gala-fundraising": {
@@ -356,35 +332,11 @@
    }
   ],
   "related": [
-   "donor-giving-suite",
    "mission-impact",
    "community-action-network",
-   "grant-deadline-tracker",
-   "volunteer-hours"
-  ]
- },
- "donor-giving-suite": {
-  "listPrice": 269,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "mission-impact",
-   "community-action-network",
-   "charity-gala-fundraising",
-   "grant-deadline-tracker",
-   "volunteer-hours"
-  ]
- },
- "volunteer-hours": {
-  "listPrice": 161,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "donor-giving-suite",
-   "mission-impact",
-   "community-action-network",
-   "charity-gala-fundraising",
-   "grant-deadline-tracker"
+   "donor-crm-recurring-giving",
+   "grant-tracker",
+   "volunteer-scheduler"
   ]
  },
  "harbor-federal-member-portal": {
@@ -466,10 +418,10 @@
   ],
   "related": [
    "community-first-credit-union",
-   "loan-application-tracker",
-   "financial-literacy-academy",
    "youth-savings-club",
-   "rate-alert-cd-maturity"
+   "member-onboarding",
+   "loan-application-portal",
+   "financial-wellness-coach"
   ]
  },
  "youth-savings-club": {
@@ -552,33 +504,9 @@
   "related": [
    "community-first-credit-union",
    "harbor-federal-member-portal",
-   "loan-application-tracker",
-   "financial-literacy-academy",
-   "rate-alert-cd-maturity"
-  ]
- },
- "loan-application-tracker": {
-  "listPrice": 255,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "community-first-credit-union",
-   "harbor-federal-member-portal",
-   "financial-literacy-academy",
-   "youth-savings-club",
-   "rate-alert-cd-maturity"
-  ]
- },
- "financial-literacy-academy": {
-  "listPrice": 282,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "community-first-credit-union",
-   "harbor-federal-member-portal",
-   "loan-application-tracker",
-   "youth-savings-club",
-   "rate-alert-cd-maturity"
+   "member-onboarding",
+   "loan-application-portal",
+   "financial-wellness-coach"
   ]
  },
  "maple-grove-community": {
@@ -662,8 +590,8 @@
    "architectural-request-manager",
    "lakeside-estates-hoa",
    "condo-townhome-living",
-   "amenity-reservation",
-   "parking-permit-manager"
+   "dues-assessments",
+   "violation-tracker"
   ]
  },
  "condo-townhome-living": {
@@ -747,32 +675,8 @@
    "maple-grove-community",
    "architectural-request-manager",
    "lakeside-estates-hoa",
-   "amenity-reservation",
-   "parking-permit-manager"
-  ]
- },
- "architectural-request-manager": {
-  "listPrice": 269,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "maple-grove-community",
-   "lakeside-estates-hoa",
-   "condo-townhome-living",
-   "amenity-reservation",
-   "parking-permit-manager"
-  ]
- },
- "amenity-reservation": {
-  "listPrice": 201,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "maple-grove-community",
-   "architectural-request-manager",
-   "lakeside-estates-hoa",
-   "condo-townhome-living",
-   "parking-permit-manager"
+   "dues-assessments",
+   "violation-tracker"
   ]
  },
  "city-of-riverton-civic": {
@@ -853,11 +757,11 @@
    }
   ],
   "related": [
-   "permit-license-tracker",
    "township-borough-portal",
    "county-services-portal",
-   "public-records-request",
-   "agenda-minutes-publisher"
+   "permit-portal",
+   "public-records-requests",
+   "meeting-agenda-minutes"
   ]
  },
  "county-services-portal": {
@@ -939,34 +843,10 @@
   ],
   "related": [
    "city-of-riverton-civic",
-   "permit-license-tracker",
    "township-borough-portal",
-   "public-records-request",
-   "agenda-minutes-publisher"
-  ]
- },
- "public-records-request": {
-  "listPrice": 242,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "city-of-riverton-civic",
-   "permit-license-tracker",
-   "township-borough-portal",
-   "county-services-portal",
-   "agenda-minutes-publisher"
-  ]
- },
- "permit-license-tracker": {
-  "listPrice": 215,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "city-of-riverton-civic",
-   "township-borough-portal",
-   "county-services-portal",
-   "public-records-request",
-   "agenda-minutes-publisher"
+   "permit-portal",
+   "public-records-requests",
+   "meeting-agenda-minutes"
   ]
  },
  "willow-creek-health-alliance": {
@@ -1047,11 +927,11 @@
    }
   ],
   "related": [
-   "appointment-reminders",
    "senior-care-community",
-   "patient-education-library",
    "clinic-patient-community",
-   "wellness-challenge"
+   "patient-intake-forms",
+   "appointment-reminders-waitlist",
+   "secure-document-exchange"
   ]
  },
  "clinic-patient-community": {
@@ -1132,35 +1012,11 @@
    }
   ],
   "related": [
-   "appointment-reminders",
    "senior-care-community",
    "willow-creek-health-alliance",
-   "patient-education-library",
-   "wellness-challenge"
-  ]
- },
- "appointment-reminders": {
-  "listPrice": 147,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "senior-care-community",
-   "willow-creek-health-alliance",
-   "patient-education-library",
-   "clinic-patient-community",
-   "wellness-challenge"
-  ]
- },
- "wellness-challenge": {
-  "listPrice": 309,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "appointment-reminders",
-   "senior-care-community",
-   "willow-creek-health-alliance",
-   "patient-education-library",
-   "clinic-patient-community"
+   "patient-intake-forms",
+   "appointment-reminders-waitlist",
+   "secure-document-exchange"
   ]
  },
  "riverbend-school-district": {
@@ -1241,11 +1097,11 @@
    }
   ],
   "related": [
-   "parent-teacher-conferences",
    "charter-school-community",
    "alumni-foundation",
-   "course-catalog-enrollment",
-   "bus-route-pickup-alerts"
+   "course-catalog-registration",
+   "parent-communication-hub",
+   "alumni-giving-portal"
   ]
  },
  "alumni-foundation": {
@@ -1327,34 +1183,10 @@
   ],
   "related": [
    "riverbend-school-district",
-   "parent-teacher-conferences",
    "charter-school-community",
-   "course-catalog-enrollment",
-   "bus-route-pickup-alerts"
-  ]
- },
- "course-catalog-enrollment": {
-  "listPrice": 147,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "riverbend-school-district",
-   "parent-teacher-conferences",
-   "charter-school-community",
-   "alumni-foundation",
-   "bus-route-pickup-alerts"
-  ]
- },
- "parent-teacher-conferences": {
-  "listPrice": 309,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "riverbend-school-district",
-   "charter-school-community",
-   "alumni-foundation",
-   "course-catalog-enrollment",
-   "bus-route-pickup-alerts"
+   "course-catalog-registration",
+   "parent-communication-hub",
+   "alumni-giving-portal"
   ]
  },
  "northstar-tech-collective": {
@@ -1437,9 +1269,9 @@
   "related": [
    "open-source-project-hub",
    "saas-user-community",
-   "developer-api-keys",
-   "release-notes-changelog",
-   "status-page-incident-alerts"
+   "product-roadmap-voting",
+   "support-ticket-sla-manager",
+   "developer-api-portal"
   ]
  },
  "open-source-project-hub": {
@@ -1522,33 +1354,9 @@
   "related": [
    "northstar-tech-collective",
    "saas-user-community",
-   "developer-api-keys",
-   "release-notes-changelog",
-   "status-page-incident-alerts"
-  ]
- },
- "release-notes-changelog": {
-  "listPrice": 336,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "northstar-tech-collective",
-   "open-source-project-hub",
-   "saas-user-community",
-   "developer-api-keys",
-   "status-page-incident-alerts"
-  ]
- },
- "developer-api-keys": {
-  "listPrice": 188,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "northstar-tech-collective",
-   "open-source-project-hub",
-   "saas-user-community",
-   "release-notes-changelog",
-   "status-page-incident-alerts"
+   "product-roadmap-voting",
+   "support-ticket-sla-manager",
+   "developer-api-portal"
   ]
  },
  "united-builders-trade": {
@@ -1629,11 +1437,11 @@
    }
   ],
   "related": [
-   "certification-ce-credits",
    "contractors-association-hub",
    "job-board-career-center",
    "professional-association-pro",
-   "expo-booth-manager"
+   "member-directory-referrals",
+   "certification-tracker"
   ]
  },
  "professional-association-pro": {
@@ -1714,35 +1522,11 @@
    }
   ],
   "related": [
-   "certification-ce-credits",
    "contractors-association-hub",
    "united-builders-trade",
    "job-board-career-center",
-   "expo-booth-manager"
-  ]
- },
- "certification-ce-credits": {
-  "listPrice": 228,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "contractors-association-hub",
-   "united-builders-trade",
-   "job-board-career-center",
-   "professional-association-pro",
-   "expo-booth-manager"
-  ]
- },
- "job-board-career-center": {
-  "listPrice": 228,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "certification-ce-credits",
-   "contractors-association-hub",
-   "united-builders-trade",
-   "professional-association-pro",
-   "expo-booth-manager"
+   "member-directory-referrals",
+   "certification-tracker"
   ]
  },
  "harvest-commons-cooperative": {
@@ -1826,20 +1610,8 @@
    "patronage-dividend-calculator",
    "member-owned-cooperative-pro",
    "rural-electric-coop",
-   "member-equity-tracker",
-   "annual-meeting-ballot-box"
-  ]
- },
- "annual-meeting-ballot-box": {
-  "listPrice": 323,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "patronage-dividend-calculator",
-   "member-owned-cooperative-pro",
-   "harvest-commons-cooperative",
-   "rural-electric-coop",
-   "member-equity-tracker"
+   "member-equity-ledger",
+   "board-election-manager"
   ]
  },
  "community-action-network": {
@@ -1920,23 +1692,11 @@
    }
   ],
   "related": [
-   "donor-giving-suite",
    "mission-impact",
    "charity-gala-fundraising",
-   "grant-deadline-tracker",
-   "volunteer-hours"
-  ]
- },
- "grant-deadline-tracker": {
-  "listPrice": 174,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "donor-giving-suite",
-   "mission-impact",
-   "community-action-network",
-   "charity-gala-fundraising",
-   "volunteer-hours"
+   "donor-crm-recurring-giving",
+   "grant-tracker",
+   "volunteer-scheduler"
   ]
  },
  "community-first-credit-union": {
@@ -2018,22 +1778,10 @@
   ],
   "related": [
    "harbor-federal-member-portal",
-   "loan-application-tracker",
-   "financial-literacy-academy",
    "youth-savings-club",
-   "rate-alert-cd-maturity"
-  ]
- },
- "rate-alert-cd-maturity": {
-  "listPrice": 174,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "community-first-credit-union",
-   "harbor-federal-member-portal",
-   "loan-application-tracker",
-   "financial-literacy-academy",
-   "youth-savings-club"
+   "member-onboarding",
+   "loan-application-portal",
+   "financial-wellness-coach"
   ]
  },
  "lakeside-estates-hoa": {
@@ -2117,20 +1865,8 @@
    "maple-grove-community",
    "architectural-request-manager",
    "condo-townhome-living",
-   "amenity-reservation",
-   "parking-permit-manager"
-  ]
- },
- "parking-permit-manager": {
-  "listPrice": 309,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "maple-grove-community",
-   "architectural-request-manager",
-   "lakeside-estates-hoa",
-   "condo-townhome-living",
-   "amenity-reservation"
+   "dues-assessments",
+   "violation-tracker"
   ]
  },
  "township-borough-portal": {
@@ -2212,22 +1948,10 @@
   ],
   "related": [
    "city-of-riverton-civic",
-   "permit-license-tracker",
    "county-services-portal",
-   "public-records-request",
-   "agenda-minutes-publisher"
-  ]
- },
- "agenda-minutes-publisher": {
-  "listPrice": 228,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "city-of-riverton-civic",
-   "permit-license-tracker",
-   "township-borough-portal",
-   "county-services-portal",
-   "public-records-request"
+   "permit-portal",
+   "public-records-requests",
+   "meeting-agenda-minutes"
   ]
  },
  "senior-care-community": {
@@ -2308,23 +2032,11 @@
    }
   ],
   "related": [
-   "appointment-reminders",
-   "willow-creek-health-alliance",
-   "patient-education-library",
-   "clinic-patient-community",
-   "wellness-challenge"
-  ]
- },
- "patient-education-library": {
-  "listPrice": 188,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "appointment-reminders",
-   "senior-care-community",
    "willow-creek-health-alliance",
    "clinic-patient-community",
-   "wellness-challenge"
+   "patient-intake-forms",
+   "appointment-reminders-waitlist",
+   "secure-document-exchange"
   ]
  },
  "charter-school-community": {
@@ -2406,22 +2118,10 @@
   ],
   "related": [
    "riverbend-school-district",
-   "parent-teacher-conferences",
    "alumni-foundation",
-   "course-catalog-enrollment",
-   "bus-route-pickup-alerts"
-  ]
- },
- "bus-route-pickup-alerts": {
-  "listPrice": 174,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "riverbend-school-district",
-   "parent-teacher-conferences",
-   "charter-school-community",
-   "alumni-foundation",
-   "course-catalog-enrollment"
+   "course-catalog-registration",
+   "parent-communication-hub",
+   "alumni-giving-portal"
   ]
  },
  "saas-user-community": {
@@ -2504,21 +2204,9 @@
   "related": [
    "northstar-tech-collective",
    "open-source-project-hub",
-   "developer-api-keys",
-   "release-notes-changelog",
-   "status-page-incident-alerts"
-  ]
- },
- "status-page-incident-alerts": {
-  "listPrice": 147,
-  "savePct": 26,
-  "reviews": [],
-  "related": [
-   "northstar-tech-collective",
-   "open-source-project-hub",
-   "saas-user-community",
-   "developer-api-keys",
-   "release-notes-changelog"
+   "product-roadmap-voting",
+   "support-ticket-sla-manager",
+   "developer-api-portal"
   ]
  },
  "contractors-association-hub": {
@@ -2599,453 +2287,551 @@
    }
   ],
   "related": [
-   "certification-ce-credits",
    "united-builders-trade",
    "job-board-career-center",
    "professional-association-pro",
-   "expo-booth-manager"
+   "member-directory-referrals",
+   "certification-tracker"
   ]
  },
- "expo-booth-manager": {
-  "listPrice": 174,
+ "member-equity-ledger": {
+  "listPrice": 336,
   "savePct": 26,
-  "reviews": [],
-  "related": [
-   "certification-ce-credits",
-   "contractors-association-hub",
-   "united-builders-trade",
-   "job-board-career-center",
-   "professional-association-pro"
-  ]
- },
- "coop-store-inventory-orders": {
-  "listPrice": 161,
-  "savePct": 26,
-  "description": "Manage co-op store stock, member pre-orders and pickup windows. Installed into your TownHall admin after upload and API-key activation, with settings, store item records and a front-end page.",
-  "included": [
-   "Item",
-   "SKU",
-   "Stock on hand",
-   "Member price ($)",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
    "member-owned-cooperative-pro",
    "rural-electric-coop",
-   "patronage-dividend-calculator"
+   "harvest-commons-cooperative",
+   "patronage-dividend-calculator",
+   "board-election-manager"
   ]
  },
- "board-election-candidate-portal": {
-  "listPrice": 323,
-  "savePct": 26,
-  "description": "Collect board candidate statements, endorsements and eligibility checks. Installed into your TownHall admin after upload and API-key activation, with settings, candidate records and a front-end page.",
-  "included": [
-   "Candidate name",
-   "District",
-   "Candidate statement",
-   "Eligibility confirmed",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
-  "reviews": [],
-  "related": [
-   "member-owned-cooperative-pro",
-   "rural-electric-coop",
-   "patronage-dividend-calculator"
-  ]
- },
- "donation-receipts-tax-letters": {
+ "patronage-dividend-calculator": {
   "listPrice": 242,
   "savePct": 26,
-  "description": "Issue numbered donation receipts and year-end tax summary letters. Installed into your TownHall admin after upload and API-key activation, with settings, receipt records and a front-end page.",
-  "included": [
-   "Donor name",
-   "Email",
-   "Amount ($)",
-   "Gift date",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
-   "mission-impact",
-   "charity-gala-fundraising",
-   "donor-giving-suite"
+   "member-owned-cooperative-pro",
+   "rural-electric-coop",
+   "harvest-commons-cooperative",
+   "member-equity-ledger",
+   "board-election-manager"
   ]
  },
- "program-impact-dashboard": {
-  "listPrice": 147,
+ "board-election-manager": {
+  "listPrice": 363,
   "savePct": 26,
-  "description": "Publish program outcomes, participants served and progress to goals. Installed into your TownHall admin after upload and API-key activation, with settings, impact metric records and a front-end page.",
-  "included": [
-   "Program",
-   "Metric",
-   "Value",
-   "Goal",
-   "Period",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
+  "reviews": [],
+  "related": [
+   "member-owned-cooperative-pro",
+   "rural-electric-coop",
+   "harvest-commons-cooperative",
+   "member-equity-ledger",
+   "patronage-dividend-calculator"
+  ]
+ },
+ "committee-workspace": {
+  "listPrice": 201,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "member-owned-cooperative-pro",
+   "rural-electric-coop",
+   "harvest-commons-cooperative",
+   "member-equity-ledger",
+   "patronage-dividend-calculator"
+  ]
+ },
+ "member-benefits-portal": {
+  "listPrice": 215,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "member-owned-cooperative-pro",
+   "rural-electric-coop",
+   "harvest-commons-cooperative",
+   "member-equity-ledger",
+   "patronage-dividend-calculator"
+  ]
+ },
+ "donor-crm-recurring-giving": {
+  "listPrice": 377,
+  "savePct": 26,
   "reviews": [],
   "related": [
    "mission-impact",
    "charity-gala-fundraising",
-   "donor-giving-suite"
+   "community-action-network",
+   "grant-tracker",
+   "volunteer-scheduler"
+  ]
+ },
+ "grant-tracker": {
+  "listPrice": 269,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "mission-impact",
+   "charity-gala-fundraising",
+   "community-action-network",
+   "donor-crm-recurring-giving",
+   "volunteer-scheduler"
+  ]
+ },
+ "volunteer-scheduler": {
+  "listPrice": 228,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "mission-impact",
+   "charity-gala-fundraising",
+   "community-action-network",
+   "donor-crm-recurring-giving",
+   "grant-tracker"
+  ]
+ },
+ "impact-dashboard": {
+  "listPrice": 255,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "mission-impact",
+   "charity-gala-fundraising",
+   "community-action-network",
+   "donor-crm-recurring-giving",
+   "grant-tracker"
+  ]
+ },
+ "event-ticketing-auctions": {
+  "listPrice": 336,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "mission-impact",
+   "charity-gala-fundraising",
+   "community-action-network",
+   "donor-crm-recurring-giving",
+   "grant-tracker"
+  ]
+ },
+ "member-onboarding": {
+  "listPrice": 309,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "harbor-federal-member-portal",
+   "youth-savings-club",
+   "community-first-credit-union",
+   "loan-application-portal",
+   "financial-wellness-coach"
+  ]
+ },
+ "loan-application-portal": {
+  "listPrice": 404,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "harbor-federal-member-portal",
+   "youth-savings-club",
+   "community-first-credit-union",
+   "member-onboarding",
+   "financial-wellness-coach"
+  ]
+ },
+ "financial-wellness-coach": {
+  "listPrice": 242,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "harbor-federal-member-portal",
+   "youth-savings-club",
+   "community-first-credit-union",
+   "member-onboarding",
+   "loan-application-portal"
+  ]
+ },
+ "fraud-alert-center": {
+  "listPrice": 350,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "harbor-federal-member-portal",
+   "youth-savings-club",
+   "community-first-credit-union",
+   "member-onboarding",
+   "loan-application-portal"
   ]
  },
  "branch-appointment-scheduler": {
-  "listPrice": 296,
+  "listPrice": 201,
   "savePct": 26,
-  "description": "Book branch appointments for account opening, loans and notary services. Installed into your TownHall admin after upload and API-key activation, with settings, appointment records and a front-end page.",
-  "included": [
-   "Member name",
-   "Service",
-   "Branch",
-   "Date",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
    "harbor-federal-member-portal",
    "youth-savings-club",
-   "loan-application-tracker"
+   "community-first-credit-union",
+   "member-onboarding",
+   "loan-application-portal"
   ]
  },
- "member-referral-rewards": {
-  "listPrice": 228,
+ "dues-assessments": {
+  "listPrice": 309,
   "savePct": 26,
-  "description": "Reward members who refer new members, with payout tracking. Installed into your TownHall admin after upload and API-key activation, with settings, referral records and a front-end page.",
-  "included": [
-   "Referring member",
-   "New member",
-   "Reward ($)",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
-   "harbor-federal-member-portal",
-   "youth-savings-club",
-   "loan-application-tracker"
+   "maple-grove-community",
+   "condo-townhome-living",
+   "lakeside-estates-hoa",
+   "architectural-request-manager",
+   "violation-tracker"
   ]
  },
- "violation-compliance-tracker": {
+ "architectural-request-manager": {
+  "listPrice": 269,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "maple-grove-community",
+   "condo-townhome-living",
+   "lakeside-estates-hoa",
+   "dues-assessments",
+   "violation-tracker"
+  ]
+ },
+ "violation-tracker": {
   "listPrice": 282,
   "savePct": 26,
-  "description": "Log covenant violations, notices, cure periods and hearing outcomes. Installed into your TownHall admin after upload and API-key activation, with settings, violation case records and a front-end page.",
-  "included": [
-   "Address",
-   "Violation",
-   "Notice date",
-   "Cure by",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
    "maple-grove-community",
    "condo-townhome-living",
+   "lakeside-estates-hoa",
+   "dues-assessments",
    "architectural-request-manager"
   ]
  },
- "resident-directory-privacy": {
-  "listPrice": 309,
-  "savePct": 26,
-  "description": "Opt-in resident directory with per-field privacy controls. Installed into your TownHall admin after upload and API-key activation, with settings, directory listing records and a front-end page.",
-  "included": [
-   "Household",
-   "Address",
-   "Phone",
-   "Email",
-   "Visibility",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
-  "reviews": [],
-  "related": [
-   "maple-grove-community",
-   "condo-townhome-living",
-   "architectural-request-manager"
-  ]
- },
- "service-request-311-tracker": {
+ "amenity-reservations": {
   "listPrice": 201,
   "savePct": 26,
-  "description": "Resident 311 requests for potholes, streetlights, trash and code issues. Installed into your TownHall admin after upload and API-key activation, with settings, service request records and a front-end page.",
-  "included": [
-   "Resident",
-   "Category",
-   "Location",
-   "Description",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
-   "city-of-riverton-civic",
-   "county-services-portal",
-   "public-records-request"
+   "maple-grove-community",
+   "condo-townhome-living",
+   "lakeside-estates-hoa",
+   "dues-assessments",
+   "architectural-request-manager"
   ]
  },
- "public-meeting-comment-portal": {
-  "listPrice": 161,
-  "savePct": 26,
-  "description": "Collect written public comments tied to agenda items before meetings. Installed into your TownHall admin after upload and API-key activation, with settings, public comment records and a front-end page.",
-  "included": [
-   "Name",
-   "Meeting",
-   "Agenda item",
-   "Comment",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
-  "reviews": [],
-  "related": [
-   "city-of-riverton-civic",
-   "county-services-portal",
-   "public-records-request"
-  ]
- },
- "clinic-shift-oncall-scheduler": {
+ "resident-directory-gate-access": {
   "listPrice": 323,
   "savePct": 26,
-  "description": "Staff shift schedules, on-call rotations and swap requests. Installed into your TownHall admin after upload and API-key activation, with settings, shift records and a front-end page.",
-  "included": [
-   "Staff member",
-   "Role",
-   "Date",
-   "Shift",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
-   "willow-creek-health-alliance",
-   "clinic-patient-community",
-   "appointment-reminders"
+   "maple-grove-community",
+   "condo-townhome-living",
+   "lakeside-estates-hoa",
+   "dues-assessments",
+   "architectural-request-manager"
   ]
  },
- "health-screening-registration": {
-  "listPrice": 201,
+ "permit-portal": {
+  "listPrice": 336,
   "savePct": 26,
-  "description": "Register residents for blood-pressure, diabetes and vaccination clinics. Installed into your TownHall admin after upload and API-key activation, with settings, screening registration records and a front-end page.",
-  "included": [
-   "Name",
-   "Screening",
-   "Date",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
+  "reviews": [],
+  "related": [
+   "city-of-riverton-civic",
+   "county-services-portal",
+   "township-borough-portal",
+   "public-records-requests",
+   "meeting-agenda-minutes"
+  ]
+ },
+ "public-records-requests": {
+  "listPrice": 242,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "city-of-riverton-civic",
+   "county-services-portal",
+   "township-borough-portal",
+   "permit-portal",
+   "meeting-agenda-minutes"
+  ]
+ },
+ "meeting-agenda-minutes": {
+  "listPrice": 255,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "city-of-riverton-civic",
+   "county-services-portal",
+   "township-borough-portal",
+   "permit-portal",
+   "public-records-requests"
+  ]
+ },
+ "311-service-requests": {
+  "listPrice": 296,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "city-of-riverton-civic",
+   "county-services-portal",
+   "township-borough-portal",
+   "permit-portal",
+   "public-records-requests"
+  ]
+ },
+ "public-notices-alerts": {
+  "listPrice": 215,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "city-of-riverton-civic",
+   "county-services-portal",
+   "township-borough-portal",
+   "permit-portal",
+   "public-records-requests"
+  ]
+ },
+ "patient-intake-forms": {
+  "listPrice": 269,
+  "savePct": 26,
   "reviews": [],
   "related": [
    "willow-creek-health-alliance",
    "clinic-patient-community",
-   "appointment-reminders"
+   "senior-care-community",
+   "appointment-reminders-waitlist",
+   "secure-document-exchange"
   ]
  },
- "student-club-activity-signup": {
+ "appointment-reminders-waitlist": {
+  "listPrice": 228,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "willow-creek-health-alliance",
+   "clinic-patient-community",
+   "senior-care-community",
+   "patient-intake-forms",
+   "secure-document-exchange"
+  ]
+ },
+ "secure-document-exchange": {
+  "listPrice": 336,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "willow-creek-health-alliance",
+   "clinic-patient-community",
+   "senior-care-community",
+   "patient-intake-forms",
+   "appointment-reminders-waitlist"
+  ]
+ },
+ "care-team-directory": {
   "listPrice": 188,
   "savePct": 26,
-  "description": "Club catalog, signups, rosters and advisor approvals. Installed into your TownHall admin after upload and API-key activation, with settings, club records and a front-end page.",
-  "included": [
-   "Club name",
-   "Advisor",
-   "Meets",
-   "Capacity",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
-   "riverbend-school-district",
-   "alumni-foundation",
-   "course-catalog-enrollment"
+   "willow-creek-health-alliance",
+   "clinic-patient-community",
+   "senior-care-community",
+   "patient-intake-forms",
+   "appointment-reminders-waitlist"
   ]
  },
- "alumni-mentoring-directory": {
+ "patient-satisfaction-surveys": {
   "listPrice": 174,
   "savePct": 26,
-  "description": "Alumni mentors by career field with student match requests. Installed into your TownHall admin after upload and API-key activation, with settings, mentor records and a front-end page.",
-  "included": [
-   "Mentor name",
-   "Class year",
-   "Career field",
-   "Employer",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
+  "reviews": [],
+  "related": [
+   "willow-creek-health-alliance",
+   "clinic-patient-community",
+   "senior-care-community",
+   "patient-intake-forms",
+   "appointment-reminders-waitlist"
+  ]
+ },
+ "course-catalog-registration": {
+  "listPrice": 269,
+  "savePct": 26,
   "reviews": [],
   "related": [
    "riverbend-school-district",
    "alumni-foundation",
-   "course-catalog-enrollment"
+   "charter-school-community",
+   "parent-communication-hub",
+   "alumni-giving-portal"
   ]
  },
- "feature-request-roadmap-voting": {
-  "listPrice": 309,
+ "parent-communication-hub": {
+  "listPrice": 242,
   "savePct": 26,
-  "description": "Collect feature requests, votes and a public roadmap by status. Installed into your TownHall admin after upload and API-key activation, with settings, feature request records and a front-end page.",
-  "included": [
-   "Request",
-   "Description",
-   "Votes",
-   "Status",
-   "Requester",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
-   "northstar-tech-collective",
-   "open-source-project-hub",
-   "release-notes-changelog"
+   "riverbend-school-district",
+   "alumni-foundation",
+   "charter-school-community",
+   "course-catalog-registration",
+   "alumni-giving-portal"
   ]
  },
- "customer-support-ticket-portal": {
-  "listPrice": 188,
+ "alumni-giving-portal": {
+  "listPrice": 296,
   "savePct": 26,
-  "description": "Customer support tickets with priorities, SLAs and satisfaction surveys. Installed into your TownHall admin after upload and API-key activation, with settings, support ticket records and a front-end page.",
-  "included": [
-   "Customer",
-   "Subject",
-   "Priority",
-   "Status",
-   "Assignee",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
-   "northstar-tech-collective",
-   "open-source-project-hub",
-   "release-notes-changelog"
+   "riverbend-school-district",
+   "alumni-foundation",
+   "charter-school-community",
+   "course-catalog-registration",
+   "parent-communication-hub"
   ]
  },
- "member-directory-company-profiles": {
-  "listPrice": 188,
+ "facility-room-booking": {
+  "listPrice": 228,
   "savePct": 26,
-  "description": "Searchable member-company directory with categories and logos. Installed into your TownHall admin after upload and API-key activation, with settings, company profile records and a front-end page.",
-  "included": [
-   "Company",
-   "Category",
-   "City",
-   "Website",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
   "reviews": [],
   "related": [
-   "united-builders-trade",
-   "professional-association-pro",
-   "certification-ce-credits"
+   "riverbend-school-district",
+   "alumni-foundation",
+   "charter-school-community",
+   "course-catalog-registration",
+   "parent-communication-hub"
   ]
  },
- "advocacy-action-center": {
+ "student-club-manager": {
   "listPrice": 201,
   "savePct": 26,
-  "description": "Legislative alerts with member emails to representatives and campaign tracking. Installed into your TownHall admin after upload and API-key activation, with settings, advocacy campaign records and a front-end page.",
-  "included": [
-   "Campaign",
-   "Issue",
-   "Target officials",
-   "Member actions",
-   "Status",
-   "Admin settings",
-   "Sample data",
-   "Front-end page"
-  ],
-  "requirements": "TownHall app (current release) on your own domain. No code changes required.",
-  "installation": "Copy your API key from Marketplace My Downloads, upload the package ZIP in TownHall admin PLUGINS, paste the API key and choose Activate.",
-  "documentation": "Configure settings and records in TownHall admin under Plugins after activation.",
+  "reviews": [],
+  "related": [
+   "riverbend-school-district",
+   "alumni-foundation",
+   "charter-school-community",
+   "course-catalog-registration",
+   "parent-communication-hub"
+  ]
+ },
+ "product-roadmap-voting": {
+  "listPrice": 255,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "northstar-tech-collective",
+   "open-source-project-hub",
+   "saas-user-community",
+   "support-ticket-sla-manager",
+   "developer-api-portal"
+  ]
+ },
+ "support-ticket-sla-manager": {
+  "listPrice": 336,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "northstar-tech-collective",
+   "open-source-project-hub",
+   "saas-user-community",
+   "product-roadmap-voting",
+   "developer-api-portal"
+  ]
+ },
+ "developer-api-portal": {
+  "listPrice": 309,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "northstar-tech-collective",
+   "open-source-project-hub",
+   "saas-user-community",
+   "product-roadmap-voting",
+   "support-ticket-sla-manager"
+  ]
+ },
+ "beta-tester-program": {
+  "listPrice": 215,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "northstar-tech-collective",
+   "open-source-project-hub",
+   "saas-user-community",
+   "product-roadmap-voting",
+   "support-ticket-sla-manager"
+  ]
+ },
+ "customer-success-dashboard": {
+  "listPrice": 323,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "northstar-tech-collective",
+   "open-source-project-hub",
+   "saas-user-community",
+   "product-roadmap-voting",
+   "support-ticket-sla-manager"
+  ]
+ },
+ "member-directory-referrals": {
+  "listPrice": 242,
+  "savePct": 26,
   "reviews": [],
   "related": [
    "united-builders-trade",
    "professional-association-pro",
-   "certification-ce-credits"
+   "contractors-association-hub",
+   "certification-tracker",
+   "trade-show-manager"
+  ]
+ },
+ "certification-tracker": {
+  "listPrice": 269,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "united-builders-trade",
+   "professional-association-pro",
+   "contractors-association-hub",
+   "member-directory-referrals",
+   "trade-show-manager"
+  ]
+ },
+ "trade-show-manager": {
+  "listPrice": 336,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "united-builders-trade",
+   "professional-association-pro",
+   "contractors-association-hub",
+   "member-directory-referrals",
+   "certification-tracker"
+  ]
+ },
+ "legislative-action-center": {
+  "listPrice": 228,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "united-builders-trade",
+   "professional-association-pro",
+   "contractors-association-hub",
+   "member-directory-referrals",
+   "certification-tracker"
+  ]
+ },
+ "job-board-career-center": {
+  "listPrice": 255,
+  "savePct": 26,
+  "reviews": [],
+  "related": [
+   "united-builders-trade",
+   "professional-association-pro",
+   "contractors-association-hub",
+   "member-directory-referrals",
+   "certification-tracker"
   ]
  }
 }
