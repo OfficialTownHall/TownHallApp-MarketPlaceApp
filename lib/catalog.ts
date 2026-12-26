@@ -10,7 +10,8 @@ import {
 // home, product pages, cart/checkout pricing read PUBLISHED products
 // from MySQL, so admin edits show on the storefront immediately.
 // Without a database (or if the database is unreachable/empty) the
-// bundled 45-plugin sample catalog JSON is used and labelled demo.
+// bundled 90-product sample catalog JSON (45 templates + 45 plugins)
+// is used and labelled demo.
 
 export interface CatalogResult {
   products: Product[];
@@ -105,7 +106,7 @@ export async function getCatalog(): Promise<CatalogResult> {
         orderBy: [{ category: { sortOrder: "asc" } }, { id: "asc" }],
       });
       if (rows.length) {
-        // Keep the bundled catalog order for the seeded 45 so the
+        // Keep the bundled catalog order for the seeded 90 so the
         // storefront layout is unchanged; new admin products follow.
         const order = new Map(catalogProducts.map((p, i) => [p.slug, i]));
         rows.sort(

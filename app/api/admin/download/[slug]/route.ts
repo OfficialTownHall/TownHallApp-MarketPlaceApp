@@ -8,7 +8,8 @@ export const dynamic = "force-dynamic";
 // download for every template/plugin (row + editor buttons in the
 // admin panel). Never linked from the storefront. In labelled demo
 // mode (no ADMIN_PASSWORD) the package is generated from the bundled
-// catalog so all 45 plugins download; with MySQL it uses the saved
+// catalog so all 90 products (45 templates + 45 plugins) download;
+// with MySQL it uses the saved
 // product, redirecting to its Package Download URL when one is set.
 export async function GET(
   r: NextRequest,

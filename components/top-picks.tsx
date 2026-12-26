@@ -83,7 +83,7 @@ export default function TopPicks({ products = catalogProducts }: { products?: Pr
         <p className="eyebrow-dark">Customer Favorites</p>
         <h2 className="text-3xl font-extrabold text-slate-900 md:text-4xl">Top Picks</h2>
         <p className="mt-3 max-w-2xl text-slate-600">
-          {shown.length} top rated premium plugins this month, hand-picked from
+          {shown.length} top rated premium {products.some((p) => p.type === "Template") ? "templates and plugins" : "plugins"} this month, hand-picked from
           TownHall verticals.
         </p>
         <div

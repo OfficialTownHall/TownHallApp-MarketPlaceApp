@@ -96,7 +96,10 @@ export function downloadProductPackage(p: Any) {
   const faqs = (p.faqs || []).filter((f: Any) => f.q);
   const manifest = {
     slug,
+    kind: p.type === "Plugin" ? "plugin" : "template",
+    name: p.title || "",
     title: p.title || "",
+    apiVersion: "1.0",
     type: p.type || "Template",
     version: p.version || "1.0.0",
     upgradeVersion: p.upgradeVersion || p.version || "1.0.0",

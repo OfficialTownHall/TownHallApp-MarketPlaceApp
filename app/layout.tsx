@@ -7,24 +7,24 @@ import { homeOgImage } from "@/lib/og";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://marketplace.townhall.software"),
-  title: "TownHall Marketplace | Premium Plugins",
+  title: "TownHall Marketplace | Premium Templates & Plugins",
   description:
-    "Premium plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
+    "Premium templates and plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "https://marketplace.townhall.software/",
     siteName: "TownHall Marketplace",
-    title: "TownHall Marketplace | Premium Plugins",
+    title: "TownHall Marketplace | Premium Templates & Plugins",
     description:
-      "Premium plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
+      "Premium templates and plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
     images: [homeOgImage],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TownHall Marketplace | Premium Plugins",
+    title: "TownHall Marketplace | Premium Templates & Plugins",
     description:
-      "Premium plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
+      "Premium templates and plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
     images: [homeOgImage.url],
   },
   icons: { icon: "/assets/logo.svg" },

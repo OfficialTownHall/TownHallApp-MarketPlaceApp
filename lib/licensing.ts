@@ -12,6 +12,9 @@ import {
 } from "@/lib/license-keys";
 import { zipBuffer } from "@/lib/zip";
 import pluginDefinitions from "@/lib/plugin-definitions.json";
+import templateDefinitions from "@/lib/template-definitions.json";
+import { existsSync, readFileSync } from "fs";
+import { join } from "path";
 
 // Order creation, idempotent fulfillment (one API key per purchased
 // unit), guest-order claiming, My Downloads data, purchase-gated
@@ -517,8 +520,32 @@ export async function verifyLicense(input: VerifyInput) {
   };
 }
 
-/** Package ZIP alone — manifest/README/install/docs/license, no API key. */
+/**
+ * Package ZIP alone — no API key inside. The 45 built templates ship
+ * their real 18-file package ZIP bundled (non-public) under
+ * packages/templates/, served only through the purchase-gated My
+ * Downloads route and the admin-authenticated Admin Download route;
+ * there is deliberately no public downloadUrl for them. Plugins (and
+ * any product without a bundled package) get the generated
+ * manifest/README/install/docs/license ZIP, with the declarative
+ * plugin.json / template.json definition included.
+ */
 export function productPackageZip(product: Any): { filename: string; body: Buffer } {
+  const bundledSlug = String(product.slug || "");
+  const bundledKind =
+    product.type === "TEMPLATE" || product.type === "Template" ? "template" : "plugin";
+  const bundledVersion = String(product.version || "1.0.0").replace(/[^a-z0-9._-]+/gi, "-");
+  if (bundledKind === "template" && /^[a-z0-9-]+$/.test(bundledSlug)) {
+    const bundledPath = join(
+      process.cwd(),
+      "packages",
+      "templates",
+      `${bundledSlug}-${bundledVersion}.zip`,
+    );
+    if (existsSync(bundledPath)) {
+      return { filename: `${bundledSlug}-${bundledVersion}.zip`, body: readFileSync(bundledPath) };
+    }
+  }
   const slug = String(product.slug || "townhall-product");
   const kind: LicenseKindLower =
     product.type === "TEMPLATE" || product.type === "Template" ? "template" : "plugin";
@@ -566,6 +593,10 @@ export function productPackageZip(product: Any): { filename: string; body: Buffe
     kind === "plugin"
       ? (pluginDefinitions as Any[]).find((d) => d.slug === slug)
       : null;
+  const templateDefinition =
+    kind === "template"
+      ? (templateDefinitions as Any[]).find((d) => d.slug === slug)
+      : null;
   const files = [
     { name: `${slug}/product.json`, text: `${JSON.stringify(manifest, null, 2)}\n` },
     ...(definition
@@ -599,6 +630,35 @@ export function productPackageZip(product: Any): { filename: string; body: Buffe
           },
         ]
       : []),
+    ...(templateDefinition
+      ? [
+          {
+            name: `${slug}/template.json`,
+            text: `${JSON.stringify(
+              {
+                apiVersion: "1.0",
+                slug,
+                name: title,
+                vertical: templateDefinition.verticalName,
+                layout: templateDefinition.layout,
+                palette: templateDefinition.colors,
+                typography: templateDefinition.typography,
+                features: templateDefinition.features,
+                pages: ["index.html", "townhall.html", "blog.html", "meetings.html", "forums.html", "projects.html"],
+                permissions: { admin: "manage_settings", publicRead: true },
+                entrypoint: "index.html",
+                hooks: { onActivate: null, onDeactivate: null },
+              },
+              null,
+              2,
+            )}\n`,
+          },
+          {
+            name: `${slug}/FAQ.md`,
+            text: `# Frequently Asked Questions\n\n${(templateDefinition.faqs || []).map((f: Any) => `## ${f.q}\n\n${f.a}`).join("\n\n")}\n`,
+          },
+        ]
+      : []),
     {
       name: `${slug}/README.md`,
       text: `# ${title}\n\n${manifest.description}\n\n- Type: ${manifest.type}\n- Version: ${version}\n- Author: ${manifest.author}\n- Vertical: ${manifest.category}\n- License: ${manifest.license}\n\n## What's Included\n\n${included.map((i) => `- ${i}`).join("\n") || "- See product documentation."}\n\n## Requirements\n\n${manifest.requirements}\n\n## Activate\n\nCopy your API key from Marketplace → My Downloads, upload this package ZIP in your TownHall admin (${kind === "template" ? "TEMPLATES" : "PLUGINS"} → Upload), paste the API key and choose Activate. The API key is not stored in this package.\n`,
@@ -626,16 +686,25 @@ export async function findProductForPackage(slug: string): Promise<Any | null> {
   const catalog = await getCatalog();
   const product = catalog.products.find((p) => p.slug === slug);
   if (!product) return null;
+  const templateDefinition =
+    product.type === "Template"
+      ? (templateDefinitions as Any[]).find((d) => d.slug === slug)
+      : null;
   return {
     slug: product.slug,
     title: product.name,
     type: product.type,
     version: product.version,
     description: product.tagline,
+    about: templateDefinition?.about || "",
     included: product.features,
     author: product.author,
     category: product.vertical_name,
     license: "Single site",
+    installation: templateDefinition?.installation || "",
+    documentation: templateDefinition?.documentation || "",
+    // No public downloadUrl: bundled template packages are served only
+    // through the authenticated Admin Download / My Downloads routes.
     downloadUrl: null,
   };
 }

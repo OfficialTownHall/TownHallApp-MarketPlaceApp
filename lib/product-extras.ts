@@ -1,13 +1,33 @@
 import { products, type Product } from "./products";
 import pluginDefinitions from "./plugin-definitions.json";
+import templateDefinitions from "./template-definitions.json";
 
 type Def = {
   slug: string; purpose: string; recordLabel: string;
   fields: { label: string }[]; settings: { label: string }[];
   publicSubmit: boolean; cta: string;
 };
+export type TemplateDef = {
+  slug: string; name: string; vertical: string; verticalName: string;
+  price: number; tagline: string; about: string; features: string[];
+  faqs: { q: string; a: string }[]; installation: string;
+  installSteps: string[]; documentation: string;
+  layout: { name: string; description: string };
+  colors: Record<string, string>; primary: string; accent: string;
+  author: string; badge: string; version: string; license: string;
+};
 const defFor = (p: Product): Def | undefined =>
   (pluginDefinitions as Def[]).find((d) => d.slug === p.slug);
+export const templateDefFor = (p: Product): TemplateDef | undefined =>
+  p.type === "Template"
+    ? (templateDefinitions as TemplateDef[]).find((d) => d.slug === p.slug)
+    : undefined;
+
+export function aboutFor(p: Product) {
+  const t = templateDefFor(p);
+  if (t) return t.about;
+  return `${p.tagline} Built specifically for ${p.vertical_name.toLowerCase()} running TownHall, it drops into your existing site from the admin panel — your members, petitions, votes, meetings and content stay exactly where they are.`;
+}
 
 export function galleryFor(p: Product) {
   if (p.type === "Plugin") {
@@ -17,9 +37,26 @@ export function galleryFor(p: Product) {
       `assets/products/${p.slug}-front.jpg`,
     ];
   }
+  if (templateDefFor(p)) {
+    return [
+      p.img,
+      `assets/products/${p.slug}-home.jpg`,
+      `assets/products/${p.slug}-townhall.jpg`,
+      `assets/products/${p.slug}-mobile.jpg`,
+    ];
+  }
   return [p.img, ...products.filter((x) => x.vertical === p.vertical && x.slug !== p.slug).slice(0, 3).map((x) => x.img), "assets/marketplace-hero.jpg"];
 }
 export function faqsFor(p: Product) {
+  const t = templateDefFor(p);
+  if (t) {
+    return [
+      ...t.faqs,
+      { q: "How do I receive updates?", a: `Updates are included for one year. Version ${p.version} is current; download the newer package from My Downloads and upload it in your TownHall admin under TEMPLATES, then activate again with your API key.` },
+      { q: "Can I get a refund?", a: "Yes — eligible purchases are covered by the 30-day money-back guarantee shown on this page. A refunded API key stops verifying." },
+      { q: "Who provides support?", a: `Support is provided by ${p.author} through the TownHall ticket system.` },
+    ];
+  }
   const def = defFor(p);
   const base = [
     { q: `Does ${p.name} work with my existing TownHall site?`, a: `Yes. ${p.name} installs into the current TownHall app without replacing your members, petitions, votes, meetings or content.` },
@@ -37,6 +74,8 @@ export function faqsFor(p: Product) {
   return base;
 }
 export function installFor(p: Product) {
+  const t = templateDefFor(p);
+  if (t && t.installSteps.length) return t.installSteps;
   const section = p.type === "Template" ? "TEMPLATES" : "PLUGINS";
   return [
     `Purchase ${p.name} and copy the API key shown on screen at checkout. Your purchase also appears in Marketplace → My Downloads, where you can copy the API key again at any time.`,
@@ -49,6 +88,8 @@ export function installFor(p: Product) {
   ];
 }
 export function docsFor(p: Product) {
+  const t = templateDefFor(p);
+  if (t) return t.documentation;
   const def = defFor(p);
   if (def) {
     return `${def.purpose} Configure ${p.name} in your TownHall admin under Plugins → Plugin Settings & Records: settings (${def.settings.map((s) => s.label).join(", ")}), ${def.recordLabel.toLowerCase()} records, and the front-end page (plugin.html?slug=${p.slug})${def.publicSubmit ? ` where visitors can submit with “${def.cta}”` : ""}. Sample records are labelled “sample” and can be deleted. Back up your TownHall database and files before upgrading.`;
@@ -56,7 +97,8 @@ export function docsFor(p: Product) {
   return `Configure ${p.name} from your TownHall admin panel after activation. Options include branding, visibility, member permissions, notifications and update settings. Back up your TownHall database and files before upgrading.`;
 }
 export function relatedFor(p: Product, all: Product[] = products) {
-  const same = all.filter((x) => x.slug !== p.slug && x.vertical === p.vertical);
-  const rest = all.filter((x) => x.slug !== p.slug && x.vertical !== p.vertical && x.type === p.type);
-  return [...same, ...rest].slice(0, 3);
+  const sameTypeVertical = all.filter((x) => x.slug !== p.slug && x.vertical === p.vertical && x.type === p.type);
+  const sameVertical = all.filter((x) => x.slug !== p.slug && x.vertical === p.vertical && x.type !== p.type);
+  const sameType = all.filter((x) => x.slug !== p.slug && x.vertical !== p.vertical && x.type === p.type);
+  return [...sameTypeVertical, ...sameVertical, ...sameType].slice(0, 3);
 }

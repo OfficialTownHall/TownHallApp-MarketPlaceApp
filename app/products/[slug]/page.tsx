@@ -8,15 +8,20 @@ import PluginVideo from "@/components/plugin-video";
 import PluginReviewsCarousel from "@/components/plugin-reviews-carousel";
 import WriteReview from "@/components/write-review";
 import pluginDefinitions from "@/lib/plugin-definitions.json";
+import templateDefinitions from "@/lib/template-definitions.json";
 
-// Exact 45 plugin slugs that ship an explainer video at
-// /assets/videos/plugins/<slug>.mp4 (+ .vtt captions, .txt transcript).
-// Templates (and any later admin-added product) keep the plain featured image.
+// Exact 45 plugin + 45 template slugs that ship an explainer video at
+// /assets/videos/{plugins,templates}/<slug>.mp4 (+ .vtt captions,
+// .txt transcript, .jpg poster). Later admin-added products keep the
+// plain featured image unless an admin uploads a featured video.
 const PLUGIN_VIDEO_SLUGS = new Set(
   (pluginDefinitions as { slug: string }[]).map((plugin) => plugin.slug),
 );
+const TEMPLATE_VIDEO_SLUGS = new Set(
+  (templateDefinitions as { slug: string }[]).map((template) => template.slug),
+);
 import Breadcrumbs from "@/components/breadcrumbs";
-import { galleryFor, faqsFor, installFor, docsFor, relatedFor } from "@/lib/product-extras";
+import { galleryFor, faqsFor, installFor, docsFor, relatedFor, aboutFor, templateDefFor } from "@/lib/product-extras";
 
 // Dynamic so MySQL product edits (price/title/status) show immediately;
 // without a database the labelled demo catalog is used.
@@ -62,6 +67,11 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const related = relatedFor(p, found.all);
   const typeLower = p.type.toLowerCase();
   const isPlugin45 = PLUGIN_VIDEO_SLUGS.has(p.slug);
+  const isTemplate45 = TEMPLATE_VIDEO_SLUGS.has(p.slug);
+  const hasExplainer = isPlugin45 || isTemplate45;
+  const videoDir = isTemplate45 ? "templates" : "plugins";
+  const defaultVideo = hasExplainer ? `/assets/videos/${videoDir}/${p.slug}.mp4` : null;
+  const defaultPoster = hasExplainer ? `/assets/videos/${videoDir}/${p.slug}.jpg` : "";
 
   return (
     <main>
@@ -83,20 +93,18 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 tagline={p.tagline}
                 verticalName={p.vertical_name}
                 imageSrc={p.img.startsWith("http") || p.img.startsWith("data:") ? p.img : `/${p.img.replace(/^\//, "")}`}
-                videoSrc={isPlugin45 ? `/assets/videos/plugins/${p.slug}.mp4` : null}
-                captionsSrc={isPlugin45 ? `/assets/videos/plugins/${p.slug}.vtt` : null}
-                transcriptSrc={isPlugin45 ? `/assets/videos/plugins/${p.slug}.txt` : null}
-                uploadedVideoSrc={p.featuredVideo || ""}
-                uploadedPosterSrc={p.featuredVideoPoster || ""}
+                videoSrc={defaultVideo}
+                captionsSrc={hasExplainer ? `/assets/videos/${videoDir}/${p.slug}.vtt` : null}
+                transcriptSrc={hasExplainer ? `/assets/videos/${videoDir}/${p.slug}.txt` : null}
+                posterSrc={defaultPoster}
+                explainerLabel={isTemplate45 ? "Template Explainer Video" : "Plugin Explainer Video"}
+                uploadedVideoSrc={p.featuredVideo && p.featuredVideo !== defaultVideo ? p.featuredVideo : ""}
+                uploadedPosterSrc={p.featuredVideoPoster && p.featuredVideoPoster !== defaultPoster ? p.featuredVideoPoster : ""}
               />
             </div>
             <div className="mt-8 rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
               <h2 className="text-2xl font-extrabold text-slate-900">About this {typeLower}</h2>
-              <p className="mt-3 leading-relaxed text-slate-600">
-                {p.tagline} Built specifically for {p.vertical_name.toLowerCase()} running TownHall, it
-                drops into your existing site from the admin panel — your members, petitions, votes,
-                meetings and content stay exactly where they are.
-              </p>
+              <p className="mt-3 leading-relaxed text-slate-600">{aboutFor(p)}</p>
               <p className="mt-3 leading-relaxed text-slate-600">
                 Every purchase includes free updates for one year, installation documentation, and
                 support from {p.author} through the TownHall ticket system.
@@ -119,7 +127,14 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 images={galleryFor(p)}
                 title={p.name}
                 captions={
-                  isPlugin45
+                  isTemplate45
+                    ? [
+                        `${p.name} featured image`,
+                        `${p.name} home page screenshot`,
+                        `${p.name} TownHall petitions & voting screenshot`,
+                        `${p.name} mobile screenshot`,
+                      ]
+                    : isPlugin45
                     ? (() => {
                         const def = (pluginDefinitions as any[]).find((d) => d.slug === p.slug);
                         const settings = (def?.settings || []).map((x: any) => x.label).join(", ");
@@ -209,7 +224,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             </div>
           </aside>
         </div>
-        {!isPlugin45 && (
+        {!hasExplainer && (
         <div
           className="wrap"
           id="product-reviews"
@@ -328,7 +343,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             ))}
           </div>
         </div>
-        {isPlugin45 && (
+        {hasExplainer && (
           <div
             className="wrap"
             id="product-reviews"

@@ -75,7 +75,7 @@ const copy: Record<
   login: { heading: "Login to TownHall Marketplace", submit: "Sign in", navLabel: "Join Now", navHref: "/register" },
   register: {
     heading: "Join TownHall Marketplace",
-    intro: "Create your account to buy premium plugins, download your purchases, and sell your own templates and plugins to TownHall organizations.",
+    intro: "Create your account to buy premium templates and plugins, download your purchases, and sell your own templates and plugins to TownHall organizations.",
     submit: "Join Now",
     navLabel: "Back to Login",
     navHref: "/login",

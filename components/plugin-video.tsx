@@ -4,8 +4,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 /**
  * Featured image + explainer-video play button/modal for the 45 plugin
- * product pages. Video files follow the contract paths
- *   /assets/videos/plugins/<slug>.mp4 | .vtt | .txt
+ * and 45 template product pages. Video files follow the contract paths
+ *   /assets/videos/{plugins,templates}/<slug>.mp4 | .vtt | .txt | .jpg
  * passed in as props from the server page so the static-export relativizer
  * rewrites them depth-relative in the extracted static bundle.
  * Modal styling reuses the promo dl-head pattern (see globals.css
@@ -22,19 +22,24 @@ export default function PluginVideo({
   transcriptSrc,
   uploadedVideoSrc = "",
   uploadedPosterSrc = "",
+  posterSrc: defaultPosterSrc = "",
+  explainerLabel = "Plugin Explainer Video",
 }: {
   slug: string;
   name: string;
   tagline: string;
   verticalName: string;
   imageSrc: string;
-  /** Default generated explainer (45 plugins only); null for templates. */
+  /** Default generated explainer (45 plugins + 45 templates); null otherwise. */
   videoSrc: string | null;
   captionsSrc: string | null;
   transcriptSrc: string | null;
   /** Admin-uploaded featured video; overrides the default explainer. */
   uploadedVideoSrc?: string;
   uploadedPosterSrc?: string;
+  /** Poster for the default explainer; defaults to the featured image. */
+  posterSrc?: string;
+  explainerLabel?: string;
 }) {
   // Demo/static admin saves in this browser (mkt-admin-demo-v2); an uploaded
   // featured video there overrides the default explainer on this page.
@@ -51,12 +56,16 @@ export default function PluginVideo({
       /* keep the server-rendered video */
     }
   }, [slug]);
-  const overrideVideo = demoVideo || uploadedVideoSrc;
+  const rawOverride = demoVideo || uploadedVideoSrc;
+  // A saved featuredVideo that is just the default explainer path (seeded
+  // for the 45 templates) is not an admin upload: keep captions/transcript.
+  const overrideVideo = rawOverride && rawOverride !== videoSrc ? rawOverride : "";
   const effectiveVideo = overrideVideo || videoSrc;
   const isUploaded = !!overrideVideo;
   const posterSrc =
-    demoPoster ||
-    uploadedPosterSrc ||
+    (demoPoster && demoPoster !== defaultPosterSrc ? demoPoster : "") ||
+    (uploadedPosterSrc && uploadedPosterSrc !== defaultPosterSrc ? uploadedPosterSrc : "") ||
+    defaultPosterSrc ||
     imageSrc;
   const [open, setOpen] = useState(false);
   const [fullscreen, setFullscreen] = useState(false);
@@ -210,7 +219,7 @@ export default function PluginVideo({
         >
           <div className="modal-box" ref={boxRef}>
             <div className="dl-head">
-              <div className="eyebrow">{isUploaded ? "Featured Video" : "Plugin Explainer Video"} · {verticalName}</div>
+              <div className="eyebrow">{isUploaded ? "Featured Video" : explainerLabel} · {verticalName}</div>
               <h2 id="pluginVideoTitle">{name}</h2>
               <p id="pluginVideoDescription">{tagline}</p>
               <div className="modal-actions">

@@ -5,7 +5,7 @@ import { getCatalog } from "@/lib/catalog";
 import { shopOgImage } from "@/lib/og";
 
 const description =
-  "Browse all 45 premium TownHall plugins by vertical, price and rating.";
+  "Browse all 90 premium TownHall templates and plugins — 45 templates and 45 plugins — by vertical, price and rating.";
 
 export async function generateMetadata({
   searchParams,

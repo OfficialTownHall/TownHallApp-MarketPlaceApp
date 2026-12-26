@@ -30,20 +30,25 @@ function check(name: string, fn: () => void) {
 }
 
 async function main() {
-  // Catalog shape: the exact 45 plugins across 9 verticals. The 27
-  // vector-image templates were removed; template capability remains
-  // for seller/admin-added products (covered by the DB fixture below).
-  check("catalog is 45 plugins across 9 verticals, no templates", () => {
-    assert.equal(products.length, 45);
-    assert.equal(products.filter((p: any) => p.type === "Template").length, 0);
+  // Catalog shape: 90 products = 45 built templates + 45 plugins,
+  // 5 templates + 5 plugins in each of the 9 verticals.
+  check("catalog is 45 templates + 45 plugins across 9 verticals", () => {
+    assert.equal(products.length, 90);
+    assert.equal(products.filter((p: any) => p.type === "Template").length, 45);
     assert.equal(products.filter((p: any) => p.type === "Plugin").length, 45);
     assert.equal(new Set(products.map((p: any) => p.vertical)).size, 9);
-    for (const vertical of new Set(products.map((p: any) => p.vertical)))
+    for (const vertical of new Set(products.map((p: any) => p.vertical))) {
       assert.equal(
-        products.filter((p: any) => p.vertical === vertical).length,
+        products.filter((p: any) => p.vertical === vertical && p.type === "Template").length,
+        5,
+        `${vertical} has 5 templates`,
+      );
+      assert.equal(
+        products.filter((p: any) => p.vertical === vertical && p.type === "Plugin").length,
         5,
         `${vertical} has 5 plugins`,
       );
+    }
   });
 
   check("API key formats (template/plugin, live/test)", () => {
@@ -97,6 +102,27 @@ async function main() {
     assert.ok(text.includes("donor-crm-recurring-giving/product.json"));
     assert.ok(text.includes('"kind": "plugin"'));
     assert.ok(text.includes('"version": "1.2.3"'));
+    assert.ok(!/TH-(TPL|PLG)-/.test(text), "package must not contain an API key");
+    assert.ok(!text.includes("API-KEY.txt"));
+  });
+
+  check("template package ZIP: bundled 18-file package, kind template, no API key", () => {
+    const { filename, body } = productPackageZip({
+      slug: "cooperative-commons",
+      title: "Cooperative Commons",
+      type: "TEMPLATE",
+      version: "1.0.0",
+      description: "Template",
+      included: [],
+      author: { name: "TownHall" },
+      category: { name: "Cooperatives" },
+      license: "Single site",
+    });
+    assert.equal(filename, "cooperative-commons-1.0.0.zip");
+    const text = body.toString("latin1");
+    assert.ok(text.includes("cooperative-commons/product.json"));
+    assert.ok(text.includes("cooperative-commons/template.json"));
+    assert.ok(text.includes("cooperative-commons/index.html"));
     assert.ok(!/TH-(TPL|PLG)-/.test(text), "package must not contain an API key");
     assert.ok(!text.includes("API-KEY.txt"));
   });
@@ -155,14 +181,15 @@ async function main() {
 
     await prisma.product.deleteMany({ where: { slug: "test-template-fixture" } });
     const catalog = await (await import("../lib/catalog")).getCatalog();
-    check("DB catalog sync: 45 published plugins from MySQL", () => {
+    check("DB catalog sync: 90 published products from MySQL", () => {
       assert.equal(catalog.source, "mysql");
-      assert.equal(catalog.products.length, 45);
-      assert.ok(catalog.products.every((p: any) => p.type === "Plugin"));
+      assert.equal(catalog.products.length, 90);
+      assert.equal(catalog.products.filter((p: any) => p.type === "Template").length, 45);
+      assert.equal(catalog.products.filter((p: any) => p.type === "Plugin").length, 45);
     });
 
     // Template capability fixture: a temporary admin-added template so
-    // template licensing stays covered without a catalog template.
+    // template licensing stays covered for admin-added templates too.
     const fixtureCategory = await prisma.category.findFirst({
       where: { slug: "non-profits" },
     });

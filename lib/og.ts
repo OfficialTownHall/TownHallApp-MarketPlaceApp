@@ -15,11 +15,11 @@ export function ogImage(slug: string, alt: string) {
 // static/demo-match index OG image so Facebook/X fetch the new artwork.
 export const homeOgImage = ogImage(
   "featured-home-x-share-20261225c",
-  "TownHall Marketplace — Premium Plugins",
+  "TownHall Marketplace — Premium Templates & Plugins",
 );
 export const shopOgImage = (vertical?: string) =>
   vertical
-    ? ogImage(`shop-${vertical}`, `TownHall Marketplace — ${vertical} plugins`)
-    : ogImage("shop", "Shop TownHall Marketplace premium plugins");
+    ? ogImage(`shop-${vertical}`, `TownHall Marketplace — ${vertical} templates and plugins`)
+    : ogImage("shop", "Shop TownHall Marketplace premium templates and plugins");
 export const productOgImage = (slug: string, name: string) =>
   ogImage(`product-${slug}`, `${name} — TownHall Marketplace`);
