@@ -14,8 +14,8 @@ const faqsFor=(p:any)=>tplFor(p)?tplFor(p).faqs.map((f:any)=>({question:f.q,answ
 const aboutFor=(p:any)=>tplFor(p)?.about||`${p.tagline} Built specifically for ${p.vertical_name.toLowerCase()} running TownHall.`;
 const installFor=(p:any)=>tplFor(p)?.installation||`1. Copy the API key shown on screen at checkout (or copy it again from Marketplace → My Downloads).\n2. Download the ${p.name} package ZIP on its own from My Downloads.\n3. In the TownHall installed on your own domain, open Admin → ${p.type==="Template"?"TEMPLATES":"PLUGINS"} and choose Upload.\n4. Upload the package ZIP, paste in your API key, and choose Activate. TownHall verifies the key with the Marketplace before turning it on.`;
 const docsFor=(p:any)=>tplFor(p)?.documentation||`Configure ${p.name} from your TownHall admin panel after activation. Keep a backup before upgrading.`;
-const featuredVideoFor=(p:any)=>p.featuredVideo||(tplFor(p)?`/assets/videos/templates/${p.slug}.mp4`:null);
-const featuredPosterFor=(p:any)=>p.featuredVideoPoster||(tplFor(p)?`/assets/videos/templates/${p.slug}.jpg`:null);
+const featuredVideoFor=(p:any)=>p.featuredVideo||`/assets/videos/${p.type==="Template"?"templates":"plugins"}/${p.slug}.mp4`;
+const featuredPosterFor=(p:any)=>p.featuredVideoPoster||`/assets/videos/${p.type==="Template"?"templates":"plugins"}/${p.slug}.jpg`;
 async function main(){
  const cats=new Map<string,any>(); const authors=new Map<string,any>();
  for(const p of products as any[]){
@@ -48,7 +48,7 @@ async function main(){
  await db.product.updateMany({where:{slug:{notIn:(products as any[]).map(p=>p.slug)}},data:{status:"ARCHIVED"}});
  const settings:Record<string,any>={
   cart:{discountCode:"TOWNHALL10",discountPercent:10,allowGuestCheckout:true,moneyBackDays:30},
-  listing:{productsPerPage:12,topPicksCount:6,relatedCount:3,reviewsPerProduct:8,requireReviewApproval:true},
+  listing:{productsPerPage:12,topPicksCount:3,relatedCount:3,reviewsPerProduct:8,requireReviewApproval:true},
   stripe:{enabled:false,mode:"test",sandboxEnabled:false,testMode:false,publishableKey:""},
   tax:{enabled:false,defaultRatePercent:0,pricesIncludeTax:false},
   seller:{revenueSharePercent:70,payoutSchedule:"Monthly"}};

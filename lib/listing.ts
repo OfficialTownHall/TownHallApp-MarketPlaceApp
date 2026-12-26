@@ -2,7 +2,7 @@
 // the public settings API, and the storefront Top Picks section.
 export const DEFAULT_LISTING_SETTINGS = {
   productsPerPage: 12,
-  topPicksCount: 6,
+  topPicksCount: 3,
   relatedCount: 3,
   reviewsPerProduct: 8,
   requireReviewApproval: true,

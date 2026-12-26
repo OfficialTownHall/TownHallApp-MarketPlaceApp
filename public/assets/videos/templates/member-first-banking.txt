@@ -4,7 +4,7 @@ Member First Banking — explainer transcript
 
 Meet Member First Banking. Banking where members come first, and vote. A premium TownHall template for credit unions, priced at 269 dollars with a single-site license.
 
-The design uses a banking trust layout with a split hero and dark navigation.
+The Copper Square design uses left-rail navigation with a centered-stack hero, its own palette and photography.
 
 Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
 

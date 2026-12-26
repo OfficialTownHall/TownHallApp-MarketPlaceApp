@@ -1,0 +1,15 @@
+Buyers: Purchase & Checkout
+
+Buyers: Purchase & Checkout. Shop by vertical, check out, copy your API key, and download the package ZIP on its own.
+
+Browse by vertical. Open the Marketplace and browse templates and plugins by your vertical: cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology, or trade associations.
+
+Open the product page. Choose View Details to watch the explainer video, see screenshots and what is included, read the requirements and reviews, and check the price before you buy. Template pages also have a Demo button.
+
+Add to Cart or Buy Now. Choose Add to Cart to keep shopping, or Buy Now to go straight to checkout. Review your cart and any discount code before you pay.
+
+Check out. Check out with the e-mail address for your Marketplace account. Guest checkout works too: register later with the same e-mail and your purchases appear in My Downloads.
+
+Copy your API key. At the end of checkout, your personal API key is shown on screen. Copy it and keep it safe. It is never inside the downloaded package ZIP, and there is no key file to lose.
+
+Download and install. Download the package ZIP on its own, upload it in your own TownHall admin under TEMPLATES or PLUGINS, paste in your copied API key, and choose Activate. My Downloads keeps both ready any time.

@@ -1,0 +1,15 @@
+Documentation FAQ: API Keys & Activation
+
+Documentation FAQ: API Keys & Activation. The questions buyers ask most: where the API key is, one key one site, guest checkout, updates, refunds, and TEST keys.
+
+Where is my API key?. Your API key is shown on screen to copy at checkout and again in My Downloads. It is never inside the downloaded package ZIP, and there is no API-KEY.txt to lose.
+
+One key, one product, one site. Each key activates the one template or plugin it was issued for, on one TownHall site. A template key cannot activate a plugin, and vice versa.
+
+Guest checkout. Checked out as a guest? Register with the same e-mail address you used at checkout and your purchases appear in My Downloads, ready to copy and re-download.
+
+Marketplace cannot be reached. TownHall only activates after the Marketplace verifies the purchase. If verification is unreachable, activation waits. Check internet access, wait a few minutes, and choose Activate again.
+
+TEST keys and updates. TEST keys come from Stripe Test or Sandbox purchases, with no real charge. For updates, re-download the newer ZIP from My Downloads, upload it, paste the same key, and Activate again.
+
+Refunds, disputes, and sellers. A refunded purchase key stops verifying, and a disputed license is suspended until the dispute closes. Sellers keep seventy percent of every sale, settled monthly from the payouts ledger.

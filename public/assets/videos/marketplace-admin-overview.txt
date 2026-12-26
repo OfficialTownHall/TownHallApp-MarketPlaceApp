@@ -1,0 +1,15 @@
+Marketplace Admin: Overview
+
+Marketplace Admin: Overview. A tour of the Marketplace admin panel: catalog, commerce, people, system, and Documentation.
+
+Sign in to Marketplace Admin. Marketplace Admin manages the central store at marketplace.townhall.software. Documentation in the admin sidebar opens the same guides and video tutorials as the public Docs page.
+
+Overview and reports. Overview shows catalog, orders, customers and revenue at a glance. Live revenue counts paid live orders only; test and demo orders are kept separate.
+
+Catalog. Templates and Plugins list every product, with Add, Edit, Admin Download, reviews, vertical categories and product licenses. The editor holds price, the seventy thirty split, media, package, status and FAQs.
+
+Commerce. Commerce holds orders, purchases and API keys, customers, coupons, seller payouts, cart settings, Stripe configuration and tax options. API keys stay masked, and revealing one is audited.
+
+People and permissions. People holds user management plus designers, developers and sellers, each with role, store name, active switch and permissions. Give each person only the permissions their job needs.
+
+System and security. System holds product listing settings, Security and API, audit logs, and general and seller settings. Secrets live only in server environment variables, never in admin forms, the database, or a ZIP.

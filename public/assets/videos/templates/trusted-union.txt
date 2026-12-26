@@ -4,7 +4,7 @@ Trusted Union — explainer transcript
 
 Meet Trusted Union. Trust earned in the boardroom, kept in the open. A premium TownHall template for credit unions, priced at 239 dollars with a single-site license.
 
-The design uses a boardroom classic layout with a center hero and underline navigation.
+The Indigo Terrace design uses centered-masthead navigation with a full-bleed hero, its own palette and photography.
 
 Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
 

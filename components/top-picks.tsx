@@ -4,11 +4,10 @@ import ProductCard from "@/components/product-card";
 import { products as catalogProducts, type Product } from "@/lib/products";
 import { clampTopPicksCount, DEFAULT_LISTING_SETTINGS } from "@/lib/listing";
 
-// Top Picks are distributed round-robin across the nine verticals so
-// every vertical is represented as the count grows: the default 6 spans
-// six different verticals, and a count of 27 gives at least 3 Top Picks
-// from each vertical. Within a vertical the original hand-picked product
-// stays first, then the next highest-rated products fill in.
+// The first 3 Top Picks are always the highest-rated templates
+// (rating, then review count, then sales, then name for stable ties).
+// The remaining picks are distributed round-robin across the nine
+// verticals so every vertical is represented as the count grows.
 const PREFERRED = [
   "donor-crm-recurring-giving",
   "patronage-dividend-calculator",
@@ -40,11 +39,22 @@ function topPicksPool(products: Product[]): Product[] {
     );
   }
   const verticalLists = [...byVertical.values()];
-  const pool: Product[] = [];
-  for (let round = 0; pool.length < products.length; round++) {
-    for (const list of verticalLists) if (list[round]) pool.push(list[round]);
+  const rest: Product[] = [];
+  for (let round = 0; rest.length < products.length; round++) {
+    for (const list of verticalLists) if (list[round]) rest.push(list[round]);
   }
-  return pool;
+  const topTemplates = products
+    .filter((p) => p.type === "Template")
+    .sort(
+      (a, b) =>
+        b.rating - a.rating ||
+        b.reviews - a.reviews ||
+        b.sales - a.sales ||
+        a.name.localeCompare(b.name)
+    )
+    .slice(0, 3);
+  const topSlugs = new Set(topTemplates.map((p) => p.slug));
+  return [...topTemplates, ...rest.filter((p) => !topSlugs.has(p.slug))];
 }
 
 export default function TopPicks({ products = catalogProducts }: { products?: Product[] }) {
@@ -76,7 +86,7 @@ export default function TopPicks({ products = catalogProducts }: { products?: Pr
       cancelled = true;
     };
   }, []);
-  const shown = topPicksPool(products).slice(0, count);
+  const shown = topPicksPool(products).slice(0, Math.min(count, 3));
   return (
     <section className="py-14">
       <div className="wrap">

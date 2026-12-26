@@ -4,7 +4,7 @@ Secure Members — explainer transcript
 
 Meet Secure Members. Secure accounts. Secure ballots. Secure members. A premium TownHall template for credit unions, priced at 299 dollars with a single-site license.
 
-The design uses a security console layout with a card hero and dark navigation.
+The Lagoon Frame design uses minimal-line navigation with a offset-overlap hero, its own palette and photography.
 
 Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
 

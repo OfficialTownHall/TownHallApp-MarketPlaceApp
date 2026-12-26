@@ -84,6 +84,40 @@ export const DOCUMENTATION_VIDEOS: DocumentationVideo[] = [
     "isNew": false
   },
   {
+    "slug": "marketplace-create-plugin",
+    "group": "Sellers, Designers & Developers",
+    "title": "How to Create a Plugin",
+    "blurb": "Plan a declarative plugin, write product.json and plugin.json, zip it with no API key inside, test activation with a TEST key, and submit it to sell.",
+    "durationSeconds": 101,
+    "transcript": [
+      "How to Create a Plugin. Build it, package it, test it, and sell it on the TownHall Marketplace.",
+      "Plan your plugin. Decide the one job your plugin does, the records it keeps, and the settings an admin can change. Plugins are declarative: fields, settings and sample records, not uploaded code.",
+      "Create the package folder. Make a folder named with your slug, for example my-plugin. Inside it put product.json, plugin.json, README.md, INSTALLATION.md, DOCUMENTATION.md and LICENSE.txt.",
+      "Write product.json. Set slug, kind to plugin, name, version 1.0.0, apiVersion 1.0, author, category and a short description. The slug must match your Marketplace product exactly.",
+      "Write plugin.json. Define purpose, recordLabel, fields with key, label, type and required, settings with defaults, and sampleData records so buyers see it working immediately.",
+      "Zip and test. Zip the folder as my-plugin-1.0.0.zip. Never put an API key inside. Upload it in TownHall admin under PLUGINS, paste a test API key, and choose Activate.",
+      "Submit and sell. Submit the package, screenshots, description, price and vertical for Marketplace review. You keep seventy percent of every sale, and buyers activate with their copied API key."
+],
+    "isNew": true
+  },
+  {
+    "slug": "marketplace-create-template",
+    "group": "Sellers, Designers & Developers",
+    "title": "How to Create a Template",
+    "blurb": "Design a modern six-page template, write product.json and template.json, zip it with no API key inside, test activation, and submit it to sell.",
+    "durationSeconds": 105,
+    "transcript": [
+      "How to Create a Template. Build it, package it, test it, and sell it on the TownHall Marketplace.",
+      "Design your template. Choose a distinct layout, palette and typography for your vertical. Keep the primary navigation: Home, TownHall, Blog, Meetings, Forums and Projects. Avoid pink; make every color scheme unique.",
+      "Build the six pages. Create index, townhall, blog, meetings, forums and projects pages, with assets for style, script and photos. Make it fully responsive, accessible, and dependency free.",
+      "Write product.json. In your slug folder, set slug, kind to template, name, version 1.0.0, apiVersion 1.0, author, category, description, entrypoint index.html, design and palette.",
+      "Write template.json. Declare palette, layout, typography, sections, settings and navigation so TownHall can apply your design to the public site while the admin panel stays blue.",
+      "Zip and test. Add README, INSTALLATION, DOCUMENTATION, FAQ and LICENSE files, then zip as my-template-1.0.0.zip. Never include an API key. Upload under TEMPLATES, paste a test key, and Activate.",
+      "Submit and sell. Submit screenshots, a demo, description, price and vertical for Marketplace review. You keep seventy percent of every sale, and only one template is active at a time."
+],
+    "isNew": true
+  },
+  {
     "slug": "marketplace-admin-download",
     "group": "Marketplace Admin",
     "title": "Admin Download: Template & Plugin Packages",
@@ -281,5 +315,73 @@ export const DOCUMENTATION_VIDEOS: DocumentationVideo[] = [
       "Check the record. Confirm the result in Commerce, then Orders, for the order status, and in Audit Logs for the refund or dispute event. Then tell the buyer what changed — their My Downloads entry reflects the new state."
     ],
     "isNew": true
-  }
+  },
+  {
+    "slug": "marketplace-buyers-purchase-checkout",
+    "group": "Buyers",
+    "title": "Buyers: Purchase & Checkout",
+    "blurb": "Shop by vertical, check out, copy your API key, and download the package ZIP on its own.",
+    "durationSeconds": 100,
+    "transcript": [
+      "Buyers: Purchase & Checkout. Shop by vertical, check out, copy your API key, and download the package ZIP on its own.",
+      "Browse by vertical. Open the Marketplace and browse templates and plugins by your vertical: cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology, or trade associations.",
+      "Open the product page. Choose View Details to watch the explainer video, see screenshots and what is included, read the requirements and reviews, and check the price before you buy. Template pages also have a Demo button.",
+      "Add to Cart or Buy Now. Choose Add to Cart to keep shopping, or Buy Now to go straight to checkout. Review your cart and any discount code before you pay.",
+      "Check out. Check out with the e-mail address for your Marketplace account. Guest checkout works too: register later with the same e-mail and your purchases appear in My Downloads.",
+      "Copy your API key. At the end of checkout, your personal API key is shown on screen. Copy it and keep it safe. It is never inside the downloaded package ZIP, and there is no key file to lose.",
+      "Download and install. Download the package ZIP on its own, upload it in your own TownHall admin under TEMPLATES or PLUGINS, paste in your copied API key, and choose Activate. My Downloads keeps both ready any time."
+    ],
+    "isNew": true
+  },
+  {
+    "slug": "marketplace-admin-overview",
+    "group": "Marketplace Admin",
+    "title": "Marketplace Admin: Overview",
+    "blurb": "A tour of the Marketplace admin panel: catalog, commerce, people, system, and Documentation.",
+    "durationSeconds": 106,
+    "transcript": [
+      "Marketplace Admin: Overview. A tour of the Marketplace admin panel: catalog, commerce, people, system, and Documentation.",
+      "Sign in to Marketplace Admin. Marketplace Admin manages the central store at marketplace.townhall.software. Documentation in the admin sidebar opens the same guides and video tutorials as the public Docs page.",
+      "Overview and reports. Overview shows catalog, orders, customers and revenue at a glance. Live revenue counts paid live orders only; test and demo orders are kept separate.",
+      "Catalog. Templates and Plugins list every product, with Add, Edit, Admin Download, reviews, vertical categories and product licenses. The editor holds price, the seventy thirty split, media, package, status and FAQs.",
+      "Commerce. Commerce holds orders, purchases and API keys, customers, coupons, seller payouts, cart settings, Stripe configuration and tax options. API keys stay masked, and revealing one is audited.",
+      "People and permissions. People holds user management plus designers, developers and sellers, each with role, store name, active switch and permissions. Give each person only the permissions their job needs.",
+      "System and security. System holds product listing settings, Security and API, audit logs, and general and seller settings. Secrets live only in server environment variables, never in admin forms, the database, or a ZIP."
+    ],
+    "isNew": true
+  },
+  {
+    "slug": "marketplace-product-explainer-videos",
+    "group": "Buyers",
+    "title": "Product Explainer Videos",
+    "blurb": "Every template and plugin page has an explainer video behind the play button on its featured image.",
+    "durationSeconds": 93,
+    "transcript": [
+      "Product Explainer Videos. Every template and plugin page has an explainer video behind the play button on its featured image.",
+      "Ninety product videos. Every one of the forty-five premium templates and forty-five premium plugins has its own explainer video on its product page, with captions and a readable transcript.",
+      "Press play on the featured image. Open any template or plugin and choose the play button on its featured image. The video opens in a TownHall style modal with Fullscreen beside Close.",
+      "Template videos show the design. Template explainer videos show the actual modern website design: its home page, TownHall page, unique architecture, and mobile layout, so you can see exactly what you are buying.",
+      "Plugin videos show the workflow. Plugin explainer videos walk through what the plugin does, its records and settings, and how it helps your members and administrators day to day.",
+      "Captions and transcripts. Turn captions on in the player, or read the transcript under the video instead of watching. Close the modal and the video pauses.",
+      "Watch before you buy. Use the Product Explainer Videos section of the Docs page to jump to any product, watch its video, then check screenshots, reviews, requirements and price before checkout."
+    ],
+    "isNew": true
+  },
+  {
+    "slug": "marketplace-documentation-faq",
+    "group": "Buyers",
+    "title": "Documentation FAQ: API Keys & Activation",
+    "blurb": "The questions buyers ask most: where the API key is, one key one site, guest checkout, updates, refunds, and TEST keys.",
+    "durationSeconds": 102,
+    "transcript": [
+      "Documentation FAQ: API Keys & Activation. The questions buyers ask most: where the API key is, one key one site, guest checkout, updates, refunds, and TEST keys.",
+      "Where is my API key?. Your API key is shown on screen to copy at checkout and again in My Downloads. It is never inside the downloaded package ZIP, and there is no API-KEY.txt to lose.",
+      "One key, one product, one site. Each key activates the one template or plugin it was issued for, on one TownHall site. A template key cannot activate a plugin, and vice versa.",
+      "Guest checkout. Checked out as a guest? Register with the same e-mail address you used at checkout and your purchases appear in My Downloads, ready to copy and re-download.",
+      "Marketplace cannot be reached. TownHall only activates after the Marketplace verifies the purchase. If verification is unreachable, activation waits. Check internet access, wait a few minutes, and choose Activate again.",
+      "TEST keys and updates. TEST keys come from Stripe Test or Sandbox purchases, with no real charge. For updates, re-download the newer ZIP from My Downloads, upload it, paste the same key, and Activate again.",
+      "Refunds, disputes, and sellers. A refunded purchase key stops verifying, and a disputed license is suspended until the dispute closes. Sellers keep seventy percent of every sale, settled monthly from the payouts ledger."
+    ],
+    "isNew": true
+  },
 ];

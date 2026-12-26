@@ -4,7 +4,7 @@ Giving Heart — explainer transcript
 
 Meet Giving Heart. Giving with heart, governed with care. A premium TownHall template for non-profits, priced at 169 dollars with a single-site license.
 
-The design uses a warm giving layout with a split hero and masthead navigation.
+The Juniper Console design uses outline-frame navigation with a arch-portrait hero, its own palette and photography.
 
 Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
 

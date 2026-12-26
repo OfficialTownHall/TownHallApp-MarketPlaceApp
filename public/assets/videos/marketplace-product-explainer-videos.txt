@@ -1,0 +1,15 @@
+Product Explainer Videos
+
+Product Explainer Videos. Every template and plugin page has an explainer video behind the play button on its featured image.
+
+Ninety product videos. Every one of the forty-five premium templates and forty-five premium plugins has its own explainer video on its product page, with captions and a readable transcript.
+
+Press play on the featured image. Open any template or plugin and choose the play button on its featured image. The video opens in a TownHall style modal with Fullscreen beside Close.
+
+Template videos show the design. Template explainer videos show the actual modern website design: its home page, TownHall page, unique architecture, and mobile layout, so you can see exactly what you are buying.
+
+Plugin videos show the workflow. Plugin explainer videos walk through what the plugin does, its records and settings, and how it helps your members and administrators day to day.
+
+Captions and transcripts. Turn captions on in the player, or read the transcript under the video instead of watching. Close the modal and the video pauses.
+
+Watch before you buy. Use the Product Explainer Videos section of the Docs page to jump to any product, watch its video, then check screenshots, reviews, requirements and price before checkout.

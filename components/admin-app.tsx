@@ -65,7 +65,7 @@ export default function AdminApp(){
     raw.reviews=[...pending.filter((r:Any)=>!ids.has(String(r.id))),...raw.reviews];}catch{}
   }
   recomputeRatings(raw);
-  raw.settings={...raw.settings,listing:{productsPerPage:12,topPicksCount:6,relatedCount:3,reviewsPerProduct:8,requireReviewApproval:true,...(raw.settings?.listing||{})}};
+  raw.settings={...raw.settings,listing:{productsPerPage:12,topPicksCount:3,relatedCount:3,reviewsPerProduct:8,requireReviewApproval:true,...(raw.settings?.listing||{})}};
   setData(raw);
  }
  useEffect(()=>{load();},[]);

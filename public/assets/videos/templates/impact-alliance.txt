@@ -4,7 +4,7 @@ Impact Alliance — explainer transcript
 
 Meet Impact Alliance. An alliance built on measurable impact. A premium TownHall template for non-profits, priced at 229 dollars with a single-site license.
 
-The design uses a alliance directory layout with a card hero and light navigation.
+The Amber Forum design uses split-bar navigation with a offset-overlap hero, its own palette and photography.
 
 Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
 

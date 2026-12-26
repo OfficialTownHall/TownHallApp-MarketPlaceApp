@@ -67,6 +67,8 @@ const AUDIENCES = [
     title: "Sellers, Designers & Developers",
     blurb: "Build with the Template & Plugin API, submit for review, and keep 70% of every sale.",
     links: [
+      ["How to create a plugin", "#create-plugin"],
+      ["How to create a template", "#create-template"],
       ["Template & Plugin API", "#template-plugin-api"],
       ["Seller submission & payouts", "#video-marketplace-seller-submission-payouts"],
       ["Sell on the Marketplace", "/seller"],
@@ -90,9 +92,11 @@ const CONTENTS = [
   ["Buyers", "#buyers"],
   ["Installers", "#installers"],
   ["Sellers & developers", "#sellers"],
+  ["How to create a plugin", "#create-plugin"],
+  ["How to create a template", "#create-template"],
   ["Template & Plugin API", "#template-plugin-api"],
   ["Marketplace Admin", "#marketplace-admin"],
-  ["Video library", "#video-library"],
+  ["Video Tutorials", "#video-tutorials"],
   ["Product explainer videos", "#product-explainer-videos"],
   ["FAQ", "#faq"],
 ] as const;
@@ -207,6 +211,26 @@ function VideoPlayer({ video, headingLevel = 3, id }: { video: DocumentationVide
         </div>
       </details>
     </article>
+  );
+}
+
+
+function SectionVideos({ slugs }: { slugs: string[] }) {
+  const videos = slugs
+    .map((slug) => DOCUMENTATION_VIDEOS.find((video) => video.slug === slug))
+    .filter((video): video is DocumentationVideo => Boolean(video));
+  if (videos.length === 0) return null;
+  return (
+    <div className="mt-8">
+      <h3 className="text-xl font-extrabold text-slate-900">
+        {videos.length === 1 ? "Video tutorial for this section" : "Video tutorials for this section"}
+      </h3>
+      <div className="mt-4 grid gap-5 lg:grid-cols-2">
+        {videos.map((video) => (
+          <VideoPlayer key={video.slug} video={video} headingLevel={4} id={`section-player-${video.slug}`} />
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -333,9 +357,6 @@ export default function DocumentationMain() {
             <a className="btn amber" href="#featured-tutorials">
               Watch the install tutorials
             </a>
-            <a className="btn ghost" href="/account/downloads">
-              Go to My Downloads
-            </a>
             <a className="btn ghost" href="#template-plugin-api">
               Template &amp; Plugin API
             </a>
@@ -351,13 +372,37 @@ export default function DocumentationMain() {
 
       <section className="bg-[#f4f8fc] py-10">
         <div className="wrap">
+          <div className="grid items-start gap-6 lg:grid-cols-[290px_minmax(0,1fr)]">
+          <aside aria-label="Documentation navigation" className="min-w-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto lg:pr-1">
+          {/* Contents + search (left rail) */}
+          <div id="documentation-contents" className="scroll-mt-24 rounded-3xl border border-[#bcd6ec] bg-white p-4 shadow-md sm:p-5">
+            <div className="flex flex-col gap-4">
+              <DocumentationSearch />
+              <nav aria-label="Contents" className="min-w-0">
+                <p className="text-sm font-extrabold text-[#0d1b2e]">Contents</p>
+                <ul className="mt-2 grid grid-cols-2 gap-1.5 lg:grid-cols-1">
+                  {CONTENTS.map(([label, href]) => (
+                    <li key={href}>
+                      <a
+                        href={href}
+                        className="block w-full rounded-xl bg-[#eef6fd] px-3 py-2 text-left text-sm font-bold text-[#155282] hover:bg-[#d9ecfa] focus:outline-none focus:ring-4 focus:ring-[#2e7cc0]/25"
+                      >
+                        {label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            </div>
+          </div>
+
           {/* Audience paths */}
-          <nav aria-label="Documentation by audience">
-            <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          <nav aria-label="Documentation by audience" className="mt-4">
+            <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
               {AUDIENCES.map((audience) => (
                 <li
                   key={audience.id}
-                  className="flex flex-col rounded-3xl border border-slate-200 bg-white p-6 shadow-sm"
+                  className="flex flex-col rounded-3xl border border-slate-200 bg-white p-4 shadow-sm"
                 >
                   <h2 className="text-lg font-extrabold text-slate-900">{audience.title}</h2>
                   <p className="mt-2 flex-1 leading-relaxed text-slate-600">{audience.blurb}</p>
@@ -378,29 +423,9 @@ export default function DocumentationMain() {
             </ul>
           </nav>
 
-          {/* Sticky contents + search */}
-          <div id="documentation-contents" className="sticky top-[76px] z-40 mt-6 scroll-mt-24 rounded-3xl border border-[#bcd6ec] bg-white/95 p-4 shadow-md backdrop-blur sm:top-[86px] sm:p-5">
-            <div className="flex flex-col gap-4 lg:flex-row lg:items-start">
-              <DocumentationSearch />
-              <nav aria-label="Contents" className="min-w-0 lg:max-w-xl">
-                <p className="text-sm font-extrabold text-[#0d1b2e]">Contents</p>
-                <ul className="mt-2 flex gap-1.5 overflow-x-auto pb-1 lg:flex-wrap lg:overflow-visible lg:pb-0">
-                  {CONTENTS.map(([label, href]) => (
-                    <li key={href}>
-                      <a
-                        href={href}
-                        className="inline-block whitespace-nowrap rounded-full bg-[#eef6fd] px-3 py-1.5 text-sm font-bold text-[#155282] hover:bg-[#d9ecfa] focus:outline-none focus:ring-4 focus:ring-[#2e7cc0]/25"
-                      >
-                        {label}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </nav>
-            </div>
-          </div>
+          </aside>
 
-          <div className="mt-6 space-y-6">
+          <div className="min-w-0 space-y-6">
             {/* How Marketplace Works (preserved) */}
             <SectionShell
               id="how-marketplace-works"
@@ -428,6 +453,8 @@ export default function DocumentationMain() {
                   Watch: How It Works
                 </a>
               </div>
+            
+              <SectionVideos slugs={["marketplace-how-it-works"]} />
             </SectionShell>
 
             {/* Featured tutorials: install theme/template, install plugin, API */}
@@ -501,6 +528,8 @@ export default function DocumentationMain() {
                   </p>
                 </div>
               </div>
+            
+              <SectionVideos slugs={["marketplace-buyers-purchase-checkout", "marketplace-my-downloads"]} />
             </SectionShell>
 
             {/* Installers */}
@@ -562,6 +591,8 @@ export default function DocumentationMain() {
                   </a>
                 </p>
               </div>
+            
+              <SectionVideos slugs={["marketplace-troubleshooting-activation", "marketplace-updates-deactivate-delete"]} />
             </SectionShell>
 
             {/* Sellers */}
@@ -593,6 +624,58 @@ export default function DocumentationMain() {
                   Build with the API
                 </a>
               </div>
+            
+              <SectionVideos slugs={["marketplace-seller-submission-payouts"]} />
+            </SectionShell>
+
+            {/* How to create a plugin */}
+            <SectionShell
+              id="create-plugin"
+              eyebrow="For Designers & Developers"
+              title="How to create a plugin"
+              search="create plugin build plugin.json fields settings sampleData declarative package submit sell"
+              intro="A TownHall plugin is a declarative package: you describe its records, fields, settings and sample data in JSON, and TownHall renders the admin settings/records screens and the member-facing page, which inherits the active theme. Package code is never extracted or executed."
+            >
+              <StepFlow
+                steps={[
+                  "Plan it: decide the one job the plugin does, the records it keeps, the fields on each record, and the settings an admin can change.",
+                  "Create the package folder named with your slug, containing product.json, plugin.json, README.md, INSTALLATION.md, DOCUMENTATION.md and LICENSE.txt.",
+                  "Write product.json: slug (matching your Marketplace product exactly), kind \"plugin\", name, version 1.0.0, apiVersion \"1.0\", author, category and a short description.",
+                  "Write plugin.json: purpose, recordLabel, fields (key, label, type, required, options), settings with defaults, and sampleData records so buyers see it working immediately.",
+                  "Zip as my-plugin-1.0.0.zip — never put an API key inside (no API-KEY.txt). Test with a Stripe Test / Sandbox TEST key: upload under PLUGINS → Upload Plugin in TownHall admin, paste the key, Activate, then check View Settings, Deactivate and Delete.",
+                  "Submit package, screenshots, description, price and vertical for review. You keep 70% of every sale; buyers copy their API key, download the ZIP alone, upload it in their own TownHall admin, paste the key and Activate.",
+                ]}
+              />
+              <p className="mt-6">
+                <a className="btn" href="#video-marketplace-create-plugin">Watch: How to Create a Plugin</a>
+              </p>
+            
+              <SectionVideos slugs={["marketplace-create-plugin"]} />
+            </SectionShell>
+
+            {/* How to create a template */}
+            <SectionShell
+              id="create-template"
+              eyebrow="For Designers & Developers"
+              title="How to create a template"
+              search="create template design six pages template.json palette layout typography package submit sell"
+              intro="A TownHall template is a complete modern front-end design for a vertical: its palette, layout, typography and content settings apply to the public site when activated. The admin panel always keeps its original blue, and only one template can be Active at a time."
+            >
+              <StepFlow
+                steps={[
+                  "Design it: a distinct architecture, layout, palette and typography — no shared color schemes, no pink. Keep the primary navigation exactly: Home, TownHall, Blog, Meetings, Forums, Projects.",
+                  "Build the six pages — index.html, townhall.html, blog.html, meetings.html, forums.html, projects.html — plus assets/ for CSS, JavaScript and photos you have rights to sell. Fully responsive and accessible.",
+                  "Write product.json in your slug folder: slug, kind \"template\", name, version, apiVersion \"1.0\", author, category, description, entrypoint \"index.html\", design and palette.",
+                  "Write template.json declaring palette, layout, typography, sections, settings and nav, so buyers can adjust it under View Settings.",
+                  "Add README, INSTALLATION, DOCUMENTATION, FAQ and LICENSE files; zip as my-template-1.0.0.zip with no API key inside. Test with a TEST key under TEMPLATES → Upload Template, Activate, and check every page on desktop and phone.",
+                  "Submit screenshots, a demo, description, price and vertical for review. You keep 70% of every sale; buyers copy their API key, download the ZIP alone, upload it in their own TownHall admin, paste the key and Activate.",
+                ]}
+              />
+              <p className="mt-6">
+                <a className="btn" href="#video-marketplace-create-template">Watch: How to Create a Template</a>
+              </p>
+            
+              <SectionVideos slugs={["marketplace-create-template"]} />
             </SectionShell>
 
             {/* Template & Plugin API (preserved, prominent) */}
@@ -684,6 +767,8 @@ export default function DocumentationMain() {
                 <a className="btn" href="/assets/samples/sample-template.zip">Download sample template package</a>
                 <a className="btn ghost" href="/assets/samples/sample-plugin.zip">Download sample plugin package</a>
               </div>
+            
+              <SectionVideos slugs={["marketplace-build-template-plugin-api"]} />
             </SectionShell>
 
             {/* Marketplace Admin map */}
@@ -745,15 +830,17 @@ export default function DocumentationMain() {
                   </article>
                 ))}
               </div>
+            
+              <SectionVideos slugs={["marketplace-admin-overview"]} />
             </SectionShell>
 
             {/* Video library, grouped by audience */}
             <SectionShell
-              id="video-library"
-              eyebrow="Video Library"
-              title={`All ${DOCUMENTATION_VIDEOS.length} tutorial videos, by audience`}
-              search="video library tutorials watch captions transcripts buyers installers sellers admin"
-              intro="Every tutorial in one place, grouped by who it is for. All videos have English captions and a readable transcript. The three featured tutorials also appear at the top of this page."
+              id="video-tutorials"
+              eyebrow="Video Tutorials"
+              title={`All ${DOCUMENTATION_VIDEOS.length} video tutorials, by audience`}
+              search="video tutorials library watch captions transcripts buyers installers sellers admin every section"
+              intro="Every video tutorial in one place, grouped by who it is for — including a tutorial for every section of this page, also embedded in its own section above. All videos have English captions and a readable transcript."
             >
               {VIDEO_GROUPS.map((group) => {
                 const videos = DOCUMENTATION_VIDEOS.filter((video) => video.group === group);
@@ -847,6 +934,8 @@ export default function DocumentationMain() {
                   ))}
                 </ul>
               </details>
+            
+              <SectionVideos slugs={["marketplace-product-explainer-videos"]} />
             </SectionShell>
 
             {/* FAQ */}
@@ -867,9 +956,6 @@ export default function DocumentationMain() {
                 ))}
               </div>
               <div className="mt-6 flex flex-wrap gap-3">
-                <a className="btn" href="/account/downloads">
-                  Go to My Downloads
-                </a>
                 <a className="btn ghost" href="/shop">
                   Browse the Marketplace
                 </a>
@@ -877,7 +963,10 @@ export default function DocumentationMain() {
                   Troubleshooting activation
                 </a>
               </div>
+            
+              <SectionVideos slugs={["marketplace-documentation-faq"]} />
             </SectionShell>
+          </div>
           </div>
         </div>
       </section>

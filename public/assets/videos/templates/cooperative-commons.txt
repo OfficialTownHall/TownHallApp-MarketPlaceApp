@@ -4,7 +4,7 @@ Cooperative Commons — explainer transcript
 
 Meet Cooperative Commons. The commons, governed in the open. A premium TownHall template for cooperatives, priced at 189 dollars with a single-site license.
 
-The design uses a editorial split layout with a split hero and dark navigation.
+The Aurora Commons design uses glass-pill navigation with a split-left hero, its own palette and photography.
 
 Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
 
