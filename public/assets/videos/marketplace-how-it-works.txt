@@ -9,3 +9,5 @@ When you purchase, your personal API key is shown on screen for you to copy, and
 Your purchases are listed under My Downloads in the Marketplace, where you can copy each API key again and re-download its package ZIP whenever you need it.
 
 Designers and developers can also sell in the Marketplace and keep seventy percent of every sale. Buy once, upload the package in your own TownHall admin panel, paste in your copied key, and choose Activate to turn it on.
+
+[TownHall logo outro]

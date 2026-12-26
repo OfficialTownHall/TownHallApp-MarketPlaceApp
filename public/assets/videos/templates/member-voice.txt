@@ -1,0 +1,17 @@
+Member Voice — explainer transcript
+
+[TownHall logo intro]
+
+Meet Member Voice. Every member. One clear voice. A premium TownHall template for cooperatives, priced at 159 dollars with a single-site license.
+
+The design uses a magazine masthead layout with a center hero and masthead navigation.
+
+Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
+
+Petitions, voting, meetings, and forums give your member-owners a clear say, fully responsive, with a hamburger menu on phones.
+
+Winning motions become projects with sprints and public progress, alongside member spotlights and working search and filters.
+
+To install: buy Member Voice for 159 dollars, copy the API key shown on screen, upload the package ZIP in your own TownHall admin, paste the key, and click Activate.
+
+[TownHall logo outro]

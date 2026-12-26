@@ -2,6 +2,8 @@ import { db, hasDatabase } from "@/lib/db";
 import {
   productDetails,
   products as catalogProducts,
+  ratingSummary,
+  starsFor,
   type Product,
   type ProductDetails,
 } from "@/lib/products";
@@ -27,13 +29,17 @@ function updatedLabel(date: Date): string {
 
 function mapDbProduct(row: Any): Product {
   const included = Array.isArray(row.included) ? row.included.map(String) : [];
+  // Rating/count are recomputed from APPROVED reviews, so moderation
+  // (approve/reject/delete) is reflected even if stored columns lag.
+  const approved = (row.reviews || []).filter((r: Any) => r.status === "APPROVED");
+  const summary = ratingSummary(approved.map((r: Any) => ({ rating: Number(r.rating) })));
   return {
     slug: row.slug,
     name: row.title,
     type: row.type === "TEMPLATE" ? "Template" : "Plugin",
     price: row.priceCents / 100,
-    rating: Number(row.rating),
-    reviews: row.reviewCount,
+    rating: summary.rating,
+    reviews: summary.count,
     tagline: row.description,
     features: included,
     vertical: row.category.slug,
@@ -48,10 +54,7 @@ function mapDbProduct(row: Any): Product {
     img: String(row.featuredImage || "").replace(/^\//, ""),
     featuredVideo: row.featuredVideo || "",
     featuredVideoPoster: row.featuredVideoPoster || "",
-    sampleReviews:
-      Array.isArray(row.reviews) &&
-      row.reviews.some((r: Any) => r.status === "APPROVED") &&
-      row.reviews.filter((r: Any) => r.status === "APPROVED").every((r: Any) => r.isSample),
+    sampleReviews: approved.length > 0 && approved.every((r: Any) => r.isSample),
   };
 }
 
@@ -80,15 +83,15 @@ function detailsFor(row: Any, product: Product): ProductDetails {
             .join("")
             .toUpperCase(),
           rating: Number(r.rating),
-          stars: "★★★★★",
+          stars: starsFor(Number(r.rating)),
           text: r.body,
           meta: r.isSample
             ? `Temporary sample review · ${r.createdAt ? new Date(r.createdAt).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : ""} · not a customer review`
-            : "Verified purchase",
+            : `Customer review · ${r.createdAt ? new Date(r.createdAt).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : ""}`,
           sample: !!r.isSample,
           temporary: !!r.isSample,
         }))
-      : fallback?.reviews || [],
+      : [],
     related: fallback?.related || [],
   };
 }

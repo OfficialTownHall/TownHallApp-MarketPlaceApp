@@ -1,0 +1,11 @@
+Admin: Licenses, Security & Audit Logs — TownHall Marketplace tutorial
+
+Product licenses. Catalog, then Product Licenses, holds the defaults: single-site license, one year of updates included, and an activation limit of one site per API key.
+
+Purchases and API keys. Commerce, then Purchases and API Keys, lists every purchase with its key masked. Keys are stored only as a hash plus an encrypted copy — never in plain text, and never inside a package ZIP.
+
+Reveal, revoke, restore. Reveal shows a key to a signed-in admin and writes an audit-log entry. Revoking stops the key verifying in TownHall; restoring re-enables it. Buyers copy their own key from My Downloads.
+
+Security and API. System, then Security and API, documents the verification endpoint TownHall calls on Activate. It is rate limited, keys are never logged, and responses are never cached. Admin sign-in is rate limited and admin actions require a same-origin request.
+
+Audit logs. Audit Logs is the trail of license events — issue, reveal, revoke, restore, refund, dispute and activation — with the product and detail, and never the API key itself. Check it first when a buyer reports an activation problem.

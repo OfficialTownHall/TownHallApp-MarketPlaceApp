@@ -69,7 +69,7 @@ export default function DocumentationSearch() {
           </button>
         ) : null}
       </div>
-      <p aria-live="polite" className="mt-1.5 hidden text-sm font-semibold text-slate-600 sm:block">
+      <p aria-live="polite" className="mt-1.5 text-sm font-semibold text-slate-600">
         {visible === null
           ? `${total} sections — start typing to filter this page.`
           : visible === 0

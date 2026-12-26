@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.200
+Admin: Licenses, Security & Audit Logs. A TownHall Marketplace tutorial.
+
+00:00:07.200 --> 00:00:19.464
+Product licenses. Catalog, then Product Licenses, holds the defaults: single-site license, one year of updates included, and an activation limit of one site per API key.
+
+00:00:19.464 --> 00:00:34.386
+Purchases and API keys. Commerce, then Purchases and API Keys, lists every purchase with its key masked. Keys are stored only as a hash plus an encrypted copy — never in plain text, and never inside a package ZIP.
+
+00:00:34.386 --> 00:00:47.950
+Reveal, revoke, restore. Reveal shows a key to a signed-in admin and writes an audit-log entry. Revoking stops the key verifying in TownHall; restoring re-enables it. Buyers copy their own key from My Downloads.
+
+00:00:47.950 --> 00:01:05.728
+Security and API. System, then Security and API, documents the verification endpoint TownHall calls on Activate. It is rate limited, keys are never logged, and responses are never cached. Admin sign-in is rate limited and admin actions require a same-origin request.
+
+00:01:05.728 --> 00:01:22.438
+Audit logs. Audit Logs is the trail of license events — issue, reveal, revoke, restore, refund, dispute and activation — with the product and detail, and never the API key itself. Check it first when a buyer reports an activation problem.
+
+00:01:22.438 --> 00:01:29.638
+TownHall — your members, your voice, your domain.

@@ -1,0 +1,17 @@
+Giving Heart — explainer transcript
+
+[TownHall logo intro]
+
+Meet Giving Heart. Giving with heart, governed with care. A premium TownHall template for non-profits, priced at 169 dollars with a single-site license.
+
+The design uses a warm giving layout with a split hero and masthead navigation.
+
+Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
+
+Petitions, voting, meetings, and forums give your members and supporters a clear say, fully responsive, with a hamburger menu on phones.
+
+Winning motions become projects with sprints and public progress, alongside member spotlights and working search and filters.
+
+To install: buy Giving Heart for 169 dollars, copy the API key shown on screen, upload the package ZIP in your own TownHall admin, paste the key, and click Activate.
+
+[TownHall logo outro]

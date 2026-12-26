@@ -1,0 +1,11 @@
+Admin: Refunds & Disputes — TownHall Marketplace tutorial
+
+Refunds start in Stripe. Issue the refund in Stripe. The signed webhook tells the Marketplace, the order is marked REFUNDED, and the purchase's API key stops verifying — a refunded key can no longer activate or re-activate.
+
+Disputes suspend licenses. When Stripe reports a dispute was created, the order's licenses are suspended while the dispute is open, so the key does not verify until the dispute is resolved.
+
+If you win the dispute. If the dispute closes in your favour and the order was not refunded, the licenses are restored automatically and the buyer's key verifies again on the same site.
+
+If you lose. A lost dispute follows the refund path: the order is treated as refunded and the API key stays invalid. The buyer would need a new purchase to activate again.
+
+Check the record. Confirm the result in Commerce, then Orders, for the order status, and in Audit Logs for the refund or dispute event. Then tell the buyer what changed — their My Downloads entry reflects the new state.

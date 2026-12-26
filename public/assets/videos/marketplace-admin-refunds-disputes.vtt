@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.200
+Admin: Refunds & Disputes. A TownHall Marketplace tutorial.
+
+00:00:07.200 --> 00:00:20.950
+Refunds start in Stripe. Issue the refund in Stripe. The signed webhook tells the Marketplace, the order is marked REFUNDED, and the purchase's API key stops verifying — a refunded key can no longer activate or re-activate.
+
+00:00:20.950 --> 00:00:33.074
+Disputes suspend licenses. When Stripe reports a dispute was created, the order's licenses are suspended while the dispute is open, so the key does not verify until the dispute is resolved.
+
+00:00:33.074 --> 00:00:43.596
+If you win the dispute. If the dispute closes in your favour and the order was not refunded, the licenses are restored automatically and the buyer's key verifies again on the same site.
+
+00:00:43.596 --> 00:00:54.257
+If you lose. A lost dispute follows the refund path: the order is treated as refunded and the API key stays invalid. The buyer would need a new purchase to activate again.
+
+00:00:54.257 --> 00:01:07.368
+Check the record. Confirm the result in Commerce, then Orders, for the order status, and in Audit Logs for the refund or dispute event. Then tell the buyer what changed — their My Downloads entry reflects the new state.
+
+00:01:07.368 --> 00:01:14.568
+TownHall — your members, your voice, your domain.

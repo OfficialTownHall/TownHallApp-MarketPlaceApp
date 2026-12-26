@@ -1,0 +1,15 @@
+Product Pulse — TownHall Template Video Transcript
+
+[ TownHall logo entrance ]
+
+Meet Product Pulse. Roadmap votes and release energy, front and center. A premium TownHall template designed for technology communities, on your own domain.
+
+Petitions and voting are front and center. Members propose, debate, and vote, with live totals and clear goals on every petition.
+
+A readable blog, meeting agendas with RSVPs, and moderated forums keep everyone informed and involved between votes.
+
+Projects show progress in public, member profiles build trust, and the whole design is responsive from phone to widescreen.
+
+Installing is simple. Buy Product Pulse in the TownHall Marketplace for 209 dollars, copy the API key shown on screen, download the package, then upload it in your own TownHall admin, paste the key, and activate.
+
+[ TownHall logo entrance ]

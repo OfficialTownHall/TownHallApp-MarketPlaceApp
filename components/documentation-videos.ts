@@ -28,7 +28,7 @@ export const DOCUMENTATION_VIDEOS: DocumentationVideo[] = [
     "group": "Buyers",
     "title": "Marketplace: How It Works",
     "blurb": "How purchasing works: your API key is shown on screen to copy, the package ZIP downloads on its own, and My Downloads keeps both ready.",
-    "durationSeconds": 69,
+    "durationSeconds": 76,
     "transcript": [
       "The TownHall Marketplace lives at marketplace.townhall.software. Your TownHall stays on your own domain, and the Marketplace is the central store for premium templates and plugins.",
       "Browse by your vertical, then choose Premium Templates or Premium Plugins. Open View Details to see screenshots, what is included, requirements, reviews, and the price before you buy.",
@@ -43,7 +43,7 @@ export const DOCUMENTATION_VIDEOS: DocumentationVideo[] = [
     "group": "Installers & TownHall Admins",
     "title": "Install a Marketplace Template",
     "blurb": "Purchase a template, copy the API key, download the package ZIP, then upload it in your TownHall admin under TEMPLATES, paste the key and Activate.",
-    "durationSeconds": 55,
+    "durationSeconds": 62,
     "transcript": [
       "Start at marketplace.townhall.software and purchase your template. At the end of checkout, copy the API key shown on screen, then download the template package ZIP on its own.",
       "Now sign in to the admin panel of the TownHall installed on your own domain. In the sidebar, open the Templates section and choose Upload Template.",
@@ -58,7 +58,7 @@ export const DOCUMENTATION_VIDEOS: DocumentationVideo[] = [
     "group": "Installers & TownHall Admins",
     "title": "Install a Marketplace Plugin",
     "blurb": "Purchase a plugin, copy the API key, download the package ZIP, then upload it in your TownHall admin under PLUGINS, paste the key and Activate.",
-    "durationSeconds": 56,
+    "durationSeconds": 63,
     "transcript": [
       "Start at marketplace.townhall.software and purchase your plugin. At the end of checkout, copy the API key shown on screen, then download the plugin package ZIP on its own.",
       "Now sign in to the admin panel of the TownHall installed on your own domain. In the sidebar, open the Plugins section and choose Upload Plugin.",
@@ -73,7 +73,7 @@ export const DOCUMENTATION_VIDEOS: DocumentationVideo[] = [
     "group": "Sellers, Designers & Developers",
     "title": "Build a Template or Plugin (Template & Plugin API)",
     "blurb": "Package layout, the product.json manifest, API-key verification, honest runtime limits, and sample packages to download.",
-    "durationSeconds": 80,
+    "durationSeconds": 88,
     "transcript": [
       "Build a TownHall template or plugin with the Template and Plugin API. Your package is a ZIP file with one product dot json manifest.",
       "The manifest names your slug, whether it is a template or a plugin, your version, and the API version. The slug must match your Marketplace product, because the buyer API key is issued for that exact product and kind.",
@@ -88,7 +88,7 @@ export const DOCUMENTATION_VIDEOS: DocumentationVideo[] = [
     "group": "Marketplace Admin",
     "title": "Admin Download: Template & Plugin Packages",
     "blurb": "Download any package ZIP from Marketplace Admin — no purchase, no order and no API key issued or included. Customers still buy through checkout for their key.",
-    "durationSeconds": 32,
+    "durationSeconds": 63,
     "transcript": [
       "Admin Download: Template & Plugin Packages. Download any package from Marketplace Admin — no purchase, no API key.",
       "Where it is. In Marketplace Admin, open Templates or Plugins. Every product row — and every product editor — has an Admin Download button.",
@@ -104,7 +104,7 @@ export const DOCUMENTATION_VIDEOS: DocumentationVideo[] = [
     "group": "Marketplace Admin",
     "title": "Stripe Test / Sandbox Mode",
     "blurb": "Test purchases end to end with the Stripe test card: TEST orders and TEST API keys, excluded from revenue, with secrets only in server environment variables.",
-    "durationSeconds": 32,
+    "durationSeconds": 71,
     "transcript": [
       "Stripe Test / Sandbox Mode. Test purchases end to end with no real order or charge.",
       "Turn it on. In Marketplace Admin, open Commerce, then Stripe Configuration. Enable Stripe Checkout and turn on Stripe Test / Sandbox mode.",
@@ -120,7 +120,7 @@ export const DOCUMENTATION_VIDEOS: DocumentationVideo[] = [
     "group": "Marketplace Admin",
     "title": "Upload a Featured Video",
     "blurb": "In a product editor, upload an MP4/WebM featured video (with optional poster) to replace the default explainer, preview it, replace it, or remove it to restore the default.",
-    "durationSeconds": 32,
+    "durationSeconds": 64,
     "transcript": [
       "Upload a Featured Video. Replace a product's default explainer video from the product editor.",
       "Open the editor. In Marketplace Admin, open Templates or Plugins and choose Edit. The Featured Video section sits under the featured image.",
@@ -136,7 +136,7 @@ export const DOCUMENTATION_VIDEOS: DocumentationVideo[] = [
     "group": "Marketplace Admin",
     "title": "Write a Review & Moderation",
     "blurb": "Plugin-page reviews are submitted for moderation and wait PENDING in the admin Reviews queue — nothing publishes instantly, and sample reviews stay labelled.",
-    "durationSeconds": 32,
+    "durationSeconds": 59,
     "transcript": [
       "Write a Review & Moderation. Customer reviews wait for approval — nothing publishes instantly.",
       "Write a Review. On a plugin page, choose Write a Review. Pick a star rating and add your name, role or organization, a title and your review.",

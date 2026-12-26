@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.200
+Admin: Categories & the Product Editor. A TownHall Marketplace tutorial.
+
+00:00:07.200 --> 00:00:20.996
+Vertical categories. Catalog, then Vertical Categories, shows each vertical — cooperatives, non-profits, credit unions and the rest — with how many products it holds. Every product belongs to one vertical.
+
+00:00:20.996 --> 00:00:36.290
+Add or edit a product. Choose Add Template or Add Plugin, or Edit on a product row. Set the title, slug, type and vertical category first; the slug must match the package manifest, because buyer API keys are issued for that exact product.
+
+00:00:36.290 --> 00:00:50.063
+Price and the split. Set price, list price and any discount percent. The editor shows the developer's seventy percent and the Marketplace's thirty percent as you type, plus version, upgrade version and last-updated date.
+
+00:00:50.063 --> 00:01:04.938
+Media and content. Add the featured image — eight hundred by five hundred pixels recommended — gallery images, an optional featured video, what's included, requirements, installation instructions, documentation and FAQs.
+
+00:01:04.938 --> 00:01:19.257
+Package and status. Set a Package Download URL for the real ZIP, or leave it blank and Admin Download generates a package from the editor. Keep status DRAFT while you work, then PUBLISHED to list it, or ARCHIVED to retire it.
+
+00:01:19.257 --> 00:01:26.457
+TownHall — your members, your voice, your domain.

@@ -1,0 +1,11 @@
+Admin: Settings & Tax Options — TownHall Marketplace tutorial
+
+General and seller settings. System, then General Settings, holds the Marketplace's general and seller settings. Change one thing at a time and save, so you know which change caused any difference you see on the storefront.
+
+Listing and cart settings. Product Listing Settings controls how products are listed, and Shopping Cart Settings holds cart behaviour including the coupon code and percent. After changing either, view the storefront as a buyer would.
+
+Tax options. Commerce, then Tax Options, holds the tax settings and the rate table: each rate has a name, a region, a percent and an enabled switch. Add a rate, save the table, and confirm the checkout total.
+
+Test after every change. Place a Stripe Test or Sandbox order after changing settings or tax. TEST orders and TEST API keys are labelled, excluded from revenue, and involve no real charge.
+
+Secrets stay on the host. Stripe secret keys, webhook secrets and other credentials live only in server environment variables — never in these forms, the database, the browser or a ZIP. The admin shows configured status only.

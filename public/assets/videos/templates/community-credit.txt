@@ -1,0 +1,17 @@
+Community Credit — explainer transcript
+
+[TownHall logo intro]
+
+Meet Community Credit. Credit that stays in the community. A premium TownHall template for credit unions, priced at 209 dollars with a single-site license.
+
+The design uses a neighborhood grid layout with a card hero and pill navigation.
+
+Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
+
+Petitions, voting, meetings, and forums give your members a clear say, fully responsive, with a hamburger menu on phones.
+
+Winning motions become projects with sprints and public progress, alongside member spotlights and working search and filters.
+
+To install: buy Community Credit for 209 dollars, copy the API key shown on screen, upload the package ZIP in your own TownHall admin, paste the key, and click Activate.
+
+[TownHall logo outro]

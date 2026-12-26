@@ -1,0 +1,17 @@
+Patronage Plus — explainer transcript
+
+[TownHall logo intro]
+
+Meet Patronage Plus. Patronage you can see, vote on, and track. A premium TownHall template for cooperatives, priced at 219 dollars with a single-site license.
+
+The design uses a dashboard grid layout with a card hero and light navigation.
+
+Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
+
+Petitions, voting, meetings, and forums give your member-owners a clear say, fully responsive, with a hamburger menu on phones.
+
+Winning motions become projects with sprints and public progress, alongside member spotlights and working search and filters.
+
+To install: buy Patronage Plus for 219 dollars, copy the API key shown on screen, upload the package ZIP in your own TownHall admin, paste the key, and click Activate.
+
+[TownHall logo outro]

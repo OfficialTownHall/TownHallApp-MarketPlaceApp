@@ -239,6 +239,14 @@ function SectionShell({
       </h2>
       {intro ? <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">{intro}</p> : null}
       {children}
+      <p className="mt-8 border-t border-slate-100 pt-4">
+        <a
+          href="#documentation-contents"
+          className="font-bold text-[#155282] underline-offset-2 hover:underline focus:outline-none focus:ring-4 focus:ring-[#2e7cc0]/25"
+        >
+          ↑ Back to contents &amp; search
+        </a>
+      </p>
     </section>
   );
 }
@@ -337,7 +345,6 @@ export default function DocumentationMain() {
       <Breadcrumbs
         items={[
           { label: "Marketplace", href: "/" },
-          { label: "My Downloads", href: "/account/downloads" },
           { label: "Documentation" },
         ]}
       />
@@ -372,7 +379,7 @@ export default function DocumentationMain() {
           </nav>
 
           {/* Sticky contents + search */}
-          <div className="sticky top-[76px] z-40 mt-6 rounded-3xl border border-[#bcd6ec] bg-white/95 p-4 shadow-md backdrop-blur sm:top-[86px] sm:p-5">
+          <div id="documentation-contents" className="sticky top-[76px] z-40 mt-6 scroll-mt-24 rounded-3xl border border-[#bcd6ec] bg-white/95 p-4 shadow-md backdrop-blur sm:top-[86px] sm:p-5">
             <div className="flex flex-col gap-4 lg:flex-row lg:items-start">
               <DocumentationSearch />
               <nav aria-label="Contents" className="min-w-0 lg:max-w-xl">

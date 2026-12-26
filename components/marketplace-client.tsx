@@ -175,9 +175,12 @@ if(grid){var q=document.getElementById("f-q"),fv=document.getElementById("f-vert
   var kindLabel=hasTpl&&hasPlg?"templates & plugins":hasTpl?"templates":"premium plugins";
   if(heading)heading.textContent=verticalName?verticalName+" "+kindLabel:"Shop "+kindLabel;
   if(eyebrow)eyebrow.textContent=verticalName?"Marketplace · "+verticalName:"Marketplace";
-  document.title=verticalName?verticalName+" | Shop | TownHall Marketplace":"Shop | TownHall Marketplace";
-  var ogTitle=document.querySelector('meta[property="og:title"]');
-  if(ogTitle)ogTitle.setAttribute("content",document.title);
+  var kind=ft.value==="Template"||ft.value==="Plugin"?ft.value:"";
+  var label=kind?kind+"s":"Templates & Plugins";
+  document.title=verticalName?verticalName+" "+label+" | TownHall Marketplace":kind?"Premium "+label+" | TownHall Marketplace":"Shop Premium Templates & Plugins | TownHall Marketplace";
+  var ogSlug="shop"+(fv.value?"-"+fv.value:"")+(kind?"-"+kind.toLowerCase()+"s":"");
+  var ogUrl="https://marketplace.townhall.software/assets/og/"+ogSlug+"-20261225d.jpg";
+  [["property","og:title",document.title],["name","twitter:title",document.title],["property","og:image",ogUrl],["name","twitter:image",ogUrl]].forEach(function(m){var el=document.querySelector('meta['+m[0]+'="'+m[1]+'"]');if(el)el.setAttribute("content",m[2])});
   cards.forEach(function(c){var ok=(!q.value||c.dataset.name.indexOf(q.value.toLowerCase())>-1)&&(!fv.value||c.dataset.vertical===fv.value)&&(!ft.value||c.dataset.type===ft.value);
    c.style.display=ok?"":"none";if(ok)shown++});
   cards.sort(function(a,b){var s=fs.value;

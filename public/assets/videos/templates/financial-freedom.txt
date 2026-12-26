@@ -1,0 +1,17 @@
+Financial Freedom — explainer transcript
+
+[TownHall logo intro]
+
+Meet Financial Freedom. Freedom starts with a say in your finances. A premium TownHall template for credit unions, priced at 279 dollars with a single-site license.
+
+The design uses a freedom dashboard layout with a full hero and light navigation.
+
+Six pages share one primary navigation: Home, TownHall, Blog, Meetings, Forums, and Projects.
+
+Petitions, voting, meetings, and forums give your members a clear say, fully responsive, with a hamburger menu on phones.
+
+Winning motions become projects with sprints and public progress, alongside member spotlights and working search and filters.
+
+To install: buy Financial Freedom for 279 dollars, copy the API key shown on screen, upload the package ZIP in your own TownHall admin, paste the key, and click Activate.
+
+[TownHall logo outro]

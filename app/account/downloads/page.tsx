@@ -1,18 +1,15 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/json-ld";
+import { PAGE_SEO, pageMetadata, webPageJsonLd } from "@/lib/seo";
 import Breadcrumbs from "@/components/breadcrumbs";
 import AccountDownloads from "@/components/account-panel";
 
-export const metadata: Metadata = {
-  title: "My Downloads | TownHall Marketplace",
-  description:
-    "Your Marketplace purchases: copy your API key, download the package ZIP, and install it in your TownHall admin.",
-  alternates: { canonical: "/account/downloads" },
-  robots: { index: false, follow: false },
-};
+export const metadata: Metadata = pageMetadata(PAGE_SEO.downloads);
 
 export default function MyDownloadsPage() {
   return (
     <main>
+      <JsonLd data={webPageJsonLd(PAGE_SEO.downloads)} />
       <section className="subhero">
         <div className="wrap">
           <p className="eyebrow">Marketplace Control Panel</p>

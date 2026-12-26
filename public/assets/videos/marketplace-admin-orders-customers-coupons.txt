@@ -1,0 +1,11 @@
+Admin: Orders, Customers & Coupons — TownHall Marketplace tutorial
+
+Orders. In Marketplace Admin, open Commerce, then Orders. Search by order, customer, e-mail or product, and filter by mode, payment status and product type. Results are paged ten at a time.
+
+Money stays separated. Live revenue counts paid and fulfilled LIVE orders only. TEST orders from Stripe sandbox and DEMO orders are totalled separately and never inflate revenue or sales counts.
+
+API keys stay masked. Orders never show a full API key. To reveal one, use Purchases and API Keys — revealing is admin-only and is written to the audit log.
+
+Customers. Customers lists your buyers so you can match a person to their orders and purchases before answering a support question about a key or a download.
+
+Coupons. Coupons sets one discount code and percent for the cart. Save it, then place a test order in Stripe Test or Sandbox mode to confirm the discount applies before announcing the code.

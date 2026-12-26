@@ -1,4 +1,4 @@
-import type { Product } from "@/lib/products";
+import { starsFor, type Product } from "@/lib/products";
 
 // Card markup matches the static marketplace product cards exactly.
 export default function ProductCard({
@@ -49,7 +49,7 @@ export default function ProductCard({
         <p className="mt-1 text-sm text-slate-500">by {p.author}</p>
         <div className="mt-2 flex items-center gap-2 text-sm">
           <span className="text-amber-500 tracking-tight" aria-label={`Rated ${p.rating} out of 5`}>
-            {p.rating >= 5 ? "★★★★★" : "★★★★⯨"}
+            {starsFor(p.rating)}
           </span>
           {p.sampleReviews ? (<>
           <span className="font-bold text-slate-800">{p.rating.toFixed(1)}</span>

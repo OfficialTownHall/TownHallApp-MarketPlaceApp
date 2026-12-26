@@ -10,3 +10,4 @@ TownHall then verifies the key with the Marketplace. A template key cannot activ
 
 Today, activation records the verified state and package code is never extracted or executed, so declare entrypoint and hooks for the future, but do not rely on them yet. Download the sample template and plugin packages from this page and test the full flow in sandbox mode.
 
+[TownHall logo outro]

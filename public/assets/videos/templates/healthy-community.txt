@@ -1,0 +1,17 @@
+Healthy Community — explainer transcript
+
+[TownHall logo intro]
+
+Meet Healthy Community, a premium TownHall template for healthcare: healthier communities, together.
+
+The cards design pairs its palette and typography with real photography, on desktop and phone.
+
+Navigation is exactly Home, TownHall, Blog, Meetings, Forums and Projects, nothing to hunt for.
+
+Petitions, voting, blog, meetings, forums, projects and member accounts are built in.
+
+It is fully responsive, with working tabs, accordions, search, filters and forms.
+
+Buy for 149 dollars, copy your API key from My Downloads, upload the ZIP in your own TownHall admin, paste the key and Activate.
+
+[TownHall logo outro]

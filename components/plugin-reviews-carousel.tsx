@@ -84,7 +84,7 @@ export default function PluginReviewsCarousel({
       className="plugin-review-shell"
       data-plugin-review-carousel
       aria-roledescription="carousel"
-      aria-label={`${productName} temporary sample reviews`}
+      aria-label={`${productName} reviews`}
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -124,7 +124,7 @@ export default function PluginReviewsCarousel({
                   <span>{review.role}</span>
                   {review.date && <span>{review.date}</span>}
                 </div>
-                <span className="sample-pill">Temporary sample</span>
+                {review.sample && <span className="sample-pill">Temporary sample</span>}
               </div>
               <p
                 className="plugin-review-stars"
@@ -143,18 +143,18 @@ export default function PluginReviewsCarousel({
         <button
           className="plugin-review-arrow"
           type="button"
-          aria-label="Previous sample reviews"
+          aria-label="Previous reviews"
           onClick={() => go(index - 1)}
         >
           ‹
         </button>
-        <div className="plugin-review-dots" aria-label="Choose sample review">
+        <div className="plugin-review-dots" aria-label="Choose review">
           {Array.from({ length: maxIndex + 1 }, (_, i) => (
             <button
               key={i}
               type="button"
               className={`plugin-review-dot${i === index ? " active" : ""}`}
-              aria-label={`Show sample review ${i + 1}`}
+              aria-label={`Show review ${i + 1}`}
               aria-current={i === index ? "true" : undefined}
               onClick={() => go(i)}
             />
@@ -163,7 +163,7 @@ export default function PluginReviewsCarousel({
         <button
           className="plugin-review-arrow"
           type="button"
-          aria-label="Next sample reviews"
+          aria-label="Next reviews"
           onClick={() => go(index + 1)}
         >
           ›

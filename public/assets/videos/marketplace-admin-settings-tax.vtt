@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.200
+Admin: Settings & Tax Options. A TownHall Marketplace tutorial.
+
+00:00:07.200 --> 00:00:19.881
+General and seller settings. System, then General Settings, holds the Marketplace's general and seller settings. Change one thing at a time and save, so you know which change caused any difference you see on the storefront.
+
+00:00:19.881 --> 00:00:33.921
+Listing and cart settings. Product Listing Settings controls how products are listed, and Shopping Cart Settings holds cart behaviour including the coupon code and percent. After changing either, view the storefront as a buyer would.
+
+00:00:33.921 --> 00:00:47.892
+Tax options. Commerce, then Tax Options, holds the tax settings and the rate table: each rate has a name, a region, a percent and an enabled switch. Add a rate, save the table, and confirm the checkout total.
+
+00:00:47.892 --> 00:01:00.538
+Test after every change. Place a Stripe Test or Sandbox order after changing settings or tax. TEST orders and TEST API keys are labelled, excluded from revenue, and involve no real charge.
+
+00:01:00.538 --> 00:01:15.658
+Secrets stay on the host. Stripe secret keys, webhook secrets and other credentials live only in server environment variables — never in these forms, the database, the browser or a ZIP. The admin shows configured status only.
+
+00:01:15.658 --> 00:01:22.858
+TownHall — your members, your voice, your domain.

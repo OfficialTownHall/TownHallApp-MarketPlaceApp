@@ -13,10 +13,12 @@ export default function WriteReview({
   slug,
   productName,
   verticalName,
+  productType = "Plugin",
 }: {
   slug: string;
   productName: string;
   verticalName: string;
+  productType?: "Plugin" | "Template";
 }) {
   const [open, setOpen] = useState(false);
   const [rating, setRating] = useState(0);
@@ -87,7 +89,7 @@ export default function WriteReview({
         id: `pending-${Date.now()}`,
         productSlug: slug,
         productTitle: productName,
-        type: "Plugin",
+        type: productType,
         name: name.trim(),
         role: role.trim(),
         title: title.trim(),
@@ -182,7 +184,7 @@ export default function WriteReview({
               <div className="eyebrow">Write a Review · {verticalName}</div>
               <h2 id="writeReviewTitle">{productName}</h2>
               <p id="writeReviewDescription">
-                Share how this plugin works for your organization. Reviews are
+                Share how this {productType.toLowerCase()} works for your organization. Reviews are
                 checked by a moderator before they appear on this page.
               </p>
               <div className="modal-actions">
@@ -309,7 +311,7 @@ export default function WriteReview({
                     value={body}
                     onChange={(e) => setBody(e.target.value)}
                     aria-invalid={!!errors.body}
-                    placeholder="What does this plugin help your organization do?"
+                    placeholder={`What does this ${productType.toLowerCase()} help your organization do?`}
                   />
                   {errors.body && (
                     <span className="write-review-error" role="alert">

@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.200
+Admin: Orders, Customers & Coupons. A TownHall Marketplace tutorial.
+
+00:00:07.200 --> 00:00:19.998
+Orders. In Marketplace Admin, open Commerce, then Orders. Search by order, customer, e-mail or product, and filter by mode, payment status and product type. Results are paged ten at a time.
+
+00:00:19.998 --> 00:00:32.389
+Money stays separated. Live revenue counts paid and fulfilled LIVE orders only. TEST orders from Stripe sandbox and DEMO orders are totalled separately and never inflate revenue or sales counts.
+
+00:00:32.389 --> 00:00:43.851
+API keys stay masked. Orders never show a full API key. To reveal one, use Purchases and API Keys — revealing is admin-only and is written to the audit log.
+
+00:00:43.851 --> 00:00:53.305
+Customers. Customers lists your buyers so you can match a person to their orders and purchases before answering a support question about a key or a download.
+
+00:00:53.305 --> 00:01:04.861
+Coupons. Coupons sets one discount code and percent for the cart. Save it, then place a test order in Stripe Test or Sandbox mode to confirm the discount applies before announcing the code.
+
+00:01:04.861 --> 00:01:12.061
+TownHall — your members, your voice, your domain.

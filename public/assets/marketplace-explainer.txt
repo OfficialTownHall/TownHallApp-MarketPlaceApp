@@ -1,1 +1,15 @@
-Welcome to the TownHall Marketplace. Here, TownHall communities can purchase premium templates and plugins built for their vertical — from cooperatives and non-profits to credit unions, home owner associations, local governments, healthcare, education, technology and trade associations. Browse ratings and prices, add products to your cart, and install them from your TownHall admin panel. And if you are a designer or developer, you can earn income too: create premium templates and plugins, submit them to the Marketplace, and keep seventy percent of every sale. Start buying, or sign up as a seller, at marketplace dot townhall dot software.
+Buy & Sell on the Marketplace — TownHall Marketplace explainer
+
+[TownHall logo intro]
+
+Welcome to the TownHall Marketplace.
+
+Purchase premium templates and plugins built for your vertical, compare ratings and prices, and install from your admin panel.
+
+Cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.
+
+Designers and developers can earn income: submit premium templates and plugins and keep 70% of every sale.
+
+Start buying — or sign up as a seller — at marketplace.townhall.software.
+
+[TownHall logo outro]

@@ -37,7 +37,13 @@ async function main(){
    primaryColor:p.primary,accentColor:p.accent,categoryId:cats.get(p.vertical).id,authorId:authors.get(p.author).id}});
   await db.galleryImage.deleteMany({where:{productId:product.id}}); await db.galleryImage.createMany({data:galleryFor(p).map((url,i)=>({productId:product.id,url,alt:`${p.name} screenshot ${i+1}`,sortOrder:i}))});
   await db.faq.deleteMany({where:{productId:product.id}}); await db.faq.createMany({data:faqsFor(p).map((f:any,i:number)=>({productId:product.id,...f,sortOrder:i}))});
-  if(await db.review.count({where:{productId:product.id}})===0) await db.review.createMany({data:d.reviews.map((r:any,i:number)=>({productId:product.id,reviewerName:r.name,reviewerRole:r.role,rating:r.rating,body:r.text,title:r.title||null,createdAt:r.date?new Date(r.date):undefined,isSample:!!r.sample,status:r.sample?ReviewStatus.APPROVED:i===7?ReviewStatus.PENDING:ReviewStatus.APPROVED}))});
+  // Refresh temporary sample reviews from the catalog; genuine customer
+  // reviews (isSample=false) are preserved. Then recompute rating/count
+  // from APPROVED reviews so stored columns always match the reviews.
+  await db.review.deleteMany({where:{productId:product.id,isSample:true}});
+  await db.review.createMany({data:d.reviews.map((r:any)=>({productId:product.id,reviewerName:r.name,reviewerRole:r.role,rating:r.rating,body:r.text,title:r.title||null,createdAt:r.date?new Date(r.date):undefined,isSample:true,status:ReviewStatus.APPROVED}))});
+  const approved=await db.review.findMany({where:{productId:product.id,status:ReviewStatus.APPROVED}});
+  await db.product.update({where:{id:product.id},data:{rating:approved.length?Math.round(approved.reduce((a:number,r:any)=>a+Number(r.rating),0)/approved.length*10)/10:0,reviewCount:approved.length}});
  }
  await db.product.updateMany({where:{slug:{notIn:(products as any[]).map(p=>p.slug)}},data:{status:"ARCHIVED"}});
  const settings:Record<string,any>={

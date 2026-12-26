@@ -1,21 +1,13 @@
 import type { Metadata } from "next";
-import { ogImage } from "@/lib/og";
+import JsonLd from "@/components/json-ld";
+import { PAGE_SEO, pageMetadata, webPageJsonLd } from "@/lib/seo";
 
-const title = "Page Not Found | TownHall Marketplace";
-const description = "The TownHall Marketplace page you requested could not be found.";
-
-export const metadata: Metadata = {
-  title,
-  description,
-  robots: { index: false, follow: false },
-  alternates: { canonical: "/404" },
-  openGraph: { type: "website", siteName: "TownHall Marketplace", url: "https://marketplace.townhall.software/404", title, description, images: [ogImage("not-found", "Page Not Found — TownHall Marketplace")] },
-  twitter: { card: "summary_large_image", title, description, images: [ogImage("not-found", "Page Not Found — TownHall Marketplace").url] },
-};
+export const metadata: Metadata = pageMetadata(PAGE_SEO.notFound);
 
 export default function NotFound() {
   return (
     <main>
+      <JsonLd data={webPageJsonLd(PAGE_SEO.notFound)} />
       <section className="subhero">
         <div className="wrap">
           <p className="eyebrow">TownHall Marketplace</p>

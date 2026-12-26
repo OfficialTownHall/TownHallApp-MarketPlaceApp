@@ -3,30 +3,12 @@ import type { ReactNode } from "react";
 import "./globals.css";
 import { SiteFooter, SiteHeader } from "@/components/chrome";
 import MarketplaceClient from "@/components/marketplace-client";
-import { homeOgImage } from "@/lib/og";
+import JsonLd from "@/components/json-ld";
+import { PAGE_SEO, pageMetadata, websiteJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://marketplace.townhall.software"),
-  title: "TownHall Marketplace | Premium Templates & Plugins",
-  description:
-    "Premium templates and plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
-  alternates: { canonical: "/" },
-  openGraph: {
-    type: "website",
-    url: "https://marketplace.townhall.software/",
-    siteName: "TownHall Marketplace",
-    title: "TownHall Marketplace | Premium Templates & Plugins",
-    description:
-      "Premium templates and plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
-    images: [homeOgImage],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "TownHall Marketplace | Premium Templates & Plugins",
-    description:
-      "Premium templates and plugins for the TownHall app — cooperatives, non-profits, credit unions, HOAs, local governments, healthcare, education, technology and trade associations.",
-    images: [homeOgImage.url],
-  },
+  ...pageMetadata(PAGE_SEO.home),
   icons: { icon: "/assets/logo.svg" },
 };
 
@@ -46,6 +28,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         />
       </head>
       <body>
+        <JsonLd data={websiteJsonLd} />
         <SiteHeader />
         {children}
         <SiteFooter />

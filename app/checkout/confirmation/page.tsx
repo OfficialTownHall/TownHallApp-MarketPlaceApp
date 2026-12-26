@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/json-ld";
+import { PAGE_SEO, pageMetadata, webPageJsonLd } from "@/lib/seo";
 import Breadcrumbs from "@/components/breadcrumbs";
 import CheckoutConfirmation from "@/components/checkout-confirmation";
 
-export const metadata: Metadata = {
-  title: "Order Confirmation | TownHall Marketplace",
-  description: "Your Marketplace order is confirmed. Copy your API key and download your package from My Downloads.",
-  alternates: { canonical: "/checkout/confirmation" },
-  robots: { index: false, follow: false },
-};
+export const metadata: Metadata = pageMetadata(PAGE_SEO.confirmation);
 
 export default function ConfirmationPage() {
   return (
     <main>
+      <JsonLd data={webPageJsonLd(PAGE_SEO.confirmation)} />
       <section className="subhero">
         <div className="wrap">
           <p className="eyebrow">Marketplace</p>

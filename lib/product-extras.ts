@@ -96,9 +96,45 @@ export function docsFor(p: Product) {
   }
   return `Configure ${p.name} from your TownHall admin panel after activation. Options include branding, visibility, member permissions, notifications and update settings. Back up your TownHall database and files before upgrading.`;
 }
-export function relatedFor(p: Product, all: Product[] = products) {
-  const sameTypeVertical = all.filter((x) => x.slug !== p.slug && x.vertical === p.vertical && x.type === p.type);
-  const sameVertical = all.filter((x) => x.slug !== p.slug && x.vertical === p.vertical && x.type !== p.type);
-  const sameType = all.filter((x) => x.slug !== p.slug && x.vertical !== p.vertical && x.type === p.type);
-  return [...sameTypeVertical, ...sameVertical, ...sameType].slice(0, 3);
+// Related Products: always exactly 3 real, published product pages
+// (when the catalog has at least 4 products). Curated related slugs are
+// honoured first, but only when they still resolve to a product in the
+// current catalog — dead, duplicate, self or placeholder slugs are
+// dropped and the slots are filled from the live catalog, preferring
+// the same vertical + type, then the same vertical, then the same
+// type, most recently updated first. Every returned product therefore
+// links to a real /products/<slug> page; nothing here can produce a
+// placeholder or dead link.
+export function relatedFor(
+  p: Product,
+  all: Product[] = products,
+  curated: string[] = [],
+) {
+  const bySlug = new Map<string, Product>();
+  for (const x of all) if (!bySlug.has(x.slug)) bySlug.set(x.slug, x);
+  const picked: Product[] = [];
+  const seen = new Set<string>([p.slug]);
+  const take = (x: Product | undefined) => {
+    if (x && !seen.has(x.slug) && picked.length < 3) {
+      seen.add(x.slug);
+      picked.push(x);
+    }
+  };
+  for (const slug of curated) take(bySlug.get(slug));
+  const recency = (x: Product) => {
+    const t = Date.parse(x.updated);
+    return Number.isNaN(t) ? 0 : t;
+  };
+  const fillers = [...bySlug.values()]
+    .filter((x) => x.slug !== p.slug)
+    .sort(
+      (a, b) =>
+        recency(b) - recency(a) || b.sales - a.sales || b.rating - a.rating,
+    );
+  for (const x of fillers)
+    if (x.vertical === p.vertical && x.type === p.type) take(x);
+  for (const x of fillers) if (x.vertical === p.vertical) take(x);
+  for (const x of fillers) if (x.type === p.type) take(x);
+  for (const x of fillers) take(x);
+  return picked;
 }

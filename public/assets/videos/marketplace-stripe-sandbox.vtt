@@ -1,19 +1,55 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.500
+00:00:00.000 --> 00:00:07.200
 Stripe Test / Sandbox Mode. Test purchases end to end with no real order or charge.
 
-00:00:03.500 --> 00:00:08.500
-Turn it on. In Marketplace Admin, open Commerce, then Stripe Configuration. Enable Stripe Checkout and turn on Stripe Test / Sandbox mode.
+00:00:07.293 --> 00:00:10.624
+Turn it on In Marketplace Admin open Commerce
 
-00:00:08.500 --> 00:00:13.500
-Secrets stay on the server. Secret and webhook keys live only in server environment variables — never in the database, browser, ZIP or admin form. The admin shows configured status only.
+00:00:10.776 --> 00:00:14.287
+then Stripe Configuration Enable Stripe Checkout and turn
 
-00:00:13.500 --> 00:00:18.500
-Test checkout. Checkout shows a TEST / SANDBOX banner. Pay with the Stripe test card 4242 4242 4242 4242, any future expiry and any CVC.
+00:00:14.298 --> 00:00:17.711
+on Stripe Test / Sandbox mode Secrets stay
 
-00:00:18.500 --> 00:00:23.500
-TEST keys. The confirmation, order, API key and My Downloads entry are all marked TEST. Test orders are excluded from revenue and do not increment sales.
+00:00:17.722 --> 00:00:20.580
+on the server Secret and webhook keys live
 
-00:00:23.500 --> 00:00:28.500
-Go live. Turn sandbox off only when live keys are set on the host. Use Test Connection in Stripe Configuration to verify the server key first.
+00:00:20.591 --> 00:00:23.080
+only in server environment variables never in the
+
+00:00:23.091 --> 00:00:26.798
+database browser ZIP or admin form The admin
+
+00:00:26.809 --> 00:00:31.548
+shows configured status only Test checkout Checkout shows
+
+00:00:31.559 --> 00:00:34.352
+a TEST / SANDBOX banner Pay with the
+
+00:00:34.363 --> 00:00:41.341
+Stripe test card 4242 4242 4242 4242 any future expiry and
+
+00:00:41.352 --> 00:00:46.515
+any CVC TEST keys The confirmation order API
+
+00:00:46.526 --> 00:00:48.733
+key and My Downloads entry are all marked
+
+00:00:48.743 --> 00:00:51.896
+TEST Test orders are excluded from revenue and
+
+00:00:51.907 --> 00:00:56.211
+do not increment sales Go live Turn sandbox
+
+00:00:56.222 --> 00:00:57.841
+off only when live keys are set on
+
+00:00:57.852 --> 00:01:01.330
+the host Use Test Connection in Stripe Configuration
+
+00:01:01.341 --> 00:01:02.993
+to verify the server key first
+
+00:01:04.267 --> 00:01:11.467
+[TownHall logo outro — music]

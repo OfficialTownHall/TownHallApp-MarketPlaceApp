@@ -1,4 +1,6 @@
-Upload a Featured Video. Replace a product's default explainer video from the product editor.
+Upload a Featured Video. Replace a product's default explainer video from the product editor
+
+[TownHall logo intro]
 
 Open the editor. In Marketplace Admin, open Templates or Plugins and choose Edit. The Featured Video section sits under the featured image.
 
@@ -9,3 +11,5 @@ Poster. The featured image is the video poster by default. Upload a separate pos
 Preview, replace, remove. Preview the video in the editor, replace it with a new upload, or remove it to return the product page to the default explainer video.
 
 Save to publish. Save the product and the uploaded video plays behind the play button on the product page. In demo admin it is saved in that browser only.
+
+[TownHall logo outro]

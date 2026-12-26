@@ -1,4 +1,6 @@
-Write a Review & Moderation. Customer reviews wait for approval — nothing publishes instantly.
+Write a Review & Moderation. Customer reviews wait for approval — nothing publishes instantly
+
+[TownHall logo intro]
 
 Write a Review. On a plugin page, choose Write a Review. Pick a star rating and add your name, role or organization, a title and your review.
 
@@ -9,3 +11,5 @@ Admin Reviews queue. In Marketplace Admin, open Template Reviews or Plugin Revie
 Approve or reject. Approve a genuine review to publish it, reject it to keep it off the page, or delete it. Sample reviews are labelled TEMPORARY SAMPLE.
 
 Sample reviews. Plugin pages show clearly labelled temporary sample reviews until genuine approved customer reviews replace them.
+
+[TownHall logo outro]
