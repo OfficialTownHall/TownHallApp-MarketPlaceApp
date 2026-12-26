@@ -604,3 +604,6 @@ body:has(.auth-shell) .topbar,body:has(.auth-shell)>header,body:has(.auth-shell)
 .topbar-downloads-menu a:hover,.topbar-downloads-menu a:focus-visible{background:#f4f8fc}
 .sample-reviews-full-list{margin-top:22px}
 .sample-reviews-full-list>summary{cursor:pointer;font-weight:800;color:var(--deep)}
+
+@media (min-width:1024px){.hero-stats{flex-wrap:nowrap;gap:1rem}}
+.btn.demo-outline{background:#155282!important;color:#fff!important;border:3px solid #2e7cc0;box-shadow:none;cursor:pointer}.btn.demo-outline:hover,.btn.demo-outline:focus-visible{background:#0d3a5c!important;color:#fff!important}

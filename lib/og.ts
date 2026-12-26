@@ -4,9 +4,20 @@
 // Cache-bust suffix: bump it (and regenerate) whenever the artwork changes
 // so Facebook/X fetch the new image instead of a cached copy.
 export const OG_SUFFIX = "-20261225d";
+// Template product OG artwork was regenerated 2026-12-26 as designed
+// template screenshots; new suffix so Facebook/X fetch the new image.
+export const TEMPLATE_OG_SUFFIX = "-20261226b";
+import templateDefinitions from "@/lib/template-definitions.json";
+const TEMPLATE_SLUGS = new Set(
+  (templateDefinitions as { slug: string }[]).map((t) => t.slug),
+);
 export function ogImage(slug: string, alt: string) {
+  const suffix =
+    slug.startsWith("product-") && TEMPLATE_SLUGS.has(slug.slice("product-".length))
+      ? TEMPLATE_OG_SUFFIX
+      : OG_SUFFIX;
   return {
-    url: `https://marketplace.townhall.software/assets/og/${slug}${OG_SUFFIX}.jpg`,
+    url: `https://marketplace.townhall.software/assets/og/${slug}${suffix}.jpg`,
     width: 1200,
     height: 630,
     alt,
