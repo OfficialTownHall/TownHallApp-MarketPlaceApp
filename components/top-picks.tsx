@@ -13,11 +13,11 @@ const PREFERRED = [
   "donor-crm-recurring-giving",
   "patronage-dividend-calculator",
   "certification-tracker",
-  "riverbend-school-district",
-  "harbor-federal-member-portal",
-  "city-of-riverton-civic",
+  "course-catalog-registration",
+  "member-onboarding",
+  "permit-portal",
   "appointment-reminders-waitlist",
-  "maple-grove-community",
+  "dues-assessments",
 ];
 function topPicksPool(products: Product[]): Product[] {
   const byVertical = new Map<string, Product[]>();
@@ -65,7 +65,7 @@ export default function TopPicks({ products = catalogProducts }: { products?: Pr
       }
       // Demo mode (no MySQL): the admin panel saves settings in this browser.
       try {
-        const saved = JSON.parse(localStorage.getItem("mkt-admin-demo") || "null");
+        const saved = JSON.parse(localStorage.getItem("mkt-admin-demo-v2") || "null");
         if (!cancelled && saved?.settings?.listing?.topPicksCount != null)
           setCount(clampTopPicksCount(saved.settings.listing.topPicksCount));
       } catch {
@@ -83,7 +83,7 @@ export default function TopPicks({ products = catalogProducts }: { products?: Pr
         <p className="eyebrow-dark">Customer Favorites</p>
         <h2 className="text-3xl font-extrabold text-slate-900 md:text-4xl">Top Picks</h2>
         <p className="mt-3 max-w-2xl text-slate-600">
-          {shown.length} top rated premium templates and plugins this month, hand-picked from
+          {shown.length} top rated premium plugins this month, hand-picked from
           TownHall verticals.
         </p>
         <div

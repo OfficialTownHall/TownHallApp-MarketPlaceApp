@@ -17,14 +17,14 @@ export default function SellerMain() {
 <section className="py-14"><div className="wrap">
 <div className="seller-boxes">
 <article className="seller-box"><img loading="lazy" src="/assets/hero-bg-3.jpg" alt="TownHall meeting in progress" /><div><p className="seller-box-icon">💰</p><h2>Keep 70% of every sale</h2><p>You set the price. TownHall handles the storefront, checkout, licensing and delivery, and pays out monthly.</p></div></article>
-<article className="seller-box"><img loading="lazy" src="/assets/products/member-owned-cooperative-pro.jpg" alt="Premium TownHall template preview" /><div><p className="seller-box-icon">🎨</p><h2>Templates &amp; plugins</h2><p>Sell complete vertical templates, design packs, or functional plugins that extend TownHall for a specific kind of organization.</p></div></article>
+<article className="seller-box"><img loading="lazy" src="/assets/products/member-equity-ledger.jpg" alt="Premium TownHall plugin preview" /><div><p className="seller-box-icon">🎨</p><h2>Templates &amp; plugins</h2><p>Sell complete vertical templates, design packs, or functional plugins that extend TownHall for a specific kind of organization.</p></div></article>
 <article className="seller-box"><img loading="lazy" src="/assets/hero-bg-1.jpg" alt="Member organization audience" /><div><p className="seller-box-icon">🌎</p><h2>Reach member organizations</h2><p>Your products are listed by vertical with ratings and reviews, in front of communities already running TownHall.</p></div></article>
 </div>
 
 
 
 <div className="seller-how">
-<div className="seller-how-media"><img loading="lazy" src="/assets/products/harbor-federal-member-portal.jpg" alt="Premium TownHall template listing" /><img loading="lazy" src="/assets/products/donor-crm-recurring-giving.jpg" alt="Premium TownHall plugin listing" /></div>
+<div className="seller-how-media"><img loading="lazy" src="/assets/products/member-onboarding.jpg" alt="Premium TownHall plugin listing" /><img loading="lazy" src="/assets/products/donor-crm-recurring-giving.jpg" alt="Premium TownHall plugin listing" /></div>
 <div><p className="eyebrow-dark">How selling works</p><h2 className="text-3xl font-extrabold text-slate-900">From signup to first sale</h2>
 <ol className="seller-steps">
 <li><strong>1. Sign up</strong><span>Complete the form below and tell us what you build.</span></li>

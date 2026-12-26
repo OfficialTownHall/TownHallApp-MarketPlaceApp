@@ -3,7 +3,9 @@
 Repository: https://github.com/OfficialTownHall/TownHallApp-MarketPlaceApp
 (the Marketplace administrative panel / Next.js marketplace app).
 
-Premium templates & plugins marketplace for the TownHall app, converted from the
+Premium plugins marketplace for the TownHall app (45 plugins, 5 per
+vertical; template selling/admin capability remains for future listings),
+converted from the
 static Tailwind CSS marketplace (OfficialTownHall/MarketplaceHTML) to
 **Next.js (App Router) + React + TypeScript + Tailwind CSS v4**, preserving the
 promotional TownHall website header/footer, design, copy and behavior exactly.
@@ -23,13 +25,14 @@ Requires Node.js 18.18+.
 
 - `/` — hero with faded transitioning photos and the narrated Marketplace
   explainer video modal, top-bar search, Browse by Vertical dropdown
-  (filters in place), Premium Templates / Premium Plugins tabs, Top Picks
-  (8), and a section for each of the 9 business verticals
+  (filters in place), All Products / Premium Plugins tabs (a Premium
+  Templates tab appears only if a template is published), Top Picks,
+  and a section for each of the 9 business verticals
 - `/shop` — full catalog with search / vertical / type filters and sorting;
   selecting a vertical puts its name in the page title
   (e.g. `/shop?vertical=healthcare`, `/shop?q=donor`, `/shop?type=Plugin`)
-- `/products/<slug>` — 72 product detail pages (27 templates + the exact
-  45 plugins) with white breadcrumbs and Related Products. Each plugin
+- `/products/<slug>` — 45 product detail pages (the exact 45 plugins)
+  with white breadcrumbs and Related Products. Each plugin
   page has a play button on its featured image opening the explainer
   video modal (`/assets/videos/plugins/<slug>.mp4` + `.vtt` captions +
   `.txt` transcript; TownHall dl-head header, Full screen left of Close),
@@ -37,8 +40,8 @@ Requires Node.js 18.18+.
   desktop / 1 phone, 3.5s auto-rotate, arrows/dots, pause on
   hover/focus/touch, reduced-motion respected), and a Write a Review
   modal whose submissions wait PENDING in the admin Reviews queue.
-  Template pages keep the reviews slider and plain featured image unless
-  an admin uploads a featured video for them.
+  A future admin/seller-added template page keeps the reviews slider and
+  plain featured image unless an admin uploads a featured video for it.
 - `/cart` — shopping cart (browser-local, `localStorage`);
   discount code `TOWNHALL10` takes 10% off
 - `/checkout` — checkout. Without `DATABASE_URL` it is a labelled **demo
@@ -79,7 +82,7 @@ data to replace with real listings.
 - `components/marketplace-client.tsx` — all interactive behavior (cart,
   checkout validation, shop filters, dropdown/tabs, modals, review slider,
   lazy-image fade-in), re-initialized on every route change
-- `lib/products.json` — the 72-product catalog; `lib/product-details.json` —
+- `lib/products.json` — the 45-plugin catalog; `lib/product-details.json` —
   per-product list price, 8 reviews and related products;
   `lib/products.ts` — typed accessors. Product pages are generated from
   this data (`generateStaticParams`), with Open Graph/Twitter metadata on every page
@@ -100,7 +103,7 @@ Next.js app (reverse proxy to the Node process).
 
 ## MySQL database & admin panel
 
-The marketplace includes a Prisma/MySQL database (`prisma/schema.prisma`) seeded with all demo content: 72 templates/plugins, 9 vertical categories, authors/designers/developers, gallery images, FAQs, installation/documentation, 432 reviews, demo orders, cart/listing/Stripe/tax/seller settings.
+The marketplace includes a Prisma/MySQL database (`prisma/schema.prisma`) seeded with all demo content: 45 plugins, 9 vertical categories, authors/developers, gallery images, FAQs, installation/documentation, 360 temporary sample reviews, demo orders, cart/listing/Stripe/tax/seller settings. Migration `0007_remove_vector_template_products` deletes the 27 removed vector-image template products from existing databases while preserving order/license history (order items keep a slug/title/type snapshot; `productId` is set NULL).
 
 ```bash
 cp .env.example .env   # set DATABASE_URL, ADMIN_PASSWORD, Stripe keys
@@ -164,7 +167,7 @@ Fulfillment is idempotent (webhook + success-page retrieval).
 
 Storefront sync: with `DATABASE_URL` configured, home/shop/product
 pages and cart/checkout pricing read **published** products from MySQL
-(admin edits show immediately); without it the bundled 72-product
+(admin edits show immediately); without it the bundled 45-plugin
 sample catalog is used and labelled demo. Tests:
 `npx tsx scripts/test-licensing.ts` (DB integration when
 `TEST_DATABASE_URL` points at a migrated+seeded MySQL).

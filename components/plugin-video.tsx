@@ -36,13 +36,13 @@ export default function PluginVideo({
   uploadedVideoSrc?: string;
   uploadedPosterSrc?: string;
 }) {
-  // Demo/static admin saves in this browser (mkt-admin-demo); an uploaded
+  // Demo/static admin saves in this browser (mkt-admin-demo-v2); an uploaded
   // featured video there overrides the default explainer on this page.
   const [demoVideo, setDemoVideo] = useState("");
   const [demoPoster, setDemoPoster] = useState("");
   useEffect(() => {
     try {
-      const saved = JSON.parse(localStorage.getItem("mkt-admin-demo") || "null");
+      const saved = JSON.parse(localStorage.getItem("mkt-admin-demo-v2") || "null");
       if (!saved || saved.mode === "mysql" || !Array.isArray(saved.products)) return;
       const product = saved.products.find((x: { slug?: string }) => x.slug === slug);
       if (product?.featuredVideo) setDemoVideo(String(product.featuredVideo));

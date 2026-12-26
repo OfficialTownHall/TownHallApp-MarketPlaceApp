@@ -14,12 +14,12 @@ export function ogImage(slug: string, alt: string) {
 // Cache-busted designed home featured image (2026-12-25), matching the
 // static/demo-match index OG image so Facebook/X fetch the new artwork.
 export const homeOgImage = ogImage(
-  "featured-home-x-share-20261225b",
-  "TownHall Marketplace — Premium Templates & Plugins",
+  "featured-home-x-share-20261225c",
+  "TownHall Marketplace — Premium Plugins",
 );
 export const shopOgImage = (vertical?: string) =>
   vertical
-    ? ogImage(`shop-${vertical}`, `TownHall Marketplace — ${vertical} templates and plugins`)
-    : ogImage("shop", "Shop TownHall Marketplace templates and plugins");
+    ? ogImage(`shop-${vertical}`, `TownHall Marketplace — ${vertical} plugins`)
+    : ogImage("shop", "Shop TownHall Marketplace premium plugins");
 export const productOgImage = (slug: string, name: string) =>
   ogImage(`product-${slug}`, `${name} — TownHall Marketplace`);

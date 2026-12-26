@@ -16,7 +16,7 @@ export default function CheckoutMain() {
 <label className="text-sm font-semibold text-slate-700">Organization<input required name="org" className="filter-input" placeholder="Maple Grove HOA" /></label>
 <label className="text-sm font-semibold text-slate-700">TownHall site URL<input name="site" className="filter-input" placeholder="https://members.example.org" /></label></div></div>
 <div className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm" id="billing-section"><h2 className="text-2xl font-extrabold text-slate-900">2 · Billing address</h2>
-<p className="mt-2 text-sm text-slate-500">The address associated with your payment method. Digital templates and plugins are delivered by email — nothing is shipped.</p>
+<p className="mt-2 text-sm text-slate-500">The address associated with your payment method. Digital plugins are delivered by email — nothing is shipped.</p>
 <div className="mt-5 grid gap-4 sm:grid-cols-2">
 <label className="text-sm font-semibold text-slate-700 sm:col-span-2">Street address<input required name="address1" className="filter-input" placeholder="123 Main Street" autoComplete="billing street-address" /></label>
 <label className="text-sm font-semibold text-slate-700 sm:col-span-2">Apartment, suite, etc. <span className="font-normal text-slate-400">(optional)</span><input name="address2" className="filter-input" placeholder="Suite 200" autoComplete="billing address-line2" /></label>

@@ -124,7 +124,7 @@ export default function AccountDownloads() {
         <div className="rounded-3xl border border-slate-200 bg-white p-12 text-center shadow-sm">
           <h2 className="text-2xl font-extrabold text-slate-900">No purchases yet</h2>
           <p className="mt-2 text-slate-500">
-            Premium templates and plugins you buy will appear here with their API
+            Premium plugins you buy will appear here with their API
             key and package download.
           </p>
           <a className="btn mt-6" href="/shop">Browse the Marketplace</a>

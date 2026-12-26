@@ -50,7 +50,7 @@ function itemRow(slug,removable){var p=bySlug[slug];if(!p)return "";
  +(removable?'<button class="text-sm font-semibold text-red-600 hover:underline" data-remove="'+esc(p.slug)+'">Remove</button>':"")+'</div></div>'}
 function renderCart(){var box=document.getElementById("cart-items");if(!box)return;var t=totals();
  box.innerHTML=t.items.length?t.items.map(function(s){return itemRow(s,true)}).join("")
- :'<div class="rounded-3xl border border-slate-200 bg-white p-12 text-center shadow-sm"><p class="text-5xl">🛒</p><h2 class="mt-4 text-2xl font-extrabold text-slate-900">Your cart is empty</h2><p class="mt-2 text-slate-500">Browse premium templates and plugins for your vertical.</p><a class="btn mt-6" href="/shop">Browse the Marketplace</a></div>';
+ :'<div class="rounded-3xl border border-slate-200 bg-white p-12 text-center shadow-sm"><p class="text-5xl">🛒</p><h2 class="mt-4 text-2xl font-extrabold text-slate-900">Your cart is empty</h2><p class="mt-2 text-slate-500">Browse premium plugins for your vertical.</p><a class="btn mt-6" href="/shop">Browse the Marketplace</a></div>';
  var s=document.getElementById("cart-summary");if(s)s.innerHTML=summaryHTML(t);
  var btn=document.getElementById("to-checkout");if(btn){btn.style.opacity=t.items.length?"1":".45";btn.style.pointerEvents=t.items.length?"auto":"none"}}
 function renderCheckout(){var box=document.getElementById("checkout-items");if(!box)return;var t=totals();
@@ -108,7 +108,7 @@ function showServerConfirmation(conf,simulated){
 var form=document.getElementById("checkout-form");
 if(form)form.addEventListener("submit",function(e){e.preventDefault();var t=totals(),err=document.getElementById("checkout-error");
  function fail(m){err.textContent=m;err.classList.remove("hidden");err.scrollIntoView({behavior:"smooth",block:"start"})}
- if(!t.items.length)return fail("Your cart is empty — add a template or plugin first.");
+ if(!t.items.length)return fail("Your cart is empty — add a plugin first.");
  var fd=new FormData(form);
  function val(k){return String(fd.get(k)||"").trim()}
  function bad(k,m){var el=form.querySelector('[name="'+k+'"]');if(el){el.setAttribute("aria-invalid","true");el.style.borderColor="#dc2626";el.focus()}return fail(m)}
@@ -171,7 +171,9 @@ if(grid){var q=document.getElementById("f-q"),fv=document.getElementById("f-vert
  function apply(){var cards=Array.prototype.slice.call(grid.children),shown=0;
   var selected=fv.options[fv.selectedIndex],verticalName=fv.value&&selected?selected.textContent.trim():"";
   var heading=document.getElementById("shop-title"),eyebrow=document.getElementById("shop-eyebrow");
-  if(heading)heading.textContent=verticalName?verticalName+" templates & plugins":"Shop templates & plugins";
+  var hasTpl=cards.some(function(c){return c.dataset.type==="Template"}),hasPlg=cards.some(function(c){return c.dataset.type==="Plugin"});
+  var kindLabel=hasTpl&&hasPlg?"templates & plugins":hasTpl?"templates":"premium plugins";
+  if(heading)heading.textContent=verticalName?verticalName+" "+kindLabel:"Shop "+kindLabel;
   if(eyebrow)eyebrow.textContent=verticalName?"Marketplace · "+verticalName:"Marketplace";
   document.title=verticalName?verticalName+" | Shop | TownHall Marketplace":"Shop | TownHall Marketplace";
   var ogTitle=document.querySelector('meta[property="og:title"]');
@@ -215,7 +217,8 @@ function applyMarketFilter(){
  });
  var st=document.getElementById("tab-status");
  if(st){
-  var what=filterState.type==="all"?"premium templates and plugins":"premium "+(filterState.type==="Template"?"templates":"plugins");
+  var hasTpl=!!document.querySelector('.product-card[data-type="Template"]'),hasPlg=!!document.querySelector('.product-card[data-type="Plugin"]');
+  var what=filterState.type==="all"?(hasTpl&&hasPlg?"premium templates and plugins":hasTpl?"premium templates":"premium plugins"):"premium "+(filterState.type==="Template"?"templates":"plugins");
   st.textContent=filterState.vertical==="all"
    ?"Showing "+shown+" "+what+"."
    :"Showing "+shown+" "+what+" for "+filterState.verticalName+" only.";

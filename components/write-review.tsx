@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
  * "Write a Review" button + TownHall-style modal (same dl-head pattern as
  * the video modal) on plugin product pages. Submissions go to moderation
  * (PENDING in the admin Reviews queue) — never published instantly.
- * Demo/static: saved in this browser's admin queue (mkt-pending-reviews,
+ * Demo/static: saved in this browser's admin queue (mkt-pending-reviews-v2,
  * merged by the admin panel) and labelled as such.
  */
 export default function WriteReview({
@@ -82,7 +82,7 @@ export default function WriteReview({
 
   function saveDemoReview() {
     try {
-      const pending = JSON.parse(localStorage.getItem("mkt-pending-reviews") || "[]");
+      const pending = JSON.parse(localStorage.getItem("mkt-pending-reviews-v2") || "[]");
       pending.push({
         id: `pending-${Date.now()}`,
         productSlug: slug,
@@ -98,7 +98,7 @@ export default function WriteReview({
         status: "PENDING",
         submittedAt: new Date().toISOString(),
       });
-      localStorage.setItem("mkt-pending-reviews", JSON.stringify(pending));
+      localStorage.setItem("mkt-pending-reviews-v2", JSON.stringify(pending));
     } catch {
       /* success message still explains moderation */
     }

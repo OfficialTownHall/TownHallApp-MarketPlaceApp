@@ -49,6 +49,14 @@ export async function GET(
       { status: 403 },
     );
 
+  if (!license.product)
+    return NextResponse.json(
+      {
+        error:
+          "This product has been removed from the Marketplace catalog, so its package is no longer downloadable. Your API key remains in My Downloads and still verifies; contact support@townhall.software if you need help.",
+      },
+      { status: 410 },
+    );
   if (license.product.downloadUrl && /^https:\/\//i.test(license.product.downloadUrl))
     return NextResponse.redirect(license.product.downloadUrl, 302);
 

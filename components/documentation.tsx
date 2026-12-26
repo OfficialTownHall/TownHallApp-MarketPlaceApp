@@ -161,7 +161,7 @@ export default function DocumentationMain() {
           <p className="eyebrow">Marketplace</p>
           <h1 className="text-4xl font-extrabold md:text-5xl">Documentation</h1>
           <p className="mt-3 max-w-2xl text-blue-100">
-            How to purchase a premium template or plugin, copy your API key,
+            How to purchase a premium plugin, copy your API key,
             download the package ZIP, and install and activate it in the TownHall
             admin panel on your own domain.
           </p>
@@ -182,7 +182,7 @@ export default function DocumentationMain() {
             </h2>
             <ol className="mt-4 list-decimal space-y-3 pl-6 leading-relaxed text-slate-600">
               <li>
-                Browse the Marketplace by vertical, open a template or plugin, and
+                Browse the Marketplace by vertical, open a plugin, and
                 choose <strong>Add to Cart</strong> or <strong>Buy Now</strong>.
               </li>
               <li>
@@ -234,7 +234,7 @@ export default function DocumentationMain() {
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <a className="btn" href="/account/downloads">Go to My Downloads</a>
-              <a className="btn ghost" href="/shop">Browse Templates &amp; Plugins</a>
+              <a className="btn ghost" href="/shop">Browse Premium Plugins</a>
             </div>
           </div>
 
@@ -249,7 +249,7 @@ export default function DocumentationMain() {
             </h2>
             <p className="mt-3 leading-relaxed text-slate-600">
               The TownHall Marketplace at marketplace.townhall.software is the
-              central store for premium templates and plugins. Your TownHall
+              central store for premium plugins. Your TownHall
               itself stays installed on your own domain, with your members,
               petitions, votes, meetings and content exactly where they are.
             </p>
@@ -257,8 +257,8 @@ export default function DocumentationMain() {
               <li>
                 <strong>Browse by vertical</strong> — cooperatives, non-profits,
                 credit unions, HOAs, local governments, healthcare, education,
-                technology and trade associations — then open a template or
-                plugin to watch its explainer video, see screenshots, what is
+                technology and trade associations — then open a plugin to
+                watch its explainer video, see screenshots, what is
                 included, requirements and the price.
               </li>
               <li>
@@ -284,7 +284,7 @@ export default function DocumentationMain() {
                 How It Works (public page)
               </a>
               <a className="btn ghost" href="/shop">
-                Browse Templates &amp; Plugins
+                Browse Premium Plugins
               </a>
               <a className="btn ghost" href="#plugin-explainer-videos">
                 Plugin explainer videos
@@ -382,10 +382,13 @@ export default function DocumentationMain() {
 
             <h3 className="mt-8 text-xl font-bold text-slate-900">5. Sample packages</h3>
             <p className="mt-2 leading-relaxed text-slate-600">
-              Download a sample, buy the matching catalog product in Stripe Test /
-              Sandbox mode to get a TEST API key, then upload the sample in your
-              TownHall admin, paste the TEST API key and Activate / Deactivate to
-              test the full flow.
+              Download a sample to see the exact package layout. To test
+              activation end to end, create a matching product in Marketplace
+              Admin with the same slug as the sample manifest (for example a
+              template with slug <code>sample-template</code>), buy it in Stripe
+              Test / Sandbox mode to get a TEST API key, then upload the sample
+              in your TownHall admin, paste the TEST API key and Activate /
+              Deactivate.
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
               <a className="btn" href="/assets/samples/sample-template.zip">Download sample template package</a>

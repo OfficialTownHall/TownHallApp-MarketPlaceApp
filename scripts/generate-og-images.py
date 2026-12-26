@@ -75,22 +75,22 @@ def make(slug, eyebrow,title,subtitle,imgpath,primary='#2e7cc0',accent='#f59e0b'
     sf=font(FR,25); sl=wrap(d,subtitle,sf,575,3)
     for line in sl: d.text((58,y),line,font=sf,fill=(203,225,245)); y+=34
     d.text((58,562),'marketplace.townhall.software',font=font(FBD,22),fill=(128,176,220))
-    d.text((690,545),'Premium Templates & Plugins',font=font(FBD,22),fill='white')
+    d.text((690,545),'Premium Plugins',font=font(FBD,22),fill='white')
     im.save(os.path.join(OUT,slug+'.jpg'),quality=88,optimize=True,progressive=True)
 
 A=lambda p: os.path.join(ROOT,'public',p)
 core=[
-('home','Premium Templates & Plugins','TownHall Marketplace','Premium templates and plugins for TownHall communities and member organizations everywhere.','assets/marketplace-hero.jpg','#2e7cc0','#f59e0b','SHOP NOW'),
-('shop','Browse the Marketplace','Shop Templates & Plugins','Browse premium TownHall templates and plugins by vertical, type, price and rating.','assets/hero-bg-1.jpg','#155282','#f59e0b','54 PRODUCTS'),
+('home','Premium Plugins','TownHall Marketplace','45 premium plugins for TownHall communities and member organizations everywhere.','assets/hero-bg-1.jpg','#2e7cc0','#f59e0b','SHOP NOW'),
+('shop','Browse the Marketplace','Shop Premium Plugins','Browse 45 premium TownHall plugins by vertical, price and rating.','assets/hero-bg-1.jpg','#155282','#f59e0b','45 PLUGINS'),
 ('cart','Your Marketplace Cart','Shopping Cart','Review your TownHall Marketplace cart before checkout.','assets/hero-bg-3.jpg','#1b6ca8','#f6b73c','REVIEW & BUY'),
-('checkout','Secure Marketplace Checkout','Checkout','Complete your TownHall Marketplace purchase and get instant access to premium templates and plugins.','assets/hero-bg-4.jpg','#0f7a94','#f59e0b','INSTANT ACCESS'),
+('checkout','Secure Marketplace Checkout','Checkout','Complete your TownHall Marketplace purchase and get instant access to premium plugins.','assets/hero-bg-4.jpg','#0f7a94','#f59e0b','INSTANT ACCESS'),
 ('seller','For Designers & Developers','Build It. Upload It. Sell It.','Build TownHall templates and plugins, upload them to the Marketplace, and keep 70% of every sale.','assets/marketplace-explainer-poster.jpg','#2e7cc0','#f59e0b','70% REVENUE'),
 ('login','Welcome Back','Log In to TownHall Marketplace','Build and Sell TownHall Templates and Earn Income!','assets/hero-bg-4.jpg','#155282','#f6b73c','MEMBER LOGIN'),
-('register','Join the Marketplace','Build and Sell TownHall Templates and Earn Income!','Create your account to buy premium templates and plugins — and sell your own work to TownHall organizations.','assets/hero-bg-4.jpg','#665c99','#f59e0b','JOIN NOW'),
+('register','Join the Marketplace','Build and Sell TownHall Templates and Earn Income!','Create your account to buy premium plugins — and sell your own templates and plugins to TownHall organizations.','assets/hero-bg-4.jpg','#665c99','#f59e0b','JOIN NOW'),
 ('forgot-password','Account Recovery','Forgot Your Password?','Reset your TownHall Marketplace password with a secure e-mail link.','assets/login-hero.jpg','#114a73','#b57e10','RESET PASSWORD'),
 ('reset-password','Account Security','Set a New Password','Choose a new password for your TownHall Marketplace account.','assets/login-hero.jpg','#5b5bd6','#22b8cf','SECURE ACCOUNT'),
-('admin','Marketplace Administration','Marketplace Admin','Manage templates, plugins, reviews, orders, users, settings and Marketplace earnings.','assets/marketplace-featured.jpg','#0d1b2e','#2e7cc0','ADMIN PANEL'),
-('not-found','TownHall Marketplace','Page Not Found','The Marketplace page you requested could not be found. Return to browse premium templates and plugins.','assets/hero-bg-2.jpg','#8a3b2e','#d6b25e','404'),
+('admin','Marketplace Administration','Marketplace Admin','Manage plugins, templates, reviews, orders, users, settings and Marketplace earnings.','assets/marketplace-featured.jpg','#0d1b2e','#2e7cc0','ADMIN PANEL'),
+('not-found','TownHall Marketplace','Page Not Found','The Marketplace page you requested could not be found. Return to browse premium plugins.','assets/hero-bg-2.jpg','#8a3b2e','#d6b25e','404'),
 ('how-it-works','How TownHall Works','Propose, Discuss, Meet and Vote','Members submit petitions, discuss them in forums, meet online, vote securely and track projects from idea to decision.','assets/marketplace-explainer-poster.jpg','#1b5e43','#b9975b','HOW IT WORKS'),
 ]
 for slug,e,t,s,img,p,a,b in core: make(slug,e,t,s,A(img),p,a,b)
@@ -99,7 +99,38 @@ products=json.load(open(os.path.join(ROOT,'lib/products.json')))
 seen={}
 for p in products: seen.setdefault(p['vertical'],p)
 for v,p in seen.items():
-    make('shop-'+v,p['vertical_name'],f"{p['vertical_name']} Templates & Plugins",f"Premium TownHall templates and plugins built for {p['vertical_name'].lower()}.",A(p['img']),p['primary'],p['accent'],'SHOP NOW')
+    make('shop-'+v,p['vertical_name'],f"{p['vertical_name']} Plugins",f"Premium TownHall plugins built for {p['vertical_name'].lower()}.",A(p['img']),p['primary'],p['accent'],'SHOP NOW')
 for p in products:
     make('product-'+p['slug'],f"{p['type']} · {p['vertical_name']}",p['name'],p['tagline'],A(p['img']),p['primary'],p['accent'],f"${p['price']} · {p['rating']}/5")
 print('generated',len(os.listdir(OUT)))
+
+# Cache-busted home featured share image (full-bleed photo right, copy
+# left). Bump the suffix in lib/og.ts whenever this artwork changes so
+# Facebook/X fetch the new image instead of a cached one.
+def make_featured_home():
+    im=Image.new('RGB',(W,H),(8,32,58)); d=ImageDraw.Draw(im,'RGBA')
+    photo=Image.open(A('assets/hero-bg-1.jpg')).convert('RGB')
+    photo=ImageOps.fit(photo,(640,H),method=Image.Resampling.LANCZOS)
+    im.paste(photo,(W-640,0))
+    # fade the photo's left edge into the navy panel
+    fade=Image.new('L',(360,H),0); fd=ImageDraw.Draw(fade)
+    for x in range(360): fd.line([(x,0),(x,H)],fill=int(255*x/360))
+    navy=Image.new('RGB',(360,H),(8,32,58))
+    im.paste(navy,(W-640,0),ImageOps.invert(fade))
+    d=ImageDraw.Draw(im,'RGBA')
+    d.rectangle([0,0,W,10],fill=(245,158,11)); d.rectangle([0,H-12,W,H],fill=(46,124,192))
+    d.rounded_rectangle([58,52,112,106],14,fill=(46,124,192)); d.text((72,63),'TH',font=font(FB,25),fill='white')
+    d.text((128,52),'TownHall',font=font(FB,30),fill='white'); d.text((128,86),'MARKETPLACE',font=font(FBD,17),fill=(128,176,220))
+    ef=font(FBD,20); label='PREMIUM PLUGINS'; ew=d.textlength(label,font=ef)
+    d.rounded_rectangle([58,150,58+ew+34,192],21,fill=(245,158,11)); d.text((75,159),label,font=ef,fill=(13,27,46))
+    tf=font(FB,58); y=216
+    for line in ['TownHall','Marketplace']:
+        d.text((58,y),line,font=tf,fill='white'); y+=65
+    y+=12; d.rounded_rectangle([58,y,150,y+7],4,fill=(245,158,11)); y+=28
+    sf=font(FR,25)
+    for line in wrap(d,'45 premium plugins for member organizations everywhere.',sf,575,3):
+        d.text((58,y),line,font=sf,fill=(203,225,245)); y+=34
+    d.text((58,562),'marketplace.townhall.software',font=font(FBD,22),fill=(128,176,220))
+    im.save(os.path.join(OUT,'featured-home-x-share-20261225c.jpg'),quality=88,optimize=True,progressive=True)
+make_featured_home()
+print('featured home regenerated')

@@ -30,12 +30,20 @@ function check(name: string, fn: () => void) {
 }
 
 async function main() {
-  // Catalog shape: 72 = 27 templates + 45 plugins, 9 verticals.
-  check("catalog is 72 = 27 + 45 across 9 verticals", () => {
-    assert.equal(products.length, 72);
-    assert.equal(products.filter((p: any) => p.type === "Template").length, 27);
+  // Catalog shape: the exact 45 plugins across 9 verticals. The 27
+  // vector-image templates were removed; template capability remains
+  // for seller/admin-added products (covered by the DB fixture below).
+  check("catalog is 45 plugins across 9 verticals, no templates", () => {
+    assert.equal(products.length, 45);
+    assert.equal(products.filter((p: any) => p.type === "Template").length, 0);
     assert.equal(products.filter((p: any) => p.type === "Plugin").length, 45);
     assert.equal(new Set(products.map((p: any) => p.vertical)).size, 9);
+    for (const vertical of new Set(products.map((p: any) => p.vertical)))
+      assert.equal(
+        products.filter((p: any) => p.vertical === vertical).length,
+        5,
+        `${vertical} has 5 plugins`,
+      );
   });
 
   check("API key formats (template/plugin, live/test)", () => {
@@ -145,16 +153,39 @@ async function main() {
     const licensing = await import("../lib/licensing");
     const prisma = db as any;
 
+    await prisma.product.deleteMany({ where: { slug: "test-template-fixture" } });
     const catalog = await (await import("../lib/catalog")).getCatalog();
-    check("DB catalog sync: 72 published from MySQL", () => {
+    check("DB catalog sync: 45 published plugins from MySQL", () => {
       assert.equal(catalog.source, "mysql");
-      assert.equal(catalog.products.length, 72);
+      assert.equal(catalog.products.length, 45);
+      assert.ok(catalog.products.every((p: any) => p.type === "Plugin"));
+    });
+
+    // Template capability fixture: a temporary admin-added template so
+    // template licensing stays covered without a catalog template.
+    const fixtureCategory = await prisma.category.findFirst({
+      where: { slug: "non-profits" },
+    });
+    await prisma.product.upsert({
+      where: { slug: "test-template-fixture" },
+      update: { status: "PUBLISHED" },
+      create: {
+        slug: "test-template-fixture",
+        title: "Test Template Fixture",
+        description: "Temporary template created by the licensing test.",
+        type: "TEMPLATE",
+        status: "PUBLISHED",
+        featuredImage: "assets/marketplace-hero.jpg",
+        priceCents: 9900,
+        included: ["Fixture"],
+        categoryId: fixtureCategory.id,
+      },
     });
 
     const email = `buyer-${Date.now()}@example.com`;
     const priced = await licensing.priceCart([
       { slug: "donor-crm-recurring-giving", quantity: 2 },
-      { slug: "mission-impact", quantity: 1 },
+      { slug: "test-template-fixture", quantity: 1 },
     ]);
     const order = await licensing.createPendingOrder({
       items: priced,
@@ -190,7 +221,7 @@ async function main() {
 
     const wrongProduct = await licensing.verifyLicense({
       apiKey: pluginKey,
-      productSlug: "mission-impact",
+      productSlug: "test-template-fixture",
       kind: "plugin",
       siteUrl: "https://members.example.org",
     });
@@ -258,12 +289,15 @@ async function main() {
     await licensing.refundOrderByPaymentIntent(`pi_test_${order.id}`);
     const refunded = await licensing.verifyLicense({
       apiKey: templateKey,
-      productSlug: "mission-impact",
+      productSlug: "test-template-fixture",
       kind: "template",
       siteUrl: "https://members.example.org",
     });
     check("refunded purchase key does not verify", () => assert.equal(refunded.valid, false));
 
+    // Clean up the fixture product; its order/license history rows are
+    // kept with productId NULL (migration 0007 SetNull behavior).
+    await prisma.product.delete({ where: { slug: "test-template-fixture" } });
     await prisma.$disconnect();
   } else {
     console.log("skip - DB integration (set TEST_DATABASE_URL to a migrated+seeded MySQL)");

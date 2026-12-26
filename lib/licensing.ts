@@ -159,6 +159,9 @@ export async function createPendingOrder(input: CreateOrderInput) {
       items: {
         create: input.items.map((item) => ({
           productId: item.productId,
+          productSlug: item.slug,
+          productTitle: item.title,
+          productType: item.type,
           priceCents: item.priceCents,
           quantity: item.quantity,
         })),
@@ -190,6 +193,10 @@ export async function fulfillOrder(
 
     const issued: Any[] = [];
     for (const item of order.items) {
+      // Product removed from the catalog after checkout (productId set
+      // NULL by migration 0007): issue no key for it instead of failing
+      // fulfillment; the order history row stays for admin follow-up.
+      if (!item.product) continue;
       const kind: LicenseKindLower =
         item.product.type === "TEMPLATE" ? "template" : "plugin";
       const missing = item.quantity - item.licenses.length;
@@ -364,13 +371,23 @@ export async function purchasesForUser(user: { id: number; email: string }) {
     orderBy: { issuedAt: "desc" },
   });
   return licenses.map((license: Any) =>
-    licensePanelView(license, license.product, license.orderItem.order),
+    licensePanelView(
+      license,
+      license.product || { title: license.orderItem.productTitle || license.productSlug },
+      license.orderItem.order,
+    ),
   );
 }
 
 export async function orderConfirmationView(order: Any) {
   const purchases = order.items.flatMap((item: Any) =>
-    item.licenses.map((license: Any) => licensePanelView(license, item.product, order)),
+    item.licenses.map((license: Any) =>
+      licensePanelView(
+        license,
+        item.product || { title: item.productTitle || license.productSlug },
+        order,
+      ),
+    ),
   );
   return {
     orderNumber: order.number,

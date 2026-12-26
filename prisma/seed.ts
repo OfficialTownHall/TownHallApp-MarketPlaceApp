@@ -12,7 +12,7 @@ const faqsFor=(p:any)=>[
 async function main(){
  const cats=new Map<string,any>(); const authors=new Map<string,any>();
  for(const p of products as any[]){
-  if(!cats.has(p.vertical)) cats.set(p.vertical,await db.category.upsert({where:{slug:p.vertical},update:{name:p.vertical_name,primaryColor:p.primary,accentColor:p.accent},create:{slug:p.vertical,name:p.vertical_name,description:`Premium templates and plugins for ${p.vertical_name.toLowerCase()}.`,primaryColor:p.primary,accentColor:p.accent,sortOrder:cats.size}}));
+  if(!cats.has(p.vertical)) cats.set(p.vertical,await db.category.upsert({where:{slug:p.vertical},update:{name:p.vertical_name,primaryColor:p.primary,accentColor:p.accent},create:{slug:p.vertical,name:p.vertical_name,description:`Premium plugins for ${p.vertical_name.toLowerCase()}.`,primaryColor:p.primary,accentColor:p.accent,sortOrder:cats.size}}));
   if(!authors.has(p.author)){const email=p.author.toLowerCase().replace(/[^a-z0-9]+/g,".")+"@example.com";authors.set(p.author,await db.user.upsert({where:{email},update:{name:p.author},create:{name:p.author,email,role:p.type==="Template"?UserRole.DESIGNER:UserRole.DEVELOPER,storeName:p.author}}));}
  }
  await db.user.upsert({where:{email:"admin@townhall.software"},update:{},create:{name:"Marketplace Admin",email:"admin@townhall.software",username:"admin",role:UserRole.ADMIN} as any});
@@ -46,7 +46,7 @@ async function main(){
  if(await db.order.count()===0){
   const sample=(products as any[]).slice(0,12);
   for(let i=0;i<sample.length;i++){const p=sample[i];const prod=await db.product.findUnique({where:{slug:p.slug}});if(!prod)continue;
-   await db.order.create({data:{number:`TH-MKT-DEMO-${1001+i}`,customerName:`Demo Customer ${i+1}`,customerEmail:`customer${i+1}@example.com`,organization:p.vertical_name,subtotalCents:p.price*100,totalCents:p.price*100,status:"PAID",mode:"DEMO",createdAt:new Date(Date.now()-(11-i)*86400000*7),items:{create:{productId:prod.id,priceCents:p.price*100,quantity:1}}}});}
+   await db.order.create({data:{number:`TH-MKT-DEMO-${1001+i}`,customerName:`Demo Customer ${i+1}`,customerEmail:`customer${i+1}@example.com`,organization:p.vertical_name,subtotalCents:p.price*100,totalCents:p.price*100,status:"PAID",mode:"DEMO",createdAt:new Date(Date.now()-(11-i)*86400000*7),items:{create:{productId:prod.id,productSlug:p.slug,productTitle:p.name,productType:p.type,priceCents:p.price*100,quantity:1}}}});}
  }
  console.log(`Seeded ${products.length} products, ${cats.size} categories, ${authors.size} authors.`);
 }
