@@ -1,0 +1,475 @@
+{
+ "files": [
+  {
+   "path": "public/assets/og/admin.jpg",
+   "bytes": 107322,
+   "md5": "65af8560d2d3af37d01455fd801cd0d6",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/cart.jpg",
+   "bytes": 114665,
+   "md5": "16a8e7b60c15550d18a3335085ce4d4b",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/checkout.jpg",
+   "bytes": 125195,
+   "md5": "d09f942859d65b777c24734a035a45e8",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/featured-home-x-share-20261225c.jpg",
+   "bytes": 115726,
+   "md5": "9f36ec678e0005f0d16023145c4c7bf7",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/forgot-password.jpg",
+   "bytes": 115356,
+   "md5": "7940cc8a7f1adc381c6f436190619127",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/home.jpg",
+   "bytes": 121164,
+   "md5": "0b3802df4004499d9c1c5576abcfd3ba",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/how-it-works.jpg",
+   "bytes": 131848,
+   "md5": "4e01331e2374b41098fdf5f278945d11",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/login.jpg",
+   "bytes": 125417,
+   "md5": "5a4f9133e05a867c4208bb64792b7617",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/not-found.jpg",
+   "bytes": 107689,
+   "md5": "b82f0211e8e0bb9eb29645c8792ca803",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-311-service-requests.jpg",
+   "bytes": 120225,
+   "md5": "eae5d5544e766e2951b7aa21bc385aa3",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-alumni-giving-portal.jpg",
+   "bytes": 119164,
+   "md5": "dd2e82bf959ae21feeea0bfe82f72fa5",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-amenity-reservations.jpg",
+   "bytes": 143647,
+   "md5": "17d5eea7af7a5bf6590eab3de04d2d90",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-appointment-reminders-waitlist.jpg",
+   "bytes": 111540,
+   "md5": "9b228e06574ae97e6cf3f2544082f2ba",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-architectural-request-manager.jpg",
+   "bytes": 121370,
+   "md5": "c23f3038b3c22b182bee4d0205834993",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-beta-tester-program.jpg",
+   "bytes": 108371,
+   "md5": "7838ac68e7891c80f01858863b5381f4",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-board-election-manager.jpg",
+   "bytes": 106717,
+   "md5": "cdf82c2a1d4a38d9ee7fc82f32faa1f0",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-branch-appointment-scheduler.jpg",
+   "bytes": 109840,
+   "md5": "170e7bd09ac76a137a31b8b7e45261b9",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-care-team-directory.jpg",
+   "bytes": 114601,
+   "md5": "0692c6060713dfc717b179b319b8a05f",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-certification-tracker.jpg",
+   "bytes": 112688,
+   "md5": "1db25746192f4158f521acaad6d30fa8",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-committee-workspace.jpg",
+   "bytes": 109991,
+   "md5": "5fe874f8a0ee7aaf3d571f0148136a57",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-course-catalog-registration.jpg",
+   "bytes": 147552,
+   "md5": "bcff41c68a7db99a648ffdc763145cd5",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-customer-success-dashboard.jpg",
+   "bytes": 123092,
+   "md5": "3c955ffeb3f14b1cb1e81071dc59ad30",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-developer-api-portal.jpg",
+   "bytes": 111287,
+   "md5": "5baf1e8b66857c4cd68bc0e0e627e6ea",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-donor-crm-recurring-giving.jpg",
+   "bytes": 110084,
+   "md5": "acb9e0cd579261ea8930d97ea30aee7b",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-dues-assessments.jpg",
+   "bytes": 110725,
+   "md5": "85dba26df127d2fb9dc8745b8755b2e7",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-event-ticketing-auctions.jpg",
+   "bytes": 126042,
+   "md5": "52e11f767a615b2c1d45225bbd98d38b",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-facility-room-booking.jpg",
+   "bytes": 126498,
+   "md5": "ddca2bc03e47d1aa8d9025ed0fce8869",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-financial-wellness-coach.jpg",
+   "bytes": 102697,
+   "md5": "94fb02fd446a733897698d497a2f790d",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-fraud-alert-center.jpg",
+   "bytes": 122804,
+   "md5": "d6baf3ddf97b73ecae58494153a003bc",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-grant-tracker.jpg",
+   "bytes": 91968,
+   "md5": "7d3bff7392a11dafe4ca07f61d965a4a",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-impact-dashboard.jpg",
+   "bytes": 101527,
+   "md5": "c2368178d41b736f1ce96f8d76c1726c",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-job-board-career-center.jpg",
+   "bytes": 119197,
+   "md5": "d45f11b01a89673fcfdc648595f71a60",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-legislative-action-center.jpg",
+   "bytes": 130291,
+   "md5": "c4813260f362e04da973cb66c83157c1",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-loan-application-portal.jpg",
+   "bytes": 104450,
+   "md5": "61ac4c3b5dbee29755ed7458a5c5d203",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-meeting-agenda-minutes.jpg",
+   "bytes": 114441,
+   "md5": "14843bdabb5a2cf90960271cedc3f569",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-member-benefits-portal.jpg",
+   "bytes": 120646,
+   "md5": "1e6b2df0e45eb8d0f39c891595203b7a",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-member-directory-referrals.jpg",
+   "bytes": 112334,
+   "md5": "385d2188f99ced7746f0ae9a4c4724a4",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-member-equity-ledger.jpg",
+   "bytes": 108045,
+   "md5": "d33cd6a12df55ff39838e1a9af8a59e7",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-member-onboarding.jpg",
+   "bytes": 109966,
+   "md5": "7709dc77ca425e08f8c813168e386a0c",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-parent-communication-hub.jpg",
+   "bytes": 114433,
+   "md5": "d300196dd6aec125ac9c7aa64058aed6",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-patient-intake-forms.jpg",
+   "bytes": 116451,
+   "md5": "a08ae229ff0beb25bdb5534921de2cb1",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-patient-satisfaction-surveys.jpg",
+   "bytes": 102052,
+   "md5": "e1bd34617b965e0753004a679f7c1e08",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-patronage-dividend-calculator.jpg",
+   "bytes": 108296,
+   "md5": "b8aee99b0e98302fbcab02e1710fe05f",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-permit-portal.jpg",
+   "bytes": 101759,
+   "md5": "ef9c321fadb4c198aabee404dedb1b2d",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-product-roadmap-voting.jpg",
+   "bytes": 101534,
+   "md5": "09b842cd10e0cb5a9f99d71faf28f9e6",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-public-notices-alerts.jpg",
+   "bytes": 139588,
+   "md5": "4c0f7dfcb170bae1f9598cab237a72ab",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-public-records-requests.jpg",
+   "bytes": 111869,
+   "md5": "c3af9b328dfa8430b3919b4f10becd84",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-resident-directory-gate-access.jpg",
+   "bytes": 132678,
+   "md5": "3557c7a8b30cb94960c8cbbdf5b33b1a",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-secure-document-exchange.jpg",
+   "bytes": 100556,
+   "md5": "1ac3473c7f8db21c4ddfc1a6368a0847",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-student-club-manager.jpg",
+   "bytes": 121201,
+   "md5": "65d01f273b3bc1ac4a693f4de3a47055",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-support-ticket-sla-manager.jpg",
+   "bytes": 113982,
+   "md5": "eae63eaa760aebf7844f86a54f0907ea",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-trade-show-manager.jpg",
+   "bytes": 140711,
+   "md5": "f1488996b375bd9fb59a4ce5367008f7",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-violation-tracker.jpg",
+   "bytes": 100642,
+   "md5": "d2c273432eb23098dc08dba736c0eb72",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/product-volunteer-scheduler.jpg",
+   "bytes": 101321,
+   "md5": "a1d5aa3d221356cfd1137915a1f9c611",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/register.jpg",
+   "bytes": 141368,
+   "md5": "f0935c109275fe785fa6d89fbb3e288c",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/reset-password.jpg",
+   "bytes": 112463,
+   "md5": "655be18036ecaf30995a0323a85c2cdd",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/seller.jpg",
+   "bytes": 129151,
+   "md5": "aa775acf493a0934433b5267ee3f5b1c",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/shop-cooperatives.jpg",
+   "bytes": 100241,
+   "md5": "77c4ef541a4e982f60cc0c10be43a1b6",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/shop-credit-unions.jpg",
+   "bytes": 102682,
+   "md5": "0aea1a2e19875c021b14375f4cdbc5ac",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/shop-education.jpg",
+   "bytes": 128596,
+   "md5": "348d9745f03c312421783f0438d64f8c",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/shop-healthcare.jpg",
+   "bytes": 106981,
+   "md5": "21f8f831e79083bc49f0f0144901e1ce",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/shop-home-owner-associations.jpg",
+   "bytes": 112489,
+   "md5": "b841d8ea86015b1da03e3e3be8763482",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/shop-local-governments.jpg",
+   "bytes": 102144,
+   "md5": "1ebe51eb9d4b57d75b0494cab719a25b",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/shop-non-profits.jpg",
+   "bytes": 97193,
+   "md5": "765f9b920c0307658b050389c492d986",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/shop-technology.jpg",
+   "bytes": 88604,
+   "md5": "9b2919494e47c488a9640239d7733c61",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/shop-trade-associations.jpg",
+   "bytes": 104737,
+   "md5": "4e6dfb1a1bf2ac988f9728e0c56193e3",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/og/shop.jpg",
+   "bytes": 119238,
+   "md5": "b5abaa18f2e84dfdb407d91341107048",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/samples/sample-plugin.zip",
+   "bytes": 2344,
+   "md5": "ef0d95ecfe5ed7d401402ede66a6c8e1",
+   "chunks": 1
+  },
+  {
+   "path": "public/assets/samples/sample-template.zip",
+   "bytes": 2265,
+   "md5": "7ef2a140930bddabec119484e38b67da",
+   "chunks": 1
+  }
+ ],
+ "deletions": [
+  "public/assets/og/featured-home-x-share-20261225b.jpg",
+  "public/assets/og/product-alumni-foundation.jpg",
+  "public/assets/og/product-charity-gala-fundraising.jpg",
+  "public/assets/og/product-charter-school-community.jpg",
+  "public/assets/og/product-city-of-riverton-civic.jpg",
+  "public/assets/og/product-clinic-patient-community.jpg",
+  "public/assets/og/product-community-action-network.jpg",
+  "public/assets/og/product-community-first-credit-union.jpg",
+  "public/assets/og/product-condo-townhome-living.jpg",
+  "public/assets/og/product-contractors-association-hub.jpg",
+  "public/assets/og/product-county-services-portal.jpg",
+  "public/assets/og/product-harbor-federal-member-portal.jpg",
+  "public/assets/og/product-harvest-commons-cooperative.jpg",
+  "public/assets/og/product-lakeside-estates-hoa.jpg",
+  "public/assets/og/product-maple-grove-community.jpg",
+  "public/assets/og/product-member-owned-cooperative-pro.jpg",
+  "public/assets/og/product-mission-impact.jpg",
+  "public/assets/og/product-northstar-tech-collective.jpg",
+  "public/assets/og/product-open-source-project-hub.jpg",
+  "public/assets/og/product-professional-association-pro.jpg",
+  "public/assets/og/product-riverbend-school-district.jpg",
+  "public/assets/og/product-rural-electric-coop.jpg",
+  "public/assets/og/product-saas-user-community.jpg",
+  "public/assets/og/product-senior-care-community.jpg",
+  "public/assets/og/product-township-borough-portal.jpg",
+  "public/assets/og/product-united-builders-trade.jpg",
+  "public/assets/og/product-willow-creek-health-alliance.jpg",
+  "public/assets/og/product-youth-savings-club.jpg",
+  "public/assets/products/alumni-foundation.jpg",
+  "public/assets/products/charity-gala-fundraising.jpg",
+  "public/assets/products/charter-school-community.jpg",
+  "public/assets/products/city-of-riverton-civic.jpg",
+  "public/assets/products/clinic-patient-community.jpg",
+  "public/assets/products/community-action-network.jpg",
+  "public/assets/products/community-first-credit-union.jpg",
+  "public/assets/products/condo-townhome-living.jpg",
+  "public/assets/products/contractors-association-hub.jpg",
+  "public/assets/products/county-services-portal.jpg",
+  "public/assets/products/harbor-federal-member-portal.jpg",
+  "public/assets/products/harvest-commons-cooperative.jpg",
+  "public/assets/products/lakeside-estates-hoa.jpg",
+  "public/assets/products/maple-grove-community.jpg",
+  "public/assets/products/member-owned-cooperative-pro.jpg",
+  "public/assets/products/mission-impact.jpg",
+  "public/assets/products/northstar-tech-collective.jpg",
+  "public/assets/products/open-source-project-hub.jpg",
+  "public/assets/products/professional-association-pro.jpg",
+  "public/assets/products/riverbend-school-district.jpg",
+  "public/assets/products/rural-electric-coop.jpg",
+  "public/assets/products/saas-user-community.jpg",
+  "public/assets/products/senior-care-community.jpg",
+  "public/assets/products/township-borough-portal.jpg",
+  "public/assets/products/united-builders-trade.jpg",
+  "public/assets/products/willow-creek-health-alliance.jpg",
+  "public/assets/products/youth-savings-club.jpg"
+ ]
+}
