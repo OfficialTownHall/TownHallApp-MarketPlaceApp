@@ -112,6 +112,17 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           <p className="eyebrow">{p.type} · {p.vertical_name}</p>
           <h1 className="mt-3 text-4xl font-extrabold md:text-5xl">{p.name}</h1>
           <p className="mt-3 max-w-3xl text-lg text-blue-100">{p.tagline}</p>
+          {p.type === "Template" && (
+            <a
+              className="btn demo-outline mt-5"
+              href={`/demos/${p.slug}/index.html`}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Open the ${p.name} template demo in a new window`}
+            >
+              Demo
+            </a>
+          )}
         </div>
       </section>
       <Breadcrumbs items={[{label:"Marketplace",href:"/"},{label:"Shop",href:"/shop"},{label:p.vertical_name,href:`/shop?vertical=${p.vertical}`},{label:p.name}]} />
@@ -221,17 +232,6 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               <button className="btn buy-now-orange mt-3 w-full justify-center !py-3.5" data-buy-now={p.slug}>
                 Buy Now
               </button>
-              {p.type === "Template" && (
-                <a
-                  className="btn demo-outline mt-3 w-full justify-center !py-3.5"
-                  href={`/demos/${p.slug}/index.html`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`Open the ${p.name} template demo in a new window`}
-                >
-                  Demo
-                </a>
-              )}
               <dl
                 className="mt-6 space-y-2.5 border-t border-slate-100 pt-5 text-sm"
                 style={{ marginTop: "24px", paddingTop: "20px" }}
